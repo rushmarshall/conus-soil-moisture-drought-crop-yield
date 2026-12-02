@@ -1,0 +1,6318 @@
+crop,FIPS,State_FIPS,region
+corn,1001,1,Delta/SE
+corn,1003,1,Delta/SE
+corn,1005,1,Delta/SE
+corn,1009,1,Delta/SE
+corn,1011,1,Delta/SE
+corn,1013,1,Delta/SE
+corn,1015,1,Delta/SE
+corn,1019,1,Delta/SE
+corn,1021,1,Delta/SE
+corn,1023,1,Delta/SE
+corn,1025,1,Delta/SE
+corn,1029,1,Delta/SE
+corn,1031,1,Delta/SE
+corn,1033,1,Delta/SE
+corn,1035,1,Delta/SE
+corn,1039,1,Delta/SE
+corn,1041,1,Delta/SE
+corn,1043,1,Delta/SE
+corn,1045,1,Delta/SE
+corn,1047,1,Delta/SE
+corn,1049,1,Delta/SE
+corn,1051,1,Delta/SE
+corn,1053,1,Delta/SE
+corn,1055,1,Delta/SE
+corn,1057,1,Delta/SE
+corn,1059,1,Delta/SE
+corn,1061,1,Delta/SE
+corn,1063,1,Delta/SE
+corn,1065,1,Delta/SE
+corn,1067,1,Delta/SE
+corn,1069,1,Delta/SE
+corn,1071,1,Delta/SE
+corn,1075,1,Delta/SE
+corn,1077,1,Delta/SE
+corn,1079,1,Delta/SE
+corn,1081,1,Delta/SE
+corn,1083,1,Delta/SE
+corn,1085,1,Delta/SE
+corn,1087,1,Delta/SE
+corn,1089,1,Delta/SE
+corn,1091,1,Delta/SE
+corn,1093,1,Delta/SE
+corn,1095,1,Delta/SE
+corn,1097,1,Delta/SE
+corn,1099,1,Delta/SE
+corn,1101,1,Delta/SE
+corn,1103,1,Delta/SE
+corn,1105,1,Delta/SE
+corn,1107,1,Delta/SE
+corn,1109,1,Delta/SE
+corn,1111,1,Delta/SE
+corn,1113,1,Delta/SE
+corn,1117,1,Delta/SE
+corn,1119,1,Delta/SE
+corn,1121,1,Delta/SE
+corn,1125,1,Delta/SE
+corn,1127,1,Delta/SE
+corn,1129,1,Delta/SE
+corn,1131,1,Delta/SE
+corn,1133,1,Delta/SE
+corn,4003,4,West
+corn,5001,5,Delta/SE
+corn,5003,5,Delta/SE
+corn,5017,5,Delta/SE
+corn,5021,5,Delta/SE
+corn,5029,5,Delta/SE
+corn,5031,5,Delta/SE
+corn,5035,5,Delta/SE
+corn,5037,5,Delta/SE
+corn,5041,5,Delta/SE
+corn,5043,5,Delta/SE
+corn,5055,5,Delta/SE
+corn,5063,5,Delta/SE
+corn,5067,5,Delta/SE
+corn,5069,5,Delta/SE
+corn,5073,5,Delta/SE
+corn,5077,5,Delta/SE
+corn,5079,5,Delta/SE
+corn,5085,5,Delta/SE
+corn,5091,5,Delta/SE
+corn,5093,5,Delta/SE
+corn,5095,5,Delta/SE
+corn,5107,5,Delta/SE
+corn,5111,5,Delta/SE
+corn,5117,5,Delta/SE
+corn,5121,5,Delta/SE
+corn,5123,5,Delta/SE
+corn,5145,5,Delta/SE
+corn,5147,5,Delta/SE
+corn,5149,5,Delta/SE
+corn,6007,6,West
+corn,6011,6,West
+corn,6013,6,West
+corn,6019,6,West
+corn,6021,6,West
+corn,6029,6,West
+corn,6031,6,West
+corn,6039,6,West
+corn,6047,6,West
+corn,6065,6,West
+corn,6067,6,West
+corn,6077,6,West
+corn,6095,6,West
+corn,6099,6,West
+corn,6101,6,West
+corn,6103,6,West
+corn,6107,6,West
+corn,6113,6,West
+corn,6115,6,West
+corn,8001,8,West
+corn,8009,8,West
+corn,8011,8,West
+corn,8013,8,West
+corn,8017,8,West
+corn,8025,8,West
+corn,8029,8,West
+corn,8061,8,West
+corn,8063,8,West
+corn,8069,8,West
+corn,8071,8,West
+corn,8073,8,West
+corn,8075,8,West
+corn,8077,8,West
+corn,8085,8,West
+corn,8087,8,West
+corn,8089,8,West
+corn,8095,8,West
+corn,8099,8,West
+corn,8101,8,West
+corn,8115,8,West
+corn,8121,8,West
+corn,8123,8,West
+corn,8125,8,West
+corn,10001,10,Eastern
+corn,10003,10,Eastern
+corn,10005,10,Eastern
+corn,12001,12,Delta/SE
+corn,12023,12,Delta/SE
+corn,12033,12,Delta/SE
+corn,12039,12,Delta/SE
+corn,12041,12,Delta/SE
+corn,12047,12,Delta/SE
+corn,12059,12,Delta/SE
+corn,12063,12,Delta/SE
+corn,12065,12,Delta/SE
+corn,12073,12,Delta/SE
+corn,12075,12,Delta/SE
+corn,12079,12,Delta/SE
+corn,12091,12,Delta/SE
+corn,12113,12,Delta/SE
+corn,12121,12,Delta/SE
+corn,12131,12,Delta/SE
+corn,12133,12,Delta/SE
+corn,13001,13,Delta/SE
+corn,13003,13,Delta/SE
+corn,13005,13,Delta/SE
+corn,13007,13,Delta/SE
+corn,13011,13,Delta/SE
+corn,13015,13,Delta/SE
+corn,13017,13,Delta/SE
+corn,13019,13,Delta/SE
+corn,13023,13,Delta/SE
+corn,13025,13,Delta/SE
+corn,13027,13,Delta/SE
+corn,13029,13,Delta/SE
+corn,13031,13,Delta/SE
+corn,13033,13,Delta/SE
+corn,13037,13,Delta/SE
+corn,13043,13,Delta/SE
+corn,13045,13,Delta/SE
+corn,13047,13,Delta/SE
+corn,13049,13,Delta/SE
+corn,13055,13,Delta/SE
+corn,13061,13,Delta/SE
+corn,13065,13,Delta/SE
+corn,13069,13,Delta/SE
+corn,13071,13,Delta/SE
+corn,13075,13,Delta/SE
+corn,13077,13,Delta/SE
+corn,13081,13,Delta/SE
+corn,13085,13,Delta/SE
+corn,13087,13,Delta/SE
+corn,13091,13,Delta/SE
+corn,13093,13,Delta/SE
+corn,13095,13,Delta/SE
+corn,13099,13,Delta/SE
+corn,13101,13,Delta/SE
+corn,13103,13,Delta/SE
+corn,13107,13,Delta/SE
+corn,13109,13,Delta/SE
+corn,13111,13,Delta/SE
+corn,13115,13,Delta/SE
+corn,13119,13,Delta/SE
+corn,13123,13,Delta/SE
+corn,13125,13,Delta/SE
+corn,13129,13,Delta/SE
+corn,13131,13,Delta/SE
+corn,13137,13,Delta/SE
+corn,13139,13,Delta/SE
+corn,13143,13,Delta/SE
+corn,13147,13,Delta/SE
+corn,13153,13,Delta/SE
+corn,13155,13,Delta/SE
+corn,13159,13,Delta/SE
+corn,13161,13,Delta/SE
+corn,13163,13,Delta/SE
+corn,13165,13,Delta/SE
+corn,13167,13,Delta/SE
+corn,13171,13,Delta/SE
+corn,13173,13,Delta/SE
+corn,13175,13,Delta/SE
+corn,13177,13,Delta/SE
+corn,13183,13,Delta/SE
+corn,13185,13,Delta/SE
+corn,13187,13,Delta/SE
+corn,13189,13,Delta/SE
+corn,13193,13,Delta/SE
+corn,13197,13,Delta/SE
+corn,13199,13,Delta/SE
+corn,13201,13,Delta/SE
+corn,13205,13,Delta/SE
+corn,13207,13,Delta/SE
+corn,13209,13,Delta/SE
+corn,13211,13,Delta/SE
+corn,13213,13,Delta/SE
+corn,13217,13,Delta/SE
+corn,13221,13,Delta/SE
+corn,13225,13,Delta/SE
+corn,13229,13,Delta/SE
+corn,13233,13,Delta/SE
+corn,13235,13,Delta/SE
+corn,13239,13,Delta/SE
+corn,13243,13,Delta/SE
+corn,13245,13,Delta/SE
+corn,13249,13,Delta/SE
+corn,13251,13,Delta/SE
+corn,13253,13,Delta/SE
+corn,13259,13,Delta/SE
+corn,13261,13,Delta/SE
+corn,13267,13,Delta/SE
+corn,13269,13,Delta/SE
+corn,13271,13,Delta/SE
+corn,13273,13,Delta/SE
+corn,13275,13,Delta/SE
+corn,13277,13,Delta/SE
+corn,13279,13,Delta/SE
+corn,13283,13,Delta/SE
+corn,13287,13,Delta/SE
+corn,13289,13,Delta/SE
+corn,13291,13,Delta/SE
+corn,13295,13,Delta/SE
+corn,13297,13,Delta/SE
+corn,13299,13,Delta/SE
+corn,13301,13,Delta/SE
+corn,13303,13,Delta/SE
+corn,13305,13,Delta/SE
+corn,13307,13,Delta/SE
+corn,13309,13,Delta/SE
+corn,13311,13,Delta/SE
+corn,13313,13,Delta/SE
+corn,13315,13,Delta/SE
+corn,13319,13,Delta/SE
+corn,13321,13,Delta/SE
+corn,16001,16,West
+corn,16027,16,West
+corn,16039,16,West
+corn,16045,16,West
+corn,16047,16,West
+corn,16053,16,West
+corn,16063,16,West
+corn,16073,16,West
+corn,16075,16,West
+corn,17001,17,Corn Belt
+corn,17003,17,Corn Belt
+corn,17005,17,Corn Belt
+corn,17007,17,Corn Belt
+corn,17009,17,Corn Belt
+corn,17011,17,Corn Belt
+corn,17013,17,Corn Belt
+corn,17015,17,Corn Belt
+corn,17017,17,Corn Belt
+corn,17019,17,Corn Belt
+corn,17021,17,Corn Belt
+corn,17023,17,Corn Belt
+corn,17025,17,Corn Belt
+corn,17027,17,Corn Belt
+corn,17029,17,Corn Belt
+corn,17031,17,Corn Belt
+corn,17033,17,Corn Belt
+corn,17035,17,Corn Belt
+corn,17037,17,Corn Belt
+corn,17039,17,Corn Belt
+corn,17041,17,Corn Belt
+corn,17043,17,Corn Belt
+corn,17045,17,Corn Belt
+corn,17047,17,Corn Belt
+corn,17049,17,Corn Belt
+corn,17051,17,Corn Belt
+corn,17053,17,Corn Belt
+corn,17055,17,Corn Belt
+corn,17057,17,Corn Belt
+corn,17059,17,Corn Belt
+corn,17061,17,Corn Belt
+corn,17063,17,Corn Belt
+corn,17065,17,Corn Belt
+corn,17067,17,Corn Belt
+corn,17069,17,Corn Belt
+corn,17071,17,Corn Belt
+corn,17073,17,Corn Belt
+corn,17075,17,Corn Belt
+corn,17077,17,Corn Belt
+corn,17079,17,Corn Belt
+corn,17081,17,Corn Belt
+corn,17083,17,Corn Belt
+corn,17085,17,Corn Belt
+corn,17087,17,Corn Belt
+corn,17089,17,Corn Belt
+corn,17091,17,Corn Belt
+corn,17093,17,Corn Belt
+corn,17095,17,Corn Belt
+corn,17097,17,Corn Belt
+corn,17099,17,Corn Belt
+corn,17101,17,Corn Belt
+corn,17103,17,Corn Belt
+corn,17105,17,Corn Belt
+corn,17107,17,Corn Belt
+corn,17109,17,Corn Belt
+corn,17111,17,Corn Belt
+corn,17113,17,Corn Belt
+corn,17115,17,Corn Belt
+corn,17117,17,Corn Belt
+corn,17119,17,Corn Belt
+corn,17121,17,Corn Belt
+corn,17123,17,Corn Belt
+corn,17125,17,Corn Belt
+corn,17127,17,Corn Belt
+corn,17129,17,Corn Belt
+corn,17131,17,Corn Belt
+corn,17133,17,Corn Belt
+corn,17135,17,Corn Belt
+corn,17137,17,Corn Belt
+corn,17139,17,Corn Belt
+corn,17141,17,Corn Belt
+corn,17143,17,Corn Belt
+corn,17145,17,Corn Belt
+corn,17147,17,Corn Belt
+corn,17149,17,Corn Belt
+corn,17151,17,Corn Belt
+corn,17153,17,Corn Belt
+corn,17155,17,Corn Belt
+corn,17157,17,Corn Belt
+corn,17159,17,Corn Belt
+corn,17161,17,Corn Belt
+corn,17163,17,Corn Belt
+corn,17165,17,Corn Belt
+corn,17167,17,Corn Belt
+corn,17169,17,Corn Belt
+corn,17171,17,Corn Belt
+corn,17173,17,Corn Belt
+corn,17175,17,Corn Belt
+corn,17177,17,Corn Belt
+corn,17179,17,Corn Belt
+corn,17181,17,Corn Belt
+corn,17183,17,Corn Belt
+corn,17185,17,Corn Belt
+corn,17187,17,Corn Belt
+corn,17189,17,Corn Belt
+corn,17191,17,Corn Belt
+corn,17193,17,Corn Belt
+corn,17195,17,Corn Belt
+corn,17197,17,Corn Belt
+corn,17199,17,Corn Belt
+corn,17201,17,Corn Belt
+corn,17203,17,Corn Belt
+corn,18001,18,Corn Belt
+corn,18003,18,Corn Belt
+corn,18005,18,Corn Belt
+corn,18007,18,Corn Belt
+corn,18009,18,Corn Belt
+corn,18011,18,Corn Belt
+corn,18013,18,Corn Belt
+corn,18015,18,Corn Belt
+corn,18017,18,Corn Belt
+corn,18019,18,Corn Belt
+corn,18021,18,Corn Belt
+corn,18023,18,Corn Belt
+corn,18025,18,Corn Belt
+corn,18027,18,Corn Belt
+corn,18029,18,Corn Belt
+corn,18031,18,Corn Belt
+corn,18033,18,Corn Belt
+corn,18035,18,Corn Belt
+corn,18037,18,Corn Belt
+corn,18039,18,Corn Belt
+corn,18041,18,Corn Belt
+corn,18043,18,Corn Belt
+corn,18045,18,Corn Belt
+corn,18047,18,Corn Belt
+corn,18049,18,Corn Belt
+corn,18051,18,Corn Belt
+corn,18053,18,Corn Belt
+corn,18055,18,Corn Belt
+corn,18057,18,Corn Belt
+corn,18059,18,Corn Belt
+corn,18061,18,Corn Belt
+corn,18063,18,Corn Belt
+corn,18065,18,Corn Belt
+corn,18067,18,Corn Belt
+corn,18069,18,Corn Belt
+corn,18071,18,Corn Belt
+corn,18073,18,Corn Belt
+corn,18075,18,Corn Belt
+corn,18077,18,Corn Belt
+corn,18079,18,Corn Belt
+corn,18081,18,Corn Belt
+corn,18083,18,Corn Belt
+corn,18085,18,Corn Belt
+corn,18087,18,Corn Belt
+corn,18089,18,Corn Belt
+corn,18091,18,Corn Belt
+corn,18093,18,Corn Belt
+corn,18095,18,Corn Belt
+corn,18097,18,Corn Belt
+corn,18099,18,Corn Belt
+corn,18101,18,Corn Belt
+corn,18103,18,Corn Belt
+corn,18105,18,Corn Belt
+corn,18107,18,Corn Belt
+corn,18109,18,Corn Belt
+corn,18111,18,Corn Belt
+corn,18113,18,Corn Belt
+corn,18115,18,Corn Belt
+corn,18117,18,Corn Belt
+corn,18119,18,Corn Belt
+corn,18121,18,Corn Belt
+corn,18123,18,Corn Belt
+corn,18125,18,Corn Belt
+corn,18127,18,Corn Belt
+corn,18129,18,Corn Belt
+corn,18131,18,Corn Belt
+corn,18133,18,Corn Belt
+corn,18135,18,Corn Belt
+corn,18137,18,Corn Belt
+corn,18139,18,Corn Belt
+corn,18141,18,Corn Belt
+corn,18143,18,Corn Belt
+corn,18145,18,Corn Belt
+corn,18147,18,Corn Belt
+corn,18149,18,Corn Belt
+corn,18151,18,Corn Belt
+corn,18153,18,Corn Belt
+corn,18155,18,Corn Belt
+corn,18157,18,Corn Belt
+corn,18159,18,Corn Belt
+corn,18161,18,Corn Belt
+corn,18163,18,Corn Belt
+corn,18165,18,Corn Belt
+corn,18167,18,Corn Belt
+corn,18169,18,Corn Belt
+corn,18171,18,Corn Belt
+corn,18173,18,Corn Belt
+corn,18175,18,Corn Belt
+corn,18177,18,Corn Belt
+corn,18179,18,Corn Belt
+corn,18181,18,Corn Belt
+corn,18183,18,Corn Belt
+corn,19001,19,Corn Belt
+corn,19003,19,Corn Belt
+corn,19005,19,Corn Belt
+corn,19007,19,Corn Belt
+corn,19009,19,Corn Belt
+corn,19011,19,Corn Belt
+corn,19013,19,Corn Belt
+corn,19015,19,Corn Belt
+corn,19017,19,Corn Belt
+corn,19019,19,Corn Belt
+corn,19021,19,Corn Belt
+corn,19023,19,Corn Belt
+corn,19025,19,Corn Belt
+corn,19027,19,Corn Belt
+corn,19029,19,Corn Belt
+corn,19031,19,Corn Belt
+corn,19033,19,Corn Belt
+corn,19035,19,Corn Belt
+corn,19037,19,Corn Belt
+corn,19039,19,Corn Belt
+corn,19041,19,Corn Belt
+corn,19043,19,Corn Belt
+corn,19045,19,Corn Belt
+corn,19047,19,Corn Belt
+corn,19049,19,Corn Belt
+corn,19051,19,Corn Belt
+corn,19053,19,Corn Belt
+corn,19055,19,Corn Belt
+corn,19057,19,Corn Belt
+corn,19059,19,Corn Belt
+corn,19061,19,Corn Belt
+corn,19063,19,Corn Belt
+corn,19065,19,Corn Belt
+corn,19067,19,Corn Belt
+corn,19069,19,Corn Belt
+corn,19071,19,Corn Belt
+corn,19073,19,Corn Belt
+corn,19075,19,Corn Belt
+corn,19077,19,Corn Belt
+corn,19079,19,Corn Belt
+corn,19081,19,Corn Belt
+corn,19083,19,Corn Belt
+corn,19085,19,Corn Belt
+corn,19087,19,Corn Belt
+corn,19089,19,Corn Belt
+corn,19091,19,Corn Belt
+corn,19093,19,Corn Belt
+corn,19095,19,Corn Belt
+corn,19097,19,Corn Belt
+corn,19099,19,Corn Belt
+corn,19101,19,Corn Belt
+corn,19103,19,Corn Belt
+corn,19105,19,Corn Belt
+corn,19107,19,Corn Belt
+corn,19109,19,Corn Belt
+corn,19111,19,Corn Belt
+corn,19113,19,Corn Belt
+corn,19115,19,Corn Belt
+corn,19117,19,Corn Belt
+corn,19119,19,Corn Belt
+corn,19121,19,Corn Belt
+corn,19123,19,Corn Belt
+corn,19125,19,Corn Belt
+corn,19127,19,Corn Belt
+corn,19129,19,Corn Belt
+corn,19131,19,Corn Belt
+corn,19133,19,Corn Belt
+corn,19135,19,Corn Belt
+corn,19137,19,Corn Belt
+corn,19139,19,Corn Belt
+corn,19141,19,Corn Belt
+corn,19143,19,Corn Belt
+corn,19145,19,Corn Belt
+corn,19147,19,Corn Belt
+corn,19149,19,Corn Belt
+corn,19151,19,Corn Belt
+corn,19153,19,Corn Belt
+corn,19155,19,Corn Belt
+corn,19157,19,Corn Belt
+corn,19159,19,Corn Belt
+corn,19161,19,Corn Belt
+corn,19163,19,Corn Belt
+corn,19165,19,Corn Belt
+corn,19167,19,Corn Belt
+corn,19169,19,Corn Belt
+corn,19171,19,Corn Belt
+corn,19173,19,Corn Belt
+corn,19175,19,Corn Belt
+corn,19177,19,Corn Belt
+corn,19179,19,Corn Belt
+corn,19181,19,Corn Belt
+corn,19183,19,Corn Belt
+corn,19185,19,Corn Belt
+corn,19187,19,Corn Belt
+corn,19189,19,Corn Belt
+corn,19191,19,Corn Belt
+corn,19193,19,Corn Belt
+corn,19195,19,Corn Belt
+corn,19197,19,Corn Belt
+corn,20001,20,Gt Plains
+corn,20003,20,Gt Plains
+corn,20005,20,Gt Plains
+corn,20007,20,Gt Plains
+corn,20009,20,Gt Plains
+corn,20011,20,Gt Plains
+corn,20013,20,Gt Plains
+corn,20015,20,Gt Plains
+corn,20017,20,Gt Plains
+corn,20019,20,Gt Plains
+corn,20021,20,Gt Plains
+corn,20023,20,Gt Plains
+corn,20025,20,Gt Plains
+corn,20027,20,Gt Plains
+corn,20029,20,Gt Plains
+corn,20031,20,Gt Plains
+corn,20033,20,Gt Plains
+corn,20035,20,Gt Plains
+corn,20037,20,Gt Plains
+corn,20039,20,Gt Plains
+corn,20041,20,Gt Plains
+corn,20043,20,Gt Plains
+corn,20045,20,Gt Plains
+corn,20047,20,Gt Plains
+corn,20049,20,Gt Plains
+corn,20051,20,Gt Plains
+corn,20053,20,Gt Plains
+corn,20055,20,Gt Plains
+corn,20057,20,Gt Plains
+corn,20059,20,Gt Plains
+corn,20061,20,Gt Plains
+corn,20063,20,Gt Plains
+corn,20065,20,Gt Plains
+corn,20067,20,Gt Plains
+corn,20069,20,Gt Plains
+corn,20071,20,Gt Plains
+corn,20073,20,Gt Plains
+corn,20075,20,Gt Plains
+corn,20077,20,Gt Plains
+corn,20079,20,Gt Plains
+corn,20081,20,Gt Plains
+corn,20083,20,Gt Plains
+corn,20085,20,Gt Plains
+corn,20087,20,Gt Plains
+corn,20089,20,Gt Plains
+corn,20091,20,Gt Plains
+corn,20093,20,Gt Plains
+corn,20095,20,Gt Plains
+corn,20097,20,Gt Plains
+corn,20099,20,Gt Plains
+corn,20101,20,Gt Plains
+corn,20103,20,Gt Plains
+corn,20105,20,Gt Plains
+corn,20107,20,Gt Plains
+corn,20109,20,Gt Plains
+corn,20111,20,Gt Plains
+corn,20113,20,Gt Plains
+corn,20115,20,Gt Plains
+corn,20117,20,Gt Plains
+corn,20119,20,Gt Plains
+corn,20121,20,Gt Plains
+corn,20123,20,Gt Plains
+corn,20125,20,Gt Plains
+corn,20127,20,Gt Plains
+corn,20129,20,Gt Plains
+corn,20131,20,Gt Plains
+corn,20133,20,Gt Plains
+corn,20135,20,Gt Plains
+corn,20137,20,Gt Plains
+corn,20139,20,Gt Plains
+corn,20141,20,Gt Plains
+corn,20143,20,Gt Plains
+corn,20145,20,Gt Plains
+corn,20147,20,Gt Plains
+corn,20149,20,Gt Plains
+corn,20151,20,Gt Plains
+corn,20153,20,Gt Plains
+corn,20155,20,Gt Plains
+corn,20157,20,Gt Plains
+corn,20159,20,Gt Plains
+corn,20161,20,Gt Plains
+corn,20163,20,Gt Plains
+corn,20165,20,Gt Plains
+corn,20167,20,Gt Plains
+corn,20169,20,Gt Plains
+corn,20171,20,Gt Plains
+corn,20173,20,Gt Plains
+corn,20175,20,Gt Plains
+corn,20177,20,Gt Plains
+corn,20179,20,Gt Plains
+corn,20181,20,Gt Plains
+corn,20183,20,Gt Plains
+corn,20185,20,Gt Plains
+corn,20187,20,Gt Plains
+corn,20189,20,Gt Plains
+corn,20191,20,Gt Plains
+corn,20193,20,Gt Plains
+corn,20195,20,Gt Plains
+corn,20197,20,Gt Plains
+corn,20199,20,Gt Plains
+corn,20201,20,Gt Plains
+corn,20203,20,Gt Plains
+corn,20205,20,Gt Plains
+corn,20207,20,Gt Plains
+corn,20209,20,Gt Plains
+corn,21001,21,Delta/SE
+corn,21003,21,Delta/SE
+corn,21005,21,Delta/SE
+corn,21007,21,Delta/SE
+corn,21009,21,Delta/SE
+corn,21011,21,Delta/SE
+corn,21015,21,Delta/SE
+corn,21017,21,Delta/SE
+corn,21021,21,Delta/SE
+corn,21023,21,Delta/SE
+corn,21025,21,Delta/SE
+corn,21027,21,Delta/SE
+corn,21029,21,Delta/SE
+corn,21031,21,Delta/SE
+corn,21033,21,Delta/SE
+corn,21035,21,Delta/SE
+corn,21037,21,Delta/SE
+corn,21039,21,Delta/SE
+corn,21041,21,Delta/SE
+corn,21043,21,Delta/SE
+corn,21045,21,Delta/SE
+corn,21047,21,Delta/SE
+corn,21049,21,Delta/SE
+corn,21051,21,Delta/SE
+corn,21053,21,Delta/SE
+corn,21055,21,Delta/SE
+corn,21057,21,Delta/SE
+corn,21059,21,Delta/SE
+corn,21061,21,Delta/SE
+corn,21063,21,Delta/SE
+corn,21065,21,Delta/SE
+corn,21067,21,Delta/SE
+corn,21069,21,Delta/SE
+corn,21071,21,Delta/SE
+corn,21073,21,Delta/SE
+corn,21075,21,Delta/SE
+corn,21077,21,Delta/SE
+corn,21079,21,Delta/SE
+corn,21081,21,Delta/SE
+corn,21083,21,Delta/SE
+corn,21085,21,Delta/SE
+corn,21087,21,Delta/SE
+corn,21089,21,Delta/SE
+corn,21091,21,Delta/SE
+corn,21093,21,Delta/SE
+corn,21097,21,Delta/SE
+corn,21099,21,Delta/SE
+corn,21101,21,Delta/SE
+corn,21103,21,Delta/SE
+corn,21105,21,Delta/SE
+corn,21107,21,Delta/SE
+corn,21109,21,Delta/SE
+corn,21111,21,Delta/SE
+corn,21113,21,Delta/SE
+corn,21117,21,Delta/SE
+corn,21121,21,Delta/SE
+corn,21123,21,Delta/SE
+corn,21125,21,Delta/SE
+corn,21127,21,Delta/SE
+corn,21129,21,Delta/SE
+corn,21135,21,Delta/SE
+corn,21137,21,Delta/SE
+corn,21139,21,Delta/SE
+corn,21141,21,Delta/SE
+corn,21143,21,Delta/SE
+corn,21145,21,Delta/SE
+corn,21149,21,Delta/SE
+corn,21151,21,Delta/SE
+corn,21153,21,Delta/SE
+corn,21155,21,Delta/SE
+corn,21157,21,Delta/SE
+corn,21161,21,Delta/SE
+corn,21163,21,Delta/SE
+corn,21165,21,Delta/SE
+corn,21167,21,Delta/SE
+corn,21169,21,Delta/SE
+corn,21171,21,Delta/SE
+corn,21173,21,Delta/SE
+corn,21175,21,Delta/SE
+corn,21177,21,Delta/SE
+corn,21179,21,Delta/SE
+corn,21181,21,Delta/SE
+corn,21183,21,Delta/SE
+corn,21185,21,Delta/SE
+corn,21187,21,Delta/SE
+corn,21189,21,Delta/SE
+corn,21191,21,Delta/SE
+corn,21197,21,Delta/SE
+corn,21199,21,Delta/SE
+corn,21201,21,Delta/SE
+corn,21203,21,Delta/SE
+corn,21205,21,Delta/SE
+corn,21207,21,Delta/SE
+corn,21209,21,Delta/SE
+corn,21211,21,Delta/SE
+corn,21213,21,Delta/SE
+corn,21215,21,Delta/SE
+corn,21217,21,Delta/SE
+corn,21219,21,Delta/SE
+corn,21221,21,Delta/SE
+corn,21223,21,Delta/SE
+corn,21225,21,Delta/SE
+corn,21227,21,Delta/SE
+corn,21229,21,Delta/SE
+corn,21231,21,Delta/SE
+corn,21233,21,Delta/SE
+corn,21235,21,Delta/SE
+corn,21237,21,Delta/SE
+corn,21239,21,Delta/SE
+corn,22009,22,Delta/SE
+corn,22011,22,Delta/SE
+corn,22015,22,Delta/SE
+corn,22017,22,Delta/SE
+corn,22025,22,Delta/SE
+corn,22029,22,Delta/SE
+corn,22035,22,Delta/SE
+corn,22037,22,Delta/SE
+corn,22041,22,Delta/SE
+corn,22047,22,Delta/SE
+corn,22065,22,Delta/SE
+corn,22067,22,Delta/SE
+corn,22069,22,Delta/SE
+corn,22073,22,Delta/SE
+corn,22077,22,Delta/SE
+corn,22079,22,Delta/SE
+corn,22081,22,Delta/SE
+corn,22083,22,Delta/SE
+corn,22097,22,Delta/SE
+corn,22105,22,Delta/SE
+corn,22107,22,Delta/SE
+corn,22117,22,Delta/SE
+corn,22123,22,Delta/SE
+corn,24001,24,Eastern
+corn,24003,24,Eastern
+corn,24005,24,Eastern
+corn,24009,24,Eastern
+corn,24011,24,Eastern
+corn,24013,24,Eastern
+corn,24015,24,Eastern
+corn,24017,24,Eastern
+corn,24019,24,Eastern
+corn,24021,24,Eastern
+corn,24023,24,Eastern
+corn,24025,24,Eastern
+corn,24027,24,Eastern
+corn,24029,24,Eastern
+corn,24031,24,Eastern
+corn,24033,24,Eastern
+corn,24035,24,Eastern
+corn,24037,24,Eastern
+corn,24039,24,Eastern
+corn,24041,24,Eastern
+corn,24043,24,Eastern
+corn,24045,24,Eastern
+corn,24047,24,Eastern
+corn,26001,26,Corn Belt
+corn,26005,26,Corn Belt
+corn,26007,26,Corn Belt
+corn,26009,26,Corn Belt
+corn,26011,26,Corn Belt
+corn,26015,26,Corn Belt
+corn,26017,26,Corn Belt
+corn,26019,26,Corn Belt
+corn,26021,26,Corn Belt
+corn,26023,26,Corn Belt
+corn,26025,26,Corn Belt
+corn,26027,26,Corn Belt
+corn,26029,26,Corn Belt
+corn,26031,26,Corn Belt
+corn,26035,26,Corn Belt
+corn,26037,26,Corn Belt
+corn,26041,26,Corn Belt
+corn,26043,26,Corn Belt
+corn,26045,26,Corn Belt
+corn,26047,26,Corn Belt
+corn,26049,26,Corn Belt
+corn,26051,26,Corn Belt
+corn,26055,26,Corn Belt
+corn,26057,26,Corn Belt
+corn,26059,26,Corn Belt
+corn,26063,26,Corn Belt
+corn,26065,26,Corn Belt
+corn,26067,26,Corn Belt
+corn,26069,26,Corn Belt
+corn,26073,26,Corn Belt
+corn,26075,26,Corn Belt
+corn,26077,26,Corn Belt
+corn,26079,26,Corn Belt
+corn,26081,26,Corn Belt
+corn,26085,26,Corn Belt
+corn,26087,26,Corn Belt
+corn,26089,26,Corn Belt
+corn,26091,26,Corn Belt
+corn,26093,26,Corn Belt
+corn,26099,26,Corn Belt
+corn,26101,26,Corn Belt
+corn,26105,26,Corn Belt
+corn,26107,26,Corn Belt
+corn,26109,26,Corn Belt
+corn,26111,26,Corn Belt
+corn,26113,26,Corn Belt
+corn,26115,26,Corn Belt
+corn,26117,26,Corn Belt
+corn,26119,26,Corn Belt
+corn,26121,26,Corn Belt
+corn,26123,26,Corn Belt
+corn,26125,26,Corn Belt
+corn,26127,26,Corn Belt
+corn,26129,26,Corn Belt
+corn,26133,26,Corn Belt
+corn,26137,26,Corn Belt
+corn,26139,26,Corn Belt
+corn,26141,26,Corn Belt
+corn,26145,26,Corn Belt
+corn,26147,26,Corn Belt
+corn,26149,26,Corn Belt
+corn,26151,26,Corn Belt
+corn,26155,26,Corn Belt
+corn,26157,26,Corn Belt
+corn,26159,26,Corn Belt
+corn,26161,26,Corn Belt
+corn,26163,26,Corn Belt
+corn,26165,26,Corn Belt
+corn,27001,27,Corn Belt
+corn,27003,27,Corn Belt
+corn,27005,27,Corn Belt
+corn,27007,27,Corn Belt
+corn,27009,27,Corn Belt
+corn,27011,27,Corn Belt
+corn,27013,27,Corn Belt
+corn,27015,27,Corn Belt
+corn,27017,27,Corn Belt
+corn,27019,27,Corn Belt
+corn,27021,27,Corn Belt
+corn,27023,27,Corn Belt
+corn,27025,27,Corn Belt
+corn,27027,27,Corn Belt
+corn,27029,27,Corn Belt
+corn,27033,27,Corn Belt
+corn,27035,27,Corn Belt
+corn,27037,27,Corn Belt
+corn,27039,27,Corn Belt
+corn,27041,27,Corn Belt
+corn,27043,27,Corn Belt
+corn,27045,27,Corn Belt
+corn,27047,27,Corn Belt
+corn,27049,27,Corn Belt
+corn,27051,27,Corn Belt
+corn,27053,27,Corn Belt
+corn,27055,27,Corn Belt
+corn,27057,27,Corn Belt
+corn,27059,27,Corn Belt
+corn,27063,27,Corn Belt
+corn,27065,27,Corn Belt
+corn,27067,27,Corn Belt
+corn,27069,27,Corn Belt
+corn,27073,27,Corn Belt
+corn,27079,27,Corn Belt
+corn,27081,27,Corn Belt
+corn,27083,27,Corn Belt
+corn,27085,27,Corn Belt
+corn,27087,27,Corn Belt
+corn,27089,27,Corn Belt
+corn,27091,27,Corn Belt
+corn,27093,27,Corn Belt
+corn,27095,27,Corn Belt
+corn,27097,27,Corn Belt
+corn,27099,27,Corn Belt
+corn,27101,27,Corn Belt
+corn,27103,27,Corn Belt
+corn,27105,27,Corn Belt
+corn,27107,27,Corn Belt
+corn,27109,27,Corn Belt
+corn,27111,27,Corn Belt
+corn,27113,27,Corn Belt
+corn,27115,27,Corn Belt
+corn,27117,27,Corn Belt
+corn,27119,27,Corn Belt
+corn,27121,27,Corn Belt
+corn,27125,27,Corn Belt
+corn,27127,27,Corn Belt
+corn,27129,27,Corn Belt
+corn,27131,27,Corn Belt
+corn,27133,27,Corn Belt
+corn,27135,27,Corn Belt
+corn,27139,27,Corn Belt
+corn,27141,27,Corn Belt
+corn,27143,27,Corn Belt
+corn,27145,27,Corn Belt
+corn,27147,27,Corn Belt
+corn,27149,27,Corn Belt
+corn,27151,27,Corn Belt
+corn,27153,27,Corn Belt
+corn,27155,27,Corn Belt
+corn,27157,27,Corn Belt
+corn,27159,27,Corn Belt
+corn,27161,27,Corn Belt
+corn,27163,27,Corn Belt
+corn,27165,27,Corn Belt
+corn,27167,27,Corn Belt
+corn,27169,27,Corn Belt
+corn,27171,27,Corn Belt
+corn,27173,27,Corn Belt
+corn,28003,28,Delta/SE
+corn,28005,28,Delta/SE
+corn,28007,28,Delta/SE
+corn,28009,28,Delta/SE
+corn,28011,28,Delta/SE
+corn,28013,28,Delta/SE
+corn,28015,28,Delta/SE
+corn,28017,28,Delta/SE
+corn,28019,28,Delta/SE
+corn,28021,28,Delta/SE
+corn,28025,28,Delta/SE
+corn,28027,28,Delta/SE
+corn,28029,28,Delta/SE
+corn,28031,28,Delta/SE
+corn,28033,28,Delta/SE
+corn,28037,28,Delta/SE
+corn,28039,28,Delta/SE
+corn,28041,28,Delta/SE
+corn,28043,28,Delta/SE
+corn,28049,28,Delta/SE
+corn,28051,28,Delta/SE
+corn,28053,28,Delta/SE
+corn,28055,28,Delta/SE
+corn,28057,28,Delta/SE
+corn,28063,28,Delta/SE
+corn,28065,28,Delta/SE
+corn,28071,28,Delta/SE
+corn,28073,28,Delta/SE
+corn,28077,28,Delta/SE
+corn,28079,28,Delta/SE
+corn,28081,28,Delta/SE
+corn,28083,28,Delta/SE
+corn,28085,28,Delta/SE
+corn,28087,28,Delta/SE
+corn,28089,28,Delta/SE
+corn,28091,28,Delta/SE
+corn,28093,28,Delta/SE
+corn,28095,28,Delta/SE
+corn,28097,28,Delta/SE
+corn,28101,28,Delta/SE
+corn,28103,28,Delta/SE
+corn,28105,28,Delta/SE
+corn,28107,28,Delta/SE
+corn,28109,28,Delta/SE
+corn,28111,28,Delta/SE
+corn,28113,28,Delta/SE
+corn,28115,28,Delta/SE
+corn,28117,28,Delta/SE
+corn,28119,28,Delta/SE
+corn,28121,28,Delta/SE
+corn,28123,28,Delta/SE
+corn,28125,28,Delta/SE
+corn,28127,28,Delta/SE
+corn,28133,28,Delta/SE
+corn,28135,28,Delta/SE
+corn,28137,28,Delta/SE
+corn,28139,28,Delta/SE
+corn,28141,28,Delta/SE
+corn,28143,28,Delta/SE
+corn,28145,28,Delta/SE
+corn,28147,28,Delta/SE
+corn,28149,28,Delta/SE
+corn,28151,28,Delta/SE
+corn,28153,28,Delta/SE
+corn,28155,28,Delta/SE
+corn,28157,28,Delta/SE
+corn,28159,28,Delta/SE
+corn,28161,28,Delta/SE
+corn,28163,28,Delta/SE
+corn,29001,29,Corn Belt
+corn,29003,29,Corn Belt
+corn,29005,29,Corn Belt
+corn,29007,29,Corn Belt
+corn,29009,29,Corn Belt
+corn,29011,29,Corn Belt
+corn,29013,29,Corn Belt
+corn,29015,29,Corn Belt
+corn,29017,29,Corn Belt
+corn,29019,29,Corn Belt
+corn,29021,29,Corn Belt
+corn,29023,29,Corn Belt
+corn,29025,29,Corn Belt
+corn,29027,29,Corn Belt
+corn,29029,29,Corn Belt
+corn,29031,29,Corn Belt
+corn,29033,29,Corn Belt
+corn,29037,29,Corn Belt
+corn,29039,29,Corn Belt
+corn,29041,29,Corn Belt
+corn,29043,29,Corn Belt
+corn,29045,29,Corn Belt
+corn,29047,29,Corn Belt
+corn,29049,29,Corn Belt
+corn,29051,29,Corn Belt
+corn,29053,29,Corn Belt
+corn,29055,29,Corn Belt
+corn,29057,29,Corn Belt
+corn,29059,29,Corn Belt
+corn,29061,29,Corn Belt
+corn,29063,29,Corn Belt
+corn,29065,29,Corn Belt
+corn,29069,29,Corn Belt
+corn,29071,29,Corn Belt
+corn,29073,29,Corn Belt
+corn,29075,29,Corn Belt
+corn,29077,29,Corn Belt
+corn,29079,29,Corn Belt
+corn,29081,29,Corn Belt
+corn,29083,29,Corn Belt
+corn,29085,29,Corn Belt
+corn,29087,29,Corn Belt
+corn,29089,29,Corn Belt
+corn,29091,29,Corn Belt
+corn,29095,29,Corn Belt
+corn,29097,29,Corn Belt
+corn,29099,29,Corn Belt
+corn,29101,29,Corn Belt
+corn,29103,29,Corn Belt
+corn,29105,29,Corn Belt
+corn,29107,29,Corn Belt
+corn,29109,29,Corn Belt
+corn,29111,29,Corn Belt
+corn,29113,29,Corn Belt
+corn,29115,29,Corn Belt
+corn,29117,29,Corn Belt
+corn,29121,29,Corn Belt
+corn,29125,29,Corn Belt
+corn,29127,29,Corn Belt
+corn,29129,29,Corn Belt
+corn,29131,29,Corn Belt
+corn,29133,29,Corn Belt
+corn,29135,29,Corn Belt
+corn,29137,29,Corn Belt
+corn,29139,29,Corn Belt
+corn,29141,29,Corn Belt
+corn,29143,29,Corn Belt
+corn,29145,29,Corn Belt
+corn,29147,29,Corn Belt
+corn,29151,29,Corn Belt
+corn,29155,29,Corn Belt
+corn,29157,29,Corn Belt
+corn,29159,29,Corn Belt
+corn,29161,29,Corn Belt
+corn,29163,29,Corn Belt
+corn,29165,29,Corn Belt
+corn,29167,29,Corn Belt
+corn,29169,29,Corn Belt
+corn,29171,29,Corn Belt
+corn,29173,29,Corn Belt
+corn,29175,29,Corn Belt
+corn,29177,29,Corn Belt
+corn,29179,29,Corn Belt
+corn,29181,29,Corn Belt
+corn,29183,29,Corn Belt
+corn,29185,29,Corn Belt
+corn,29186,29,Corn Belt
+corn,29187,29,Corn Belt
+corn,29189,29,Corn Belt
+corn,29195,29,Corn Belt
+corn,29197,29,Corn Belt
+corn,29199,29,Corn Belt
+corn,29201,29,Corn Belt
+corn,29205,29,Corn Belt
+corn,29207,29,Corn Belt
+corn,29211,29,Corn Belt
+corn,29215,29,Corn Belt
+corn,29217,29,Corn Belt
+corn,29219,29,Corn Belt
+corn,29221,29,Corn Belt
+corn,29223,29,Corn Belt
+corn,29225,29,Corn Belt
+corn,29227,29,Corn Belt
+corn,30003,30,West
+corn,30009,30,West
+corn,30017,30,West
+corn,30021,30,West
+corn,30079,30,West
+corn,30083,30,West
+corn,30087,30,West
+corn,30103,30,West
+corn,30111,30,West
+corn,31001,31,Gt Plains
+corn,31003,31,Gt Plains
+corn,31005,31,Gt Plains
+corn,31007,31,Gt Plains
+corn,31009,31,Gt Plains
+corn,31011,31,Gt Plains
+corn,31013,31,Gt Plains
+corn,31015,31,Gt Plains
+corn,31017,31,Gt Plains
+corn,31019,31,Gt Plains
+corn,31021,31,Gt Plains
+corn,31023,31,Gt Plains
+corn,31025,31,Gt Plains
+corn,31027,31,Gt Plains
+corn,31029,31,Gt Plains
+corn,31031,31,Gt Plains
+corn,31033,31,Gt Plains
+corn,31035,31,Gt Plains
+corn,31037,31,Gt Plains
+corn,31039,31,Gt Plains
+corn,31041,31,Gt Plains
+corn,31043,31,Gt Plains
+corn,31045,31,Gt Plains
+corn,31047,31,Gt Plains
+corn,31049,31,Gt Plains
+corn,31051,31,Gt Plains
+corn,31053,31,Gt Plains
+corn,31055,31,Gt Plains
+corn,31057,31,Gt Plains
+corn,31059,31,Gt Plains
+corn,31061,31,Gt Plains
+corn,31063,31,Gt Plains
+corn,31065,31,Gt Plains
+corn,31067,31,Gt Plains
+corn,31069,31,Gt Plains
+corn,31071,31,Gt Plains
+corn,31073,31,Gt Plains
+corn,31077,31,Gt Plains
+corn,31079,31,Gt Plains
+corn,31081,31,Gt Plains
+corn,31083,31,Gt Plains
+corn,31085,31,Gt Plains
+corn,31087,31,Gt Plains
+corn,31089,31,Gt Plains
+corn,31091,31,Gt Plains
+corn,31093,31,Gt Plains
+corn,31095,31,Gt Plains
+corn,31097,31,Gt Plains
+corn,31099,31,Gt Plains
+corn,31101,31,Gt Plains
+corn,31103,31,Gt Plains
+corn,31105,31,Gt Plains
+corn,31107,31,Gt Plains
+corn,31109,31,Gt Plains
+corn,31111,31,Gt Plains
+corn,31113,31,Gt Plains
+corn,31115,31,Gt Plains
+corn,31117,31,Gt Plains
+corn,31119,31,Gt Plains
+corn,31121,31,Gt Plains
+corn,31123,31,Gt Plains
+corn,31125,31,Gt Plains
+corn,31127,31,Gt Plains
+corn,31129,31,Gt Plains
+corn,31131,31,Gt Plains
+corn,31133,31,Gt Plains
+corn,31135,31,Gt Plains
+corn,31137,31,Gt Plains
+corn,31139,31,Gt Plains
+corn,31141,31,Gt Plains
+corn,31143,31,Gt Plains
+corn,31145,31,Gt Plains
+corn,31147,31,Gt Plains
+corn,31149,31,Gt Plains
+corn,31151,31,Gt Plains
+corn,31153,31,Gt Plains
+corn,31155,31,Gt Plains
+corn,31157,31,Gt Plains
+corn,31159,31,Gt Plains
+corn,31161,31,Gt Plains
+corn,31163,31,Gt Plains
+corn,31165,31,Gt Plains
+corn,31167,31,Gt Plains
+corn,31169,31,Gt Plains
+corn,31171,31,Gt Plains
+corn,31173,31,Gt Plains
+corn,31175,31,Gt Plains
+corn,31177,31,Gt Plains
+corn,31179,31,Gt Plains
+corn,31181,31,Gt Plains
+corn,31183,31,Gt Plains
+corn,31185,31,Gt Plains
+corn,34005,34,Eastern
+corn,34009,34,Eastern
+corn,34011,34,Eastern
+corn,34015,34,Eastern
+corn,34019,34,Eastern
+corn,34021,34,Eastern
+corn,34023,34,Eastern
+corn,34025,34,Eastern
+corn,34027,34,Eastern
+corn,34029,34,Eastern
+corn,34033,34,Eastern
+corn,34035,34,Eastern
+corn,34037,34,Eastern
+corn,34041,34,Eastern
+corn,35009,35,West
+corn,35023,35,West
+corn,35029,35,West
+corn,35037,35,West
+corn,35041,35,West
+corn,35045,35,West
+corn,35049,35,West
+corn,35057,35,West
+corn,35059,35,West
+corn,36001,36,Eastern
+corn,36003,36,Eastern
+corn,36007,36,Eastern
+corn,36009,36,Eastern
+corn,36011,36,Eastern
+corn,36013,36,Eastern
+corn,36015,36,Eastern
+corn,36017,36,Eastern
+corn,36019,36,Eastern
+corn,36021,36,Eastern
+corn,36023,36,Eastern
+corn,36025,36,Eastern
+corn,36027,36,Eastern
+corn,36029,36,Eastern
+corn,36035,36,Eastern
+corn,36037,36,Eastern
+corn,36043,36,Eastern
+corn,36045,36,Eastern
+corn,36049,36,Eastern
+corn,36051,36,Eastern
+corn,36053,36,Eastern
+corn,36055,36,Eastern
+corn,36057,36,Eastern
+corn,36063,36,Eastern
+corn,36065,36,Eastern
+corn,36067,36,Eastern
+corn,36069,36,Eastern
+corn,36071,36,Eastern
+corn,36073,36,Eastern
+corn,36075,36,Eastern
+corn,36077,36,Eastern
+corn,36083,36,Eastern
+corn,36089,36,Eastern
+corn,36091,36,Eastern
+corn,36095,36,Eastern
+corn,36097,36,Eastern
+corn,36099,36,Eastern
+corn,36101,36,Eastern
+corn,36103,36,Eastern
+corn,36107,36,Eastern
+corn,36109,36,Eastern
+corn,36111,36,Eastern
+corn,36115,36,Eastern
+corn,36117,36,Eastern
+corn,36121,36,Eastern
+corn,36123,36,Eastern
+corn,37001,37,Delta/SE
+corn,37003,37,Delta/SE
+corn,37005,37,Delta/SE
+corn,37007,37,Delta/SE
+corn,37009,37,Delta/SE
+corn,37011,37,Delta/SE
+corn,37013,37,Delta/SE
+corn,37015,37,Delta/SE
+corn,37017,37,Delta/SE
+corn,37019,37,Delta/SE
+corn,37021,37,Delta/SE
+corn,37023,37,Delta/SE
+corn,37025,37,Delta/SE
+corn,37027,37,Delta/SE
+corn,37029,37,Delta/SE
+corn,37031,37,Delta/SE
+corn,37033,37,Delta/SE
+corn,37035,37,Delta/SE
+corn,37037,37,Delta/SE
+corn,37039,37,Delta/SE
+corn,37041,37,Delta/SE
+corn,37043,37,Delta/SE
+corn,37045,37,Delta/SE
+corn,37047,37,Delta/SE
+corn,37049,37,Delta/SE
+corn,37051,37,Delta/SE
+corn,37053,37,Delta/SE
+corn,37055,37,Delta/SE
+corn,37057,37,Delta/SE
+corn,37059,37,Delta/SE
+corn,37061,37,Delta/SE
+corn,37063,37,Delta/SE
+corn,37065,37,Delta/SE
+corn,37067,37,Delta/SE
+corn,37069,37,Delta/SE
+corn,37071,37,Delta/SE
+corn,37073,37,Delta/SE
+corn,37075,37,Delta/SE
+corn,37077,37,Delta/SE
+corn,37079,37,Delta/SE
+corn,37081,37,Delta/SE
+corn,37083,37,Delta/SE
+corn,37085,37,Delta/SE
+corn,37087,37,Delta/SE
+corn,37089,37,Delta/SE
+corn,37091,37,Delta/SE
+corn,37093,37,Delta/SE
+corn,37095,37,Delta/SE
+corn,37097,37,Delta/SE
+corn,37099,37,Delta/SE
+corn,37101,37,Delta/SE
+corn,37103,37,Delta/SE
+corn,37105,37,Delta/SE
+corn,37107,37,Delta/SE
+corn,37109,37,Delta/SE
+corn,37111,37,Delta/SE
+corn,37113,37,Delta/SE
+corn,37115,37,Delta/SE
+corn,37117,37,Delta/SE
+corn,37119,37,Delta/SE
+corn,37121,37,Delta/SE
+corn,37123,37,Delta/SE
+corn,37125,37,Delta/SE
+corn,37127,37,Delta/SE
+corn,37129,37,Delta/SE
+corn,37131,37,Delta/SE
+corn,37133,37,Delta/SE
+corn,37135,37,Delta/SE
+corn,37137,37,Delta/SE
+corn,37139,37,Delta/SE
+corn,37141,37,Delta/SE
+corn,37143,37,Delta/SE
+corn,37145,37,Delta/SE
+corn,37147,37,Delta/SE
+corn,37149,37,Delta/SE
+corn,37151,37,Delta/SE
+corn,37153,37,Delta/SE
+corn,37155,37,Delta/SE
+corn,37157,37,Delta/SE
+corn,37159,37,Delta/SE
+corn,37161,37,Delta/SE
+corn,37163,37,Delta/SE
+corn,37165,37,Delta/SE
+corn,37167,37,Delta/SE
+corn,37169,37,Delta/SE
+corn,37171,37,Delta/SE
+corn,37173,37,Delta/SE
+corn,37175,37,Delta/SE
+corn,37177,37,Delta/SE
+corn,37179,37,Delta/SE
+corn,37181,37,Delta/SE
+corn,37183,37,Delta/SE
+corn,37185,37,Delta/SE
+corn,37187,37,Delta/SE
+corn,37189,37,Delta/SE
+corn,37191,37,Delta/SE
+corn,37193,37,Delta/SE
+corn,37195,37,Delta/SE
+corn,37197,37,Delta/SE
+corn,37199,37,Delta/SE
+corn,38001,38,Gt Plains
+corn,38003,38,Gt Plains
+corn,38005,38,Gt Plains
+corn,38009,38,Gt Plains
+corn,38011,38,Gt Plains
+corn,38015,38,Gt Plains
+corn,38017,38,Gt Plains
+corn,38019,38,Gt Plains
+corn,38021,38,Gt Plains
+corn,38025,38,Gt Plains
+corn,38027,38,Gt Plains
+corn,38029,38,Gt Plains
+corn,38031,38,Gt Plains
+corn,38033,38,Gt Plains
+corn,38035,38,Gt Plains
+corn,38037,38,Gt Plains
+corn,38039,38,Gt Plains
+corn,38041,38,Gt Plains
+corn,38043,38,Gt Plains
+corn,38045,38,Gt Plains
+corn,38047,38,Gt Plains
+corn,38049,38,Gt Plains
+corn,38051,38,Gt Plains
+corn,38053,38,Gt Plains
+corn,38055,38,Gt Plains
+corn,38057,38,Gt Plains
+corn,38059,38,Gt Plains
+corn,38063,38,Gt Plains
+corn,38065,38,Gt Plains
+corn,38067,38,Gt Plains
+corn,38069,38,Gt Plains
+corn,38071,38,Gt Plains
+corn,38073,38,Gt Plains
+corn,38075,38,Gt Plains
+corn,38077,38,Gt Plains
+corn,38079,38,Gt Plains
+corn,38081,38,Gt Plains
+corn,38083,38,Gt Plains
+corn,38085,38,Gt Plains
+corn,38087,38,Gt Plains
+corn,38089,38,Gt Plains
+corn,38091,38,Gt Plains
+corn,38093,38,Gt Plains
+corn,38095,38,Gt Plains
+corn,38097,38,Gt Plains
+corn,38099,38,Gt Plains
+corn,38101,38,Gt Plains
+corn,38103,38,Gt Plains
+corn,38105,38,Gt Plains
+corn,39001,39,Corn Belt
+corn,39003,39,Corn Belt
+corn,39005,39,Corn Belt
+corn,39007,39,Corn Belt
+corn,39009,39,Corn Belt
+corn,39011,39,Corn Belt
+corn,39013,39,Corn Belt
+corn,39015,39,Corn Belt
+corn,39017,39,Corn Belt
+corn,39019,39,Corn Belt
+corn,39021,39,Corn Belt
+corn,39023,39,Corn Belt
+corn,39025,39,Corn Belt
+corn,39027,39,Corn Belt
+corn,39029,39,Corn Belt
+corn,39031,39,Corn Belt
+corn,39033,39,Corn Belt
+corn,39037,39,Corn Belt
+corn,39039,39,Corn Belt
+corn,39041,39,Corn Belt
+corn,39043,39,Corn Belt
+corn,39045,39,Corn Belt
+corn,39047,39,Corn Belt
+corn,39049,39,Corn Belt
+corn,39051,39,Corn Belt
+corn,39053,39,Corn Belt
+corn,39055,39,Corn Belt
+corn,39057,39,Corn Belt
+corn,39059,39,Corn Belt
+corn,39061,39,Corn Belt
+corn,39063,39,Corn Belt
+corn,39065,39,Corn Belt
+corn,39067,39,Corn Belt
+corn,39069,39,Corn Belt
+corn,39071,39,Corn Belt
+corn,39073,39,Corn Belt
+corn,39075,39,Corn Belt
+corn,39077,39,Corn Belt
+corn,39079,39,Corn Belt
+corn,39081,39,Corn Belt
+corn,39083,39,Corn Belt
+corn,39087,39,Corn Belt
+corn,39089,39,Corn Belt
+corn,39091,39,Corn Belt
+corn,39093,39,Corn Belt
+corn,39095,39,Corn Belt
+corn,39097,39,Corn Belt
+corn,39099,39,Corn Belt
+corn,39101,39,Corn Belt
+corn,39103,39,Corn Belt
+corn,39105,39,Corn Belt
+corn,39107,39,Corn Belt
+corn,39109,39,Corn Belt
+corn,39111,39,Corn Belt
+corn,39113,39,Corn Belt
+corn,39115,39,Corn Belt
+corn,39117,39,Corn Belt
+corn,39119,39,Corn Belt
+corn,39121,39,Corn Belt
+corn,39123,39,Corn Belt
+corn,39125,39,Corn Belt
+corn,39127,39,Corn Belt
+corn,39129,39,Corn Belt
+corn,39131,39,Corn Belt
+corn,39133,39,Corn Belt
+corn,39135,39,Corn Belt
+corn,39137,39,Corn Belt
+corn,39139,39,Corn Belt
+corn,39141,39,Corn Belt
+corn,39143,39,Corn Belt
+corn,39145,39,Corn Belt
+corn,39147,39,Corn Belt
+corn,39149,39,Corn Belt
+corn,39151,39,Corn Belt
+corn,39153,39,Corn Belt
+corn,39155,39,Corn Belt
+corn,39157,39,Corn Belt
+corn,39159,39,Corn Belt
+corn,39161,39,Corn Belt
+corn,39163,39,Corn Belt
+corn,39165,39,Corn Belt
+corn,39167,39,Corn Belt
+corn,39169,39,Corn Belt
+corn,39171,39,Corn Belt
+corn,39173,39,Corn Belt
+corn,39175,39,Corn Belt
+corn,40007,40,Gt Plains
+corn,40013,40,Gt Plains
+corn,40015,40,Gt Plains
+corn,40017,40,Gt Plains
+corn,40023,40,Gt Plains
+corn,40025,40,Gt Plains
+corn,40027,40,Gt Plains
+corn,40035,40,Gt Plains
+corn,40039,40,Gt Plains
+corn,40049,40,Gt Plains
+corn,40051,40,Gt Plains
+corn,40053,40,Gt Plains
+corn,40061,40,Gt Plains
+corn,40063,40,Gt Plains
+corn,40069,40,Gt Plains
+corn,40071,40,Gt Plains
+corn,40081,40,Gt Plains
+corn,40087,40,Gt Plains
+corn,40089,40,Gt Plains
+corn,40091,40,Gt Plains
+corn,40093,40,Gt Plains
+corn,40095,40,Gt Plains
+corn,40097,40,Gt Plains
+corn,40101,40,Gt Plains
+corn,40105,40,Gt Plains
+corn,40107,40,Gt Plains
+corn,40109,40,Gt Plains
+corn,40111,40,Gt Plains
+corn,40113,40,Gt Plains
+corn,40115,40,Gt Plains
+corn,40125,40,Gt Plains
+corn,40131,40,Gt Plains
+corn,40135,40,Gt Plains
+corn,40139,40,Gt Plains
+corn,40145,40,Gt Plains
+corn,40147,40,Gt Plains
+corn,41005,41,West
+corn,41045,41,West
+corn,41049,41,West
+corn,41059,41,West
+corn,42001,42,Eastern
+corn,42003,42,Eastern
+corn,42005,42,Eastern
+corn,42007,42,Eastern
+corn,42009,42,Eastern
+corn,42011,42,Eastern
+corn,42013,42,Eastern
+corn,42015,42,Eastern
+corn,42017,42,Eastern
+corn,42019,42,Eastern
+corn,42021,42,Eastern
+corn,42023,42,Eastern
+corn,42025,42,Eastern
+corn,42027,42,Eastern
+corn,42029,42,Eastern
+corn,42031,42,Eastern
+corn,42033,42,Eastern
+corn,42035,42,Eastern
+corn,42037,42,Eastern
+corn,42039,42,Eastern
+corn,42041,42,Eastern
+corn,42043,42,Eastern
+corn,42047,42,Eastern
+corn,42049,42,Eastern
+corn,42051,42,Eastern
+corn,42053,42,Eastern
+corn,42055,42,Eastern
+corn,42057,42,Eastern
+corn,42059,42,Eastern
+corn,42061,42,Eastern
+corn,42063,42,Eastern
+corn,42065,42,Eastern
+corn,42067,42,Eastern
+corn,42069,42,Eastern
+corn,42071,42,Eastern
+corn,42073,42,Eastern
+corn,42075,42,Eastern
+corn,42077,42,Eastern
+corn,42079,42,Eastern
+corn,42081,42,Eastern
+corn,42083,42,Eastern
+corn,42085,42,Eastern
+corn,42087,42,Eastern
+corn,42089,42,Eastern
+corn,42091,42,Eastern
+corn,42093,42,Eastern
+corn,42095,42,Eastern
+corn,42097,42,Eastern
+corn,42099,42,Eastern
+corn,42103,42,Eastern
+corn,42105,42,Eastern
+corn,42107,42,Eastern
+corn,42109,42,Eastern
+corn,42111,42,Eastern
+corn,42113,42,Eastern
+corn,42115,42,Eastern
+corn,42117,42,Eastern
+corn,42119,42,Eastern
+corn,42121,42,Eastern
+corn,42123,42,Eastern
+corn,42125,42,Eastern
+corn,42127,42,Eastern
+corn,42129,42,Eastern
+corn,42131,42,Eastern
+corn,42133,42,Eastern
+corn,45003,45,Delta/SE
+corn,45005,45,Delta/SE
+corn,45007,45,Delta/SE
+corn,45009,45,Delta/SE
+corn,45011,45,Delta/SE
+corn,45013,45,Delta/SE
+corn,45015,45,Delta/SE
+corn,45017,45,Delta/SE
+corn,45019,45,Delta/SE
+corn,45023,45,Delta/SE
+corn,45025,45,Delta/SE
+corn,45027,45,Delta/SE
+corn,45029,45,Delta/SE
+corn,45031,45,Delta/SE
+corn,45033,45,Delta/SE
+corn,45035,45,Delta/SE
+corn,45037,45,Delta/SE
+corn,45039,45,Delta/SE
+corn,45041,45,Delta/SE
+corn,45043,45,Delta/SE
+corn,45045,45,Delta/SE
+corn,45049,45,Delta/SE
+corn,45051,45,Delta/SE
+corn,45053,45,Delta/SE
+corn,45055,45,Delta/SE
+corn,45057,45,Delta/SE
+corn,45059,45,Delta/SE
+corn,45061,45,Delta/SE
+corn,45063,45,Delta/SE
+corn,45067,45,Delta/SE
+corn,45069,45,Delta/SE
+corn,45071,45,Delta/SE
+corn,45073,45,Delta/SE
+corn,45075,45,Delta/SE
+corn,45077,45,Delta/SE
+corn,45079,45,Delta/SE
+corn,45081,45,Delta/SE
+corn,45083,45,Delta/SE
+corn,45085,45,Delta/SE
+corn,45089,45,Delta/SE
+corn,45091,45,Delta/SE
+corn,46003,46,Gt Plains
+corn,46005,46,Gt Plains
+corn,46007,46,Gt Plains
+corn,46009,46,Gt Plains
+corn,46011,46,Gt Plains
+corn,46013,46,Gt Plains
+corn,46015,46,Gt Plains
+corn,46017,46,Gt Plains
+corn,46019,46,Gt Plains
+corn,46021,46,Gt Plains
+corn,46023,46,Gt Plains
+corn,46025,46,Gt Plains
+corn,46027,46,Gt Plains
+corn,46029,46,Gt Plains
+corn,46031,46,Gt Plains
+corn,46033,46,Gt Plains
+corn,46035,46,Gt Plains
+corn,46037,46,Gt Plains
+corn,46039,46,Gt Plains
+corn,46041,46,Gt Plains
+corn,46043,46,Gt Plains
+corn,46045,46,Gt Plains
+corn,46047,46,Gt Plains
+corn,46049,46,Gt Plains
+corn,46051,46,Gt Plains
+corn,46053,46,Gt Plains
+corn,46055,46,Gt Plains
+corn,46057,46,Gt Plains
+corn,46059,46,Gt Plains
+corn,46061,46,Gt Plains
+corn,46063,46,Gt Plains
+corn,46065,46,Gt Plains
+corn,46067,46,Gt Plains
+corn,46069,46,Gt Plains
+corn,46071,46,Gt Plains
+corn,46073,46,Gt Plains
+corn,46075,46,Gt Plains
+corn,46077,46,Gt Plains
+corn,46079,46,Gt Plains
+corn,46081,46,Gt Plains
+corn,46083,46,Gt Plains
+corn,46085,46,Gt Plains
+corn,46087,46,Gt Plains
+corn,46089,46,Gt Plains
+corn,46091,46,Gt Plains
+corn,46093,46,Gt Plains
+corn,46095,46,Gt Plains
+corn,46097,46,Gt Plains
+corn,46099,46,Gt Plains
+corn,46101,46,Gt Plains
+corn,46102,46,Gt Plains
+corn,46103,46,Gt Plains
+corn,46105,46,Gt Plains
+corn,46107,46,Gt Plains
+corn,46109,46,Gt Plains
+corn,46111,46,Gt Plains
+corn,46115,46,Gt Plains
+corn,46117,46,Gt Plains
+corn,46119,46,Gt Plains
+corn,46121,46,Gt Plains
+corn,46123,46,Gt Plains
+corn,46125,46,Gt Plains
+corn,46127,46,Gt Plains
+corn,46129,46,Gt Plains
+corn,46135,46,Gt Plains
+corn,46137,46,Gt Plains
+corn,47003,47,Delta/SE
+corn,47005,47,Delta/SE
+corn,47007,47,Delta/SE
+corn,47009,47,Delta/SE
+corn,47011,47,Delta/SE
+corn,47013,47,Delta/SE
+corn,47015,47,Delta/SE
+corn,47017,47,Delta/SE
+corn,47019,47,Delta/SE
+corn,47021,47,Delta/SE
+corn,47023,47,Delta/SE
+corn,47025,47,Delta/SE
+corn,47027,47,Delta/SE
+corn,47029,47,Delta/SE
+corn,47031,47,Delta/SE
+corn,47033,47,Delta/SE
+corn,47035,47,Delta/SE
+corn,47037,47,Delta/SE
+corn,47039,47,Delta/SE
+corn,47041,47,Delta/SE
+corn,47043,47,Delta/SE
+corn,47045,47,Delta/SE
+corn,47047,47,Delta/SE
+corn,47049,47,Delta/SE
+corn,47051,47,Delta/SE
+corn,47053,47,Delta/SE
+corn,47055,47,Delta/SE
+corn,47057,47,Delta/SE
+corn,47059,47,Delta/SE
+corn,47061,47,Delta/SE
+corn,47063,47,Delta/SE
+corn,47065,47,Delta/SE
+corn,47067,47,Delta/SE
+corn,47069,47,Delta/SE
+corn,47071,47,Delta/SE
+corn,47073,47,Delta/SE
+corn,47075,47,Delta/SE
+corn,47077,47,Delta/SE
+corn,47079,47,Delta/SE
+corn,47081,47,Delta/SE
+corn,47085,47,Delta/SE
+corn,47087,47,Delta/SE
+corn,47089,47,Delta/SE
+corn,47091,47,Delta/SE
+corn,47093,47,Delta/SE
+corn,47095,47,Delta/SE
+corn,47097,47,Delta/SE
+corn,47099,47,Delta/SE
+corn,47103,47,Delta/SE
+corn,47105,47,Delta/SE
+corn,47107,47,Delta/SE
+corn,47109,47,Delta/SE
+corn,47111,47,Delta/SE
+corn,47113,47,Delta/SE
+corn,47115,47,Delta/SE
+corn,47117,47,Delta/SE
+corn,47119,47,Delta/SE
+corn,47121,47,Delta/SE
+corn,47123,47,Delta/SE
+corn,47125,47,Delta/SE
+corn,47127,47,Delta/SE
+corn,47129,47,Delta/SE
+corn,47131,47,Delta/SE
+corn,47133,47,Delta/SE
+corn,47135,47,Delta/SE
+corn,47137,47,Delta/SE
+corn,47139,47,Delta/SE
+corn,47141,47,Delta/SE
+corn,47143,47,Delta/SE
+corn,47147,47,Delta/SE
+corn,47149,47,Delta/SE
+corn,47151,47,Delta/SE
+corn,47153,47,Delta/SE
+corn,47155,47,Delta/SE
+corn,47157,47,Delta/SE
+corn,47159,47,Delta/SE
+corn,47161,47,Delta/SE
+corn,47163,47,Delta/SE
+corn,47165,47,Delta/SE
+corn,47167,47,Delta/SE
+corn,47169,47,Delta/SE
+corn,47175,47,Delta/SE
+corn,47177,47,Delta/SE
+corn,47179,47,Delta/SE
+corn,47181,47,Delta/SE
+corn,47183,47,Delta/SE
+corn,47185,47,Delta/SE
+corn,47187,47,Delta/SE
+corn,47189,47,Delta/SE
+corn,48013,48,Gt Plains
+corn,48015,48,Gt Plains
+corn,48017,48,Gt Plains
+corn,48021,48,Gt Plains
+corn,48025,48,Gt Plains
+corn,48027,48,Gt Plains
+corn,48029,48,Gt Plains
+corn,48039,48,Gt Plains
+corn,48041,48,Gt Plains
+corn,48051,48,Gt Plains
+corn,48055,48,Gt Plains
+corn,48057,48,Gt Plains
+corn,48061,48,Gt Plains
+corn,48065,48,Gt Plains
+corn,48069,48,Gt Plains
+corn,48085,48,Gt Plains
+corn,48089,48,Gt Plains
+corn,48099,48,Gt Plains
+corn,48111,48,Gt Plains
+corn,48117,48,Gt Plains
+corn,48123,48,Gt Plains
+corn,48139,48,Gt Plains
+corn,48145,48,Gt Plains
+corn,48147,48,Gt Plains
+corn,48149,48,Gt Plains
+corn,48153,48,Gt Plains
+corn,48157,48,Gt Plains
+corn,48163,48,Gt Plains
+corn,48175,48,Gt Plains
+corn,48177,48,Gt Plains
+corn,48179,48,Gt Plains
+corn,48181,48,Gt Plains
+corn,48187,48,Gt Plains
+corn,48189,48,Gt Plains
+corn,48195,48,Gt Plains
+corn,48201,48,Gt Plains
+corn,48205,48,Gt Plains
+corn,48209,48,Gt Plains
+corn,48215,48,Gt Plains
+corn,48217,48,Gt Plains
+corn,48231,48,Gt Plains
+corn,48233,48,Gt Plains
+corn,48239,48,Gt Plains
+corn,48249,48,Gt Plains
+corn,48251,48,Gt Plains
+corn,48255,48,Gt Plains
+corn,48277,48,Gt Plains
+corn,48279,48,Gt Plains
+corn,48285,48,Gt Plains
+corn,48287,48,Gt Plains
+corn,48293,48,Gt Plains
+corn,48297,48,Gt Plains
+corn,48309,48,Gt Plains
+corn,48321,48,Gt Plains
+corn,48325,48,Gt Plains
+corn,48331,48,Gt Plains
+corn,48341,48,Gt Plains
+corn,48349,48,Gt Plains
+corn,48355,48,Gt Plains
+corn,48357,48,Gt Plains
+corn,48369,48,Gt Plains
+corn,48381,48,Gt Plains
+corn,48395,48,Gt Plains
+corn,48409,48,Gt Plains
+corn,48421,48,Gt Plains
+corn,48437,48,Gt Plains
+corn,48453,48,Gt Plains
+corn,48463,48,Gt Plains
+corn,48469,48,Gt Plains
+corn,48473,48,Gt Plains
+corn,48481,48,Gt Plains
+corn,48489,48,Gt Plains
+corn,48491,48,Gt Plains
+corn,48493,48,Gt Plains
+corn,48507,48,Gt Plains
+corn,51001,51,Delta/SE
+corn,51003,51,Delta/SE
+corn,51007,51,Delta/SE
+corn,51011,51,Delta/SE
+corn,51015,51,Delta/SE
+corn,51019,51,Delta/SE
+corn,51023,51,Delta/SE
+corn,51025,51,Delta/SE
+corn,51029,51,Delta/SE
+corn,51031,51,Delta/SE
+corn,51033,51,Delta/SE
+corn,51036,51,Delta/SE
+corn,51037,51,Delta/SE
+corn,51043,51,Delta/SE
+corn,51047,51,Delta/SE
+corn,51049,51,Delta/SE
+corn,51053,51,Delta/SE
+corn,51057,51,Delta/SE
+corn,51061,51,Delta/SE
+corn,51065,51,Delta/SE
+corn,51067,51,Delta/SE
+corn,51069,51,Delta/SE
+corn,51073,51,Delta/SE
+corn,51075,51,Delta/SE
+corn,51079,51,Delta/SE
+corn,51081,51,Delta/SE
+corn,51083,51,Delta/SE
+corn,51085,51,Delta/SE
+corn,51087,51,Delta/SE
+corn,51093,51,Delta/SE
+corn,51095,51,Delta/SE
+corn,51097,51,Delta/SE
+corn,51099,51,Delta/SE
+corn,51101,51,Delta/SE
+corn,51103,51,Delta/SE
+corn,51105,51,Delta/SE
+corn,51107,51,Delta/SE
+corn,51109,51,Delta/SE
+corn,51113,51,Delta/SE
+corn,51115,51,Delta/SE
+corn,51117,51,Delta/SE
+corn,51119,51,Delta/SE
+corn,51121,51,Delta/SE
+corn,51127,51,Delta/SE
+corn,51131,51,Delta/SE
+corn,51133,51,Delta/SE
+corn,51135,51,Delta/SE
+corn,51137,51,Delta/SE
+corn,51139,51,Delta/SE
+corn,51141,51,Delta/SE
+corn,51143,51,Delta/SE
+corn,51145,51,Delta/SE
+corn,51147,51,Delta/SE
+corn,51149,51,Delta/SE
+corn,51153,51,Delta/SE
+corn,51155,51,Delta/SE
+corn,51157,51,Delta/SE
+corn,51159,51,Delta/SE
+corn,51163,51,Delta/SE
+corn,51165,51,Delta/SE
+corn,51169,51,Delta/SE
+corn,51171,51,Delta/SE
+corn,51173,51,Delta/SE
+corn,51175,51,Delta/SE
+corn,51177,51,Delta/SE
+corn,51179,51,Delta/SE
+corn,51181,51,Delta/SE
+corn,51183,51,Delta/SE
+corn,51191,51,Delta/SE
+corn,51193,51,Delta/SE
+corn,51197,51,Delta/SE
+corn,51550,51,Delta/SE
+corn,51800,51,Delta/SE
+corn,51810,51,Delta/SE
+corn,53001,53,West
+corn,53005,53,West
+corn,53021,53,West
+corn,53025,53,West
+corn,53071,53,West
+corn,53077,53,West
+corn,54003,54,Delta/SE
+corn,54023,54,Delta/SE
+corn,54025,54,Delta/SE
+corn,54027,54,Delta/SE
+corn,54031,54,Delta/SE
+corn,54035,54,Delta/SE
+corn,54037,54,Delta/SE
+corn,54051,54,Delta/SE
+corn,54053,54,Delta/SE
+corn,54057,54,Delta/SE
+corn,54063,54,Delta/SE
+corn,54065,54,Delta/SE
+corn,54069,54,Delta/SE
+corn,54071,54,Delta/SE
+corn,54073,54,Delta/SE
+corn,54075,54,Delta/SE
+corn,54077,54,Delta/SE
+corn,54079,54,Delta/SE
+corn,54083,54,Delta/SE
+corn,54095,54,Delta/SE
+corn,54099,54,Delta/SE
+corn,54107,54,Delta/SE
+corn,55001,55,Corn Belt
+corn,55003,55,Corn Belt
+corn,55005,55,Corn Belt
+corn,55009,55,Corn Belt
+corn,55011,55,Corn Belt
+corn,55013,55,Corn Belt
+corn,55015,55,Corn Belt
+corn,55017,55,Corn Belt
+corn,55019,55,Corn Belt
+corn,55021,55,Corn Belt
+corn,55023,55,Corn Belt
+corn,55025,55,Corn Belt
+corn,55027,55,Corn Belt
+corn,55029,55,Corn Belt
+corn,55033,55,Corn Belt
+corn,55035,55,Corn Belt
+corn,55039,55,Corn Belt
+corn,55043,55,Corn Belt
+corn,55045,55,Corn Belt
+corn,55047,55,Corn Belt
+corn,55049,55,Corn Belt
+corn,55053,55,Corn Belt
+corn,55055,55,Corn Belt
+corn,55057,55,Corn Belt
+corn,55059,55,Corn Belt
+corn,55061,55,Corn Belt
+corn,55063,55,Corn Belt
+corn,55065,55,Corn Belt
+corn,55067,55,Corn Belt
+corn,55069,55,Corn Belt
+corn,55071,55,Corn Belt
+corn,55073,55,Corn Belt
+corn,55075,55,Corn Belt
+corn,55077,55,Corn Belt
+corn,55079,55,Corn Belt
+corn,55081,55,Corn Belt
+corn,55083,55,Corn Belt
+corn,55087,55,Corn Belt
+corn,55089,55,Corn Belt
+corn,55091,55,Corn Belt
+corn,55093,55,Corn Belt
+corn,55095,55,Corn Belt
+corn,55097,55,Corn Belt
+corn,55099,55,Corn Belt
+corn,55101,55,Corn Belt
+corn,55103,55,Corn Belt
+corn,55105,55,Corn Belt
+corn,55107,55,Corn Belt
+corn,55109,55,Corn Belt
+corn,55111,55,Corn Belt
+corn,55113,55,Corn Belt
+corn,55115,55,Corn Belt
+corn,55117,55,Corn Belt
+corn,55119,55,Corn Belt
+corn,55121,55,Corn Belt
+corn,55123,55,Corn Belt
+corn,55127,55,Corn Belt
+corn,55129,55,Corn Belt
+corn,55131,55,Corn Belt
+corn,55133,55,Corn Belt
+corn,55135,55,Corn Belt
+corn,55137,55,Corn Belt
+corn,55139,55,Corn Belt
+corn,55141,55,Corn Belt
+corn,56003,56,West
+corn,56013,56,West
+corn,56015,56,West
+corn,56021,56,West
+corn,56029,56,West
+corn,56031,56,West
+corn,56043,56,West
+cotton,1001,1,Delta/SE
+cotton,1003,1,Delta/SE
+cotton,1005,1,Delta/SE
+cotton,1009,1,Delta/SE
+cotton,1015,1,Delta/SE
+cotton,1017,1,Delta/SE
+cotton,1019,1,Delta/SE
+cotton,1021,1,Delta/SE
+cotton,1023,1,Delta/SE
+cotton,1031,1,Delta/SE
+cotton,1033,1,Delta/SE
+cotton,1035,1,Delta/SE
+cotton,1039,1,Delta/SE
+cotton,1041,1,Delta/SE
+cotton,1043,1,Delta/SE
+cotton,1045,1,Delta/SE
+cotton,1047,1,Delta/SE
+cotton,1049,1,Delta/SE
+cotton,1051,1,Delta/SE
+cotton,1053,1,Delta/SE
+cotton,1055,1,Delta/SE
+cotton,1057,1,Delta/SE
+cotton,1059,1,Delta/SE
+cotton,1061,1,Delta/SE
+cotton,1063,1,Delta/SE
+cotton,1065,1,Delta/SE
+cotton,1067,1,Delta/SE
+cotton,1069,1,Delta/SE
+cotton,1071,1,Delta/SE
+cotton,1075,1,Delta/SE
+cotton,1077,1,Delta/SE
+cotton,1079,1,Delta/SE
+cotton,1081,1,Delta/SE
+cotton,1083,1,Delta/SE
+cotton,1085,1,Delta/SE
+cotton,1087,1,Delta/SE
+cotton,1089,1,Delta/SE
+cotton,1091,1,Delta/SE
+cotton,1093,1,Delta/SE
+cotton,1095,1,Delta/SE
+cotton,1097,1,Delta/SE
+cotton,1099,1,Delta/SE
+cotton,1101,1,Delta/SE
+cotton,1103,1,Delta/SE
+cotton,1107,1,Delta/SE
+cotton,1109,1,Delta/SE
+cotton,1113,1,Delta/SE
+cotton,1117,1,Delta/SE
+cotton,1121,1,Delta/SE
+cotton,1123,1,Delta/SE
+cotton,1125,1,Delta/SE
+cotton,1129,1,Delta/SE
+cotton,1131,1,Delta/SE
+cotton,4003,4,West
+cotton,4009,4,West
+cotton,4011,4,West
+cotton,4013,4,West
+cotton,4015,4,West
+cotton,4019,4,West
+cotton,4021,4,West
+cotton,4027,4,West
+cotton,5003,5,Delta/SE
+cotton,5017,5,Delta/SE
+cotton,5021,5,Delta/SE
+cotton,5031,5,Delta/SE
+cotton,5035,5,Delta/SE
+cotton,5037,5,Delta/SE
+cotton,5041,5,Delta/SE
+cotton,5043,5,Delta/SE
+cotton,5055,5,Delta/SE
+cotton,5069,5,Delta/SE
+cotton,5073,5,Delta/SE
+cotton,5077,5,Delta/SE
+cotton,5079,5,Delta/SE
+cotton,5085,5,Delta/SE
+cotton,5091,5,Delta/SE
+cotton,5093,5,Delta/SE
+cotton,5095,5,Delta/SE
+cotton,5107,5,Delta/SE
+cotton,5111,5,Delta/SE
+cotton,5117,5,Delta/SE
+cotton,5119,5,Delta/SE
+cotton,5123,5,Delta/SE
+cotton,5147,5,Delta/SE
+cotton,6019,6,West
+cotton,6025,6,West
+cotton,6029,6,West
+cotton,6031,6,West
+cotton,6039,6,West
+cotton,6047,6,West
+cotton,6065,6,West
+cotton,6107,6,West
+cotton,12033,12,Delta/SE
+cotton,12063,12,Delta/SE
+cotton,12113,12,Delta/SE
+cotton,13001,13,Delta/SE
+cotton,13003,13,Delta/SE
+cotton,13005,13,Delta/SE
+cotton,13007,13,Delta/SE
+cotton,13015,13,Delta/SE
+cotton,13017,13,Delta/SE
+cotton,13019,13,Delta/SE
+cotton,13023,13,Delta/SE
+cotton,13027,13,Delta/SE
+cotton,13031,13,Delta/SE
+cotton,13033,13,Delta/SE
+cotton,13037,13,Delta/SE
+cotton,13043,13,Delta/SE
+cotton,13055,13,Delta/SE
+cotton,13061,13,Delta/SE
+cotton,13069,13,Delta/SE
+cotton,13071,13,Delta/SE
+cotton,13075,13,Delta/SE
+cotton,13079,13,Delta/SE
+cotton,13081,13,Delta/SE
+cotton,13087,13,Delta/SE
+cotton,13091,13,Delta/SE
+cotton,13093,13,Delta/SE
+cotton,13095,13,Delta/SE
+cotton,13099,13,Delta/SE
+cotton,13103,13,Delta/SE
+cotton,13105,13,Delta/SE
+cotton,13107,13,Delta/SE
+cotton,13109,13,Delta/SE
+cotton,13115,13,Delta/SE
+cotton,13125,13,Delta/SE
+cotton,13131,13,Delta/SE
+cotton,13147,13,Delta/SE
+cotton,13153,13,Delta/SE
+cotton,13155,13,Delta/SE
+cotton,13161,13,Delta/SE
+cotton,13163,13,Delta/SE
+cotton,13165,13,Delta/SE
+cotton,13167,13,Delta/SE
+cotton,13171,13,Delta/SE
+cotton,13173,13,Delta/SE
+cotton,13175,13,Delta/SE
+cotton,13177,13,Delta/SE
+cotton,13185,13,Delta/SE
+cotton,13189,13,Delta/SE
+cotton,13193,13,Delta/SE
+cotton,13201,13,Delta/SE
+cotton,13205,13,Delta/SE
+cotton,13209,13,Delta/SE
+cotton,13211,13,Delta/SE
+cotton,13219,13,Delta/SE
+cotton,13225,13,Delta/SE
+cotton,13229,13,Delta/SE
+cotton,13233,13,Delta/SE
+cotton,13235,13,Delta/SE
+cotton,13239,13,Delta/SE
+cotton,13243,13,Delta/SE
+cotton,13249,13,Delta/SE
+cotton,13251,13,Delta/SE
+cotton,13253,13,Delta/SE
+cotton,13259,13,Delta/SE
+cotton,13261,13,Delta/SE
+cotton,13267,13,Delta/SE
+cotton,13269,13,Delta/SE
+cotton,13271,13,Delta/SE
+cotton,13273,13,Delta/SE
+cotton,13275,13,Delta/SE
+cotton,13277,13,Delta/SE
+cotton,13279,13,Delta/SE
+cotton,13283,13,Delta/SE
+cotton,13287,13,Delta/SE
+cotton,13289,13,Delta/SE
+cotton,13297,13,Delta/SE
+cotton,13299,13,Delta/SE
+cotton,13301,13,Delta/SE
+cotton,13303,13,Delta/SE
+cotton,13305,13,Delta/SE
+cotton,13307,13,Delta/SE
+cotton,13309,13,Delta/SE
+cotton,13315,13,Delta/SE
+cotton,13321,13,Delta/SE
+cotton,22009,22,Delta/SE
+cotton,22015,22,Delta/SE
+cotton,22017,22,Delta/SE
+cotton,22021,22,Delta/SE
+cotton,22025,22,Delta/SE
+cotton,22029,22,Delta/SE
+cotton,22035,22,Delta/SE
+cotton,22041,22,Delta/SE
+cotton,22043,22,Delta/SE
+cotton,22065,22,Delta/SE
+cotton,22067,22,Delta/SE
+cotton,22069,22,Delta/SE
+cotton,22073,22,Delta/SE
+cotton,22077,22,Delta/SE
+cotton,22079,22,Delta/SE
+cotton,22081,22,Delta/SE
+cotton,22083,22,Delta/SE
+cotton,22097,22,Delta/SE
+cotton,22107,22,Delta/SE
+cotton,22123,22,Delta/SE
+cotton,28001,28,Delta/SE
+cotton,28003,28,Delta/SE
+cotton,28007,28,Delta/SE
+cotton,28009,28,Delta/SE
+cotton,28011,28,Delta/SE
+cotton,28013,28,Delta/SE
+cotton,28015,28,Delta/SE
+cotton,28017,28,Delta/SE
+cotton,28019,28,Delta/SE
+cotton,28021,28,Delta/SE
+cotton,28027,28,Delta/SE
+cotton,28029,28,Delta/SE
+cotton,28033,28,Delta/SE
+cotton,28043,28,Delta/SE
+cotton,28049,28,Delta/SE
+cotton,28051,28,Delta/SE
+cotton,28053,28,Delta/SE
+cotton,28055,28,Delta/SE
+cotton,28057,28,Delta/SE
+cotton,28063,28,Delta/SE
+cotton,28071,28,Delta/SE
+cotton,28079,28,Delta/SE
+cotton,28081,28,Delta/SE
+cotton,28083,28,Delta/SE
+cotton,28087,28,Delta/SE
+cotton,28089,28,Delta/SE
+cotton,28093,28,Delta/SE
+cotton,28095,28,Delta/SE
+cotton,28097,28,Delta/SE
+cotton,28103,28,Delta/SE
+cotton,28107,28,Delta/SE
+cotton,28115,28,Delta/SE
+cotton,28117,28,Delta/SE
+cotton,28119,28,Delta/SE
+cotton,28121,28,Delta/SE
+cotton,28123,28,Delta/SE
+cotton,28125,28,Delta/SE
+cotton,28133,28,Delta/SE
+cotton,28135,28,Delta/SE
+cotton,28137,28,Delta/SE
+cotton,28139,28,Delta/SE
+cotton,28141,28,Delta/SE
+cotton,28143,28,Delta/SE
+cotton,28145,28,Delta/SE
+cotton,28149,28,Delta/SE
+cotton,28151,28,Delta/SE
+cotton,28155,28,Delta/SE
+cotton,28159,28,Delta/SE
+cotton,28161,28,Delta/SE
+cotton,28163,28,Delta/SE
+cotton,29023,29,Corn Belt
+cotton,29069,29,Corn Belt
+cotton,29133,29,Corn Belt
+cotton,29143,29,Corn Belt
+cotton,29155,29,Corn Belt
+cotton,29201,29,Corn Belt
+cotton,29207,29,Corn Belt
+cotton,35005,35,West
+cotton,35013,35,West
+cotton,35015,35,West
+cotton,35025,35,West
+cotton,37007,37,Delta/SE
+cotton,37013,37,Delta/SE
+cotton,37015,37,Delta/SE
+cotton,37017,37,Delta/SE
+cotton,37041,37,Delta/SE
+cotton,37045,37,Delta/SE
+cotton,37047,37,Delta/SE
+cotton,37049,37,Delta/SE
+cotton,37051,37,Delta/SE
+cotton,37061,37,Delta/SE
+cotton,37065,37,Delta/SE
+cotton,37069,37,Delta/SE
+cotton,37071,37,Delta/SE
+cotton,37073,37,Delta/SE
+cotton,37079,37,Delta/SE
+cotton,37083,37,Delta/SE
+cotton,37085,37,Delta/SE
+cotton,37091,37,Delta/SE
+cotton,37093,37,Delta/SE
+cotton,37095,37,Delta/SE
+cotton,37097,37,Delta/SE
+cotton,37101,37,Delta/SE
+cotton,37103,37,Delta/SE
+cotton,37105,37,Delta/SE
+cotton,37107,37,Delta/SE
+cotton,37109,37,Delta/SE
+cotton,37117,37,Delta/SE
+cotton,37123,37,Delta/SE
+cotton,37127,37,Delta/SE
+cotton,37131,37,Delta/SE
+cotton,37133,37,Delta/SE
+cotton,37139,37,Delta/SE
+cotton,37143,37,Delta/SE
+cotton,37147,37,Delta/SE
+cotton,37153,37,Delta/SE
+cotton,37155,37,Delta/SE
+cotton,37159,37,Delta/SE
+cotton,37161,37,Delta/SE
+cotton,37163,37,Delta/SE
+cotton,37165,37,Delta/SE
+cotton,37167,37,Delta/SE
+cotton,37179,37,Delta/SE
+cotton,37183,37,Delta/SE
+cotton,37185,37,Delta/SE
+cotton,37187,37,Delta/SE
+cotton,37191,37,Delta/SE
+cotton,37195,37,Delta/SE
+cotton,40009,40,Gt Plains
+cotton,40011,40,Gt Plains
+cotton,40015,40,Gt Plains
+cotton,40017,40,Gt Plains
+cotton,40027,40,Gt Plains
+cotton,40031,40,Gt Plains
+cotton,40033,40,Gt Plains
+cotton,40039,40,Gt Plains
+cotton,40043,40,Gt Plains
+cotton,40049,40,Gt Plains
+cotton,40051,40,Gt Plains
+cotton,40055,40,Gt Plains
+cotton,40057,40,Gt Plains
+cotton,40065,40,Gt Plains
+cotton,40067,40,Gt Plains
+cotton,40075,40,Gt Plains
+cotton,40087,40,Gt Plains
+cotton,40129,40,Gt Plains
+cotton,40137,40,Gt Plains
+cotton,40141,40,Gt Plains
+cotton,40149,40,Gt Plains
+cotton,45003,45,Delta/SE
+cotton,45005,45,Delta/SE
+cotton,45009,45,Delta/SE
+cotton,45011,45,Delta/SE
+cotton,45017,45,Delta/SE
+cotton,45027,45,Delta/SE
+cotton,45031,45,Delta/SE
+cotton,45033,45,Delta/SE
+cotton,45035,45,Delta/SE
+cotton,45041,45,Delta/SE
+cotton,45049,45,Delta/SE
+cotton,45061,45,Delta/SE
+cotton,45067,45,Delta/SE
+cotton,45069,45,Delta/SE
+cotton,45075,45,Delta/SE
+cotton,45085,45,Delta/SE
+cotton,45089,45,Delta/SE
+cotton,47017,47,Delta/SE
+cotton,47023,47,Delta/SE
+cotton,47033,47,Delta/SE
+cotton,47045,47,Delta/SE
+cotton,47047,47,Delta/SE
+cotton,47051,47,Delta/SE
+cotton,47053,47,Delta/SE
+cotton,47055,47,Delta/SE
+cotton,47069,47,Delta/SE
+cotton,47071,47,Delta/SE
+cotton,47075,47,Delta/SE
+cotton,47077,47,Delta/SE
+cotton,47079,47,Delta/SE
+cotton,47095,47,Delta/SE
+cotton,47097,47,Delta/SE
+cotton,47099,47,Delta/SE
+cotton,47103,47,Delta/SE
+cotton,47109,47,Delta/SE
+cotton,47113,47,Delta/SE
+cotton,47131,47,Delta/SE
+cotton,47149,47,Delta/SE
+cotton,47157,47,Delta/SE
+cotton,47167,47,Delta/SE
+cotton,47183,47,Delta/SE
+cotton,48003,48,Gt Plains
+cotton,48015,48,Gt Plains
+cotton,48017,48,Gt Plains
+cotton,48023,48,Gt Plains
+cotton,48025,48,Gt Plains
+cotton,48027,48,Gt Plains
+cotton,48033,48,Gt Plains
+cotton,48039,48,Gt Plains
+cotton,48041,48,Gt Plains
+cotton,48045,48,Gt Plains
+cotton,48051,48,Gt Plains
+cotton,48055,48,Gt Plains
+cotton,48057,48,Gt Plains
+cotton,48061,48,Gt Plains
+cotton,48069,48,Gt Plains
+cotton,48075,48,Gt Plains
+cotton,48079,48,Gt Plains
+cotton,48083,48,Gt Plains
+cotton,48087,48,Gt Plains
+cotton,48095,48,Gt Plains
+cotton,48101,48,Gt Plains
+cotton,48107,48,Gt Plains
+cotton,48115,48,Gt Plains
+cotton,48117,48,Gt Plains
+cotton,48119,48,Gt Plains
+cotton,48125,48,Gt Plains
+cotton,48129,48,Gt Plains
+cotton,48139,48,Gt Plains
+cotton,48141,48,Gt Plains
+cotton,48145,48,Gt Plains
+cotton,48151,48,Gt Plains
+cotton,48153,48,Gt Plains
+cotton,48157,48,Gt Plains
+cotton,48165,48,Gt Plains
+cotton,48169,48,Gt Plains
+cotton,48173,48,Gt Plains
+cotton,48189,48,Gt Plains
+cotton,48191,48,Gt Plains
+cotton,48197,48,Gt Plains
+cotton,48207,48,Gt Plains
+cotton,48215,48,Gt Plains
+cotton,48217,48,Gt Plains
+cotton,48219,48,Gt Plains
+cotton,48227,48,Gt Plains
+cotton,48229,48,Gt Plains
+cotton,48231,48,Gt Plains
+cotton,48239,48,Gt Plains
+cotton,48249,48,Gt Plains
+cotton,48253,48,Gt Plains
+cotton,48263,48,Gt Plains
+cotton,48273,48,Gt Plains
+cotton,48275,48,Gt Plains
+cotton,48277,48,Gt Plains
+cotton,48279,48,Gt Plains
+cotton,48293,48,Gt Plains
+cotton,48303,48,Gt Plains
+cotton,48305,48,Gt Plains
+cotton,48307,48,Gt Plains
+cotton,48309,48,Gt Plains
+cotton,48317,48,Gt Plains
+cotton,48321,48,Gt Plains
+cotton,48325,48,Gt Plains
+cotton,48329,48,Gt Plains
+cotton,48331,48,Gt Plains
+cotton,48335,48,Gt Plains
+cotton,48345,48,Gt Plains
+cotton,48349,48,Gt Plains
+cotton,48353,48,Gt Plains
+cotton,48355,48,Gt Plains
+cotton,48369,48,Gt Plains
+cotton,48371,48,Gt Plains
+cotton,48383,48,Gt Plains
+cotton,48389,48,Gt Plains
+cotton,48391,48,Gt Plains
+cotton,48395,48,Gt Plains
+cotton,48399,48,Gt Plains
+cotton,48409,48,Gt Plains
+cotton,48413,48,Gt Plains
+cotton,48415,48,Gt Plains
+cotton,48417,48,Gt Plains
+cotton,48433,48,Gt Plains
+cotton,48437,48,Gt Plains
+cotton,48441,48,Gt Plains
+cotton,48445,48,Gt Plains
+cotton,48447,48,Gt Plains
+cotton,48451,48,Gt Plains
+cotton,48453,48,Gt Plains
+cotton,48461,48,Gt Plains
+cotton,48463,48,Gt Plains
+cotton,48481,48,Gt Plains
+cotton,48483,48,Gt Plains
+cotton,48485,48,Gt Plains
+cotton,48487,48,Gt Plains
+cotton,48489,48,Gt Plains
+cotton,48491,48,Gt Plains
+cotton,48501,48,Gt Plains
+cotton,48507,48,Gt Plains
+cotton,51081,51,Delta/SE
+cotton,51175,51,Delta/SE
+sorghum,5021,5,Delta/SE
+sorghum,5035,5,Delta/SE
+sorghum,5037,5,Delta/SE
+sorghum,5055,5,Delta/SE
+sorghum,5077,5,Delta/SE
+sorghum,5093,5,Delta/SE
+sorghum,5107,5,Delta/SE
+sorghum,5147,5,Delta/SE
+sorghum,8001,8,West
+sorghum,8009,8,West
+sorghum,8011,8,West
+sorghum,8017,8,West
+sorghum,8025,8,West
+sorghum,8039,8,West
+sorghum,8041,8,West
+sorghum,8061,8,West
+sorghum,8063,8,West
+sorghum,8071,8,West
+sorghum,8073,8,West
+sorghum,8075,8,West
+sorghum,8087,8,West
+sorghum,8089,8,West
+sorghum,8095,8,West
+sorghum,8099,8,West
+sorghum,8101,8,West
+sorghum,8121,8,West
+sorghum,8123,8,West
+sorghum,8125,8,West
+sorghum,17025,17,Corn Belt
+sorghum,17027,17,Corn Belt
+sorghum,17051,17,Corn Belt
+sorghum,17065,17,Corn Belt
+sorghum,17077,17,Corn Belt
+sorghum,17081,17,Corn Belt
+sorghum,17121,17,Corn Belt
+sorghum,17133,17,Corn Belt
+sorghum,17157,17,Corn Belt
+sorghum,17163,17,Corn Belt
+sorghum,17189,17,Corn Belt
+sorghum,17191,17,Corn Belt
+sorghum,17193,17,Corn Belt
+sorghum,20001,20,Gt Plains
+sorghum,20003,20,Gt Plains
+sorghum,20005,20,Gt Plains
+sorghum,20007,20,Gt Plains
+sorghum,20009,20,Gt Plains
+sorghum,20011,20,Gt Plains
+sorghum,20013,20,Gt Plains
+sorghum,20015,20,Gt Plains
+sorghum,20017,20,Gt Plains
+sorghum,20019,20,Gt Plains
+sorghum,20021,20,Gt Plains
+sorghum,20023,20,Gt Plains
+sorghum,20025,20,Gt Plains
+sorghum,20027,20,Gt Plains
+sorghum,20029,20,Gt Plains
+sorghum,20031,20,Gt Plains
+sorghum,20033,20,Gt Plains
+sorghum,20035,20,Gt Plains
+sorghum,20037,20,Gt Plains
+sorghum,20039,20,Gt Plains
+sorghum,20041,20,Gt Plains
+sorghum,20043,20,Gt Plains
+sorghum,20045,20,Gt Plains
+sorghum,20047,20,Gt Plains
+sorghum,20049,20,Gt Plains
+sorghum,20051,20,Gt Plains
+sorghum,20053,20,Gt Plains
+sorghum,20055,20,Gt Plains
+sorghum,20057,20,Gt Plains
+sorghum,20059,20,Gt Plains
+sorghum,20061,20,Gt Plains
+sorghum,20063,20,Gt Plains
+sorghum,20065,20,Gt Plains
+sorghum,20067,20,Gt Plains
+sorghum,20069,20,Gt Plains
+sorghum,20071,20,Gt Plains
+sorghum,20073,20,Gt Plains
+sorghum,20075,20,Gt Plains
+sorghum,20077,20,Gt Plains
+sorghum,20079,20,Gt Plains
+sorghum,20081,20,Gt Plains
+sorghum,20083,20,Gt Plains
+sorghum,20085,20,Gt Plains
+sorghum,20087,20,Gt Plains
+sorghum,20089,20,Gt Plains
+sorghum,20091,20,Gt Plains
+sorghum,20093,20,Gt Plains
+sorghum,20095,20,Gt Plains
+sorghum,20097,20,Gt Plains
+sorghum,20099,20,Gt Plains
+sorghum,20101,20,Gt Plains
+sorghum,20103,20,Gt Plains
+sorghum,20105,20,Gt Plains
+sorghum,20107,20,Gt Plains
+sorghum,20109,20,Gt Plains
+sorghum,20111,20,Gt Plains
+sorghum,20113,20,Gt Plains
+sorghum,20115,20,Gt Plains
+sorghum,20117,20,Gt Plains
+sorghum,20119,20,Gt Plains
+sorghum,20121,20,Gt Plains
+sorghum,20123,20,Gt Plains
+sorghum,20125,20,Gt Plains
+sorghum,20127,20,Gt Plains
+sorghum,20129,20,Gt Plains
+sorghum,20131,20,Gt Plains
+sorghum,20133,20,Gt Plains
+sorghum,20135,20,Gt Plains
+sorghum,20137,20,Gt Plains
+sorghum,20139,20,Gt Plains
+sorghum,20141,20,Gt Plains
+sorghum,20143,20,Gt Plains
+sorghum,20145,20,Gt Plains
+sorghum,20147,20,Gt Plains
+sorghum,20149,20,Gt Plains
+sorghum,20151,20,Gt Plains
+sorghum,20153,20,Gt Plains
+sorghum,20155,20,Gt Plains
+sorghum,20157,20,Gt Plains
+sorghum,20159,20,Gt Plains
+sorghum,20161,20,Gt Plains
+sorghum,20163,20,Gt Plains
+sorghum,20165,20,Gt Plains
+sorghum,20167,20,Gt Plains
+sorghum,20169,20,Gt Plains
+sorghum,20171,20,Gt Plains
+sorghum,20173,20,Gt Plains
+sorghum,20175,20,Gt Plains
+sorghum,20177,20,Gt Plains
+sorghum,20179,20,Gt Plains
+sorghum,20181,20,Gt Plains
+sorghum,20183,20,Gt Plains
+sorghum,20185,20,Gt Plains
+sorghum,20187,20,Gt Plains
+sorghum,20189,20,Gt Plains
+sorghum,20191,20,Gt Plains
+sorghum,20193,20,Gt Plains
+sorghum,20195,20,Gt Plains
+sorghum,20197,20,Gt Plains
+sorghum,20199,20,Gt Plains
+sorghum,20201,20,Gt Plains
+sorghum,20203,20,Gt Plains
+sorghum,20205,20,Gt Plains
+sorghum,20207,20,Gt Plains
+sorghum,20209,20,Gt Plains
+sorghum,22009,22,Delta/SE
+sorghum,22025,22,Delta/SE
+sorghum,22029,22,Delta/SE
+sorghum,22067,22,Delta/SE
+sorghum,22079,22,Delta/SE
+sorghum,22083,22,Delta/SE
+sorghum,22097,22,Delta/SE
+sorghum,22107,22,Delta/SE
+sorghum,29007,29,Corn Belt
+sorghum,29011,29,Corn Belt
+sorghum,29013,29,Corn Belt
+sorghum,29015,29,Corn Belt
+sorghum,29017,29,Corn Belt
+sorghum,29019,29,Corn Belt
+sorghum,29023,29,Corn Belt
+sorghum,29025,29,Corn Belt
+sorghum,29027,29,Corn Belt
+sorghum,29031,29,Corn Belt
+sorghum,29033,29,Corn Belt
+sorghum,29037,29,Corn Belt
+sorghum,29039,29,Corn Belt
+sorghum,29053,29,Corn Belt
+sorghum,29057,29,Corn Belt
+sorghum,29061,29,Corn Belt
+sorghum,29063,29,Corn Belt
+sorghum,29069,29,Corn Belt
+sorghum,29071,29,Corn Belt
+sorghum,29073,29,Corn Belt
+sorghum,29079,29,Corn Belt
+sorghum,29083,29,Corn Belt
+sorghum,29097,29,Corn Belt
+sorghum,29101,29,Corn Belt
+sorghum,29109,29,Corn Belt
+sorghum,29113,29,Corn Belt
+sorghum,29115,29,Corn Belt
+sorghum,29117,29,Corn Belt
+sorghum,29121,29,Corn Belt
+sorghum,29127,29,Corn Belt
+sorghum,29133,29,Corn Belt
+sorghum,29135,29,Corn Belt
+sorghum,29137,29,Corn Belt
+sorghum,29139,29,Corn Belt
+sorghum,29143,29,Corn Belt
+sorghum,29145,29,Corn Belt
+sorghum,29151,29,Corn Belt
+sorghum,29155,29,Corn Belt
+sorghum,29157,29,Corn Belt
+sorghum,29159,29,Corn Belt
+sorghum,29163,29,Corn Belt
+sorghum,29173,29,Corn Belt
+sorghum,29175,29,Corn Belt
+sorghum,29181,29,Corn Belt
+sorghum,29185,29,Corn Belt
+sorghum,29201,29,Corn Belt
+sorghum,29205,29,Corn Belt
+sorghum,29207,29,Corn Belt
+sorghum,29217,29,Corn Belt
+sorghum,29219,29,Corn Belt
+sorghum,31001,31,Gt Plains
+sorghum,31003,31,Gt Plains
+sorghum,31007,31,Gt Plains
+sorghum,31011,31,Gt Plains
+sorghum,31013,31,Gt Plains
+sorghum,31015,31,Gt Plains
+sorghum,31017,31,Gt Plains
+sorghum,31019,31,Gt Plains
+sorghum,31021,31,Gt Plains
+sorghum,31023,31,Gt Plains
+sorghum,31025,31,Gt Plains
+sorghum,31027,31,Gt Plains
+sorghum,31029,31,Gt Plains
+sorghum,31031,31,Gt Plains
+sorghum,31033,31,Gt Plains
+sorghum,31035,31,Gt Plains
+sorghum,31037,31,Gt Plains
+sorghum,31039,31,Gt Plains
+sorghum,31041,31,Gt Plains
+sorghum,31043,31,Gt Plains
+sorghum,31045,31,Gt Plains
+sorghum,31047,31,Gt Plains
+sorghum,31049,31,Gt Plains
+sorghum,31051,31,Gt Plains
+sorghum,31053,31,Gt Plains
+sorghum,31055,31,Gt Plains
+sorghum,31057,31,Gt Plains
+sorghum,31059,31,Gt Plains
+sorghum,31061,31,Gt Plains
+sorghum,31063,31,Gt Plains
+sorghum,31065,31,Gt Plains
+sorghum,31067,31,Gt Plains
+sorghum,31069,31,Gt Plains
+sorghum,31071,31,Gt Plains
+sorghum,31073,31,Gt Plains
+sorghum,31077,31,Gt Plains
+sorghum,31079,31,Gt Plains
+sorghum,31081,31,Gt Plains
+sorghum,31083,31,Gt Plains
+sorghum,31085,31,Gt Plains
+sorghum,31087,31,Gt Plains
+sorghum,31089,31,Gt Plains
+sorghum,31093,31,Gt Plains
+sorghum,31095,31,Gt Plains
+sorghum,31097,31,Gt Plains
+sorghum,31099,31,Gt Plains
+sorghum,31101,31,Gt Plains
+sorghum,31103,31,Gt Plains
+sorghum,31105,31,Gt Plains
+sorghum,31107,31,Gt Plains
+sorghum,31109,31,Gt Plains
+sorghum,31111,31,Gt Plains
+sorghum,31113,31,Gt Plains
+sorghum,31115,31,Gt Plains
+sorghum,31119,31,Gt Plains
+sorghum,31121,31,Gt Plains
+sorghum,31123,31,Gt Plains
+sorghum,31125,31,Gt Plains
+sorghum,31127,31,Gt Plains
+sorghum,31129,31,Gt Plains
+sorghum,31131,31,Gt Plains
+sorghum,31133,31,Gt Plains
+sorghum,31135,31,Gt Plains
+sorghum,31137,31,Gt Plains
+sorghum,31139,31,Gt Plains
+sorghum,31141,31,Gt Plains
+sorghum,31143,31,Gt Plains
+sorghum,31145,31,Gt Plains
+sorghum,31147,31,Gt Plains
+sorghum,31151,31,Gt Plains
+sorghum,31153,31,Gt Plains
+sorghum,31155,31,Gt Plains
+sorghum,31159,31,Gt Plains
+sorghum,31161,31,Gt Plains
+sorghum,31163,31,Gt Plains
+sorghum,31167,31,Gt Plains
+sorghum,31169,31,Gt Plains
+sorghum,31173,31,Gt Plains
+sorghum,31175,31,Gt Plains
+sorghum,31177,31,Gt Plains
+sorghum,31179,31,Gt Plains
+sorghum,31181,31,Gt Plains
+sorghum,31183,31,Gt Plains
+sorghum,31185,31,Gt Plains
+sorghum,35005,35,West
+sorghum,35009,35,West
+sorghum,35015,35,West
+sorghum,35023,35,West
+sorghum,35025,35,West
+sorghum,35029,35,West
+sorghum,35037,35,West
+sorghum,35041,35,West
+sorghum,35059,35,West
+sorghum,40003,40,Gt Plains
+sorghum,40007,40,Gt Plains
+sorghum,40009,40,Gt Plains
+sorghum,40011,40,Gt Plains
+sorghum,40013,40,Gt Plains
+sorghum,40015,40,Gt Plains
+sorghum,40017,40,Gt Plains
+sorghum,40023,40,Gt Plains
+sorghum,40025,40,Gt Plains
+sorghum,40027,40,Gt Plains
+sorghum,40031,40,Gt Plains
+sorghum,40033,40,Gt Plains
+sorghum,40035,40,Gt Plains
+sorghum,40037,40,Gt Plains
+sorghum,40039,40,Gt Plains
+sorghum,40041,40,Gt Plains
+sorghum,40043,40,Gt Plains
+sorghum,40045,40,Gt Plains
+sorghum,40047,40,Gt Plains
+sorghum,40049,40,Gt Plains
+sorghum,40051,40,Gt Plains
+sorghum,40053,40,Gt Plains
+sorghum,40055,40,Gt Plains
+sorghum,40057,40,Gt Plains
+sorghum,40059,40,Gt Plains
+sorghum,40063,40,Gt Plains
+sorghum,40065,40,Gt Plains
+sorghum,40071,40,Gt Plains
+sorghum,40073,40,Gt Plains
+sorghum,40075,40,Gt Plains
+sorghum,40079,40,Gt Plains
+sorghum,40081,40,Gt Plains
+sorghum,40083,40,Gt Plains
+sorghum,40085,40,Gt Plains
+sorghum,40087,40,Gt Plains
+sorghum,40089,40,Gt Plains
+sorghum,40091,40,Gt Plains
+sorghum,40093,40,Gt Plains
+sorghum,40095,40,Gt Plains
+sorghum,40097,40,Gt Plains
+sorghum,40101,40,Gt Plains
+sorghum,40103,40,Gt Plains
+sorghum,40105,40,Gt Plains
+sorghum,40107,40,Gt Plains
+sorghum,40109,40,Gt Plains
+sorghum,40111,40,Gt Plains
+sorghum,40113,40,Gt Plains
+sorghum,40115,40,Gt Plains
+sorghum,40117,40,Gt Plains
+sorghum,40119,40,Gt Plains
+sorghum,40125,40,Gt Plains
+sorghum,40129,40,Gt Plains
+sorghum,40131,40,Gt Plains
+sorghum,40133,40,Gt Plains
+sorghum,40137,40,Gt Plains
+sorghum,40139,40,Gt Plains
+sorghum,40141,40,Gt Plains
+sorghum,40143,40,Gt Plains
+sorghum,40145,40,Gt Plains
+sorghum,40147,40,Gt Plains
+sorghum,40149,40,Gt Plains
+sorghum,40151,40,Gt Plains
+sorghum,40153,40,Gt Plains
+sorghum,46003,46,Gt Plains
+sorghum,46005,46,Gt Plains
+sorghum,46009,46,Gt Plains
+sorghum,46015,46,Gt Plains
+sorghum,46017,46,Gt Plains
+sorghum,46023,46,Gt Plains
+sorghum,46035,46,Gt Plains
+sorghum,46043,46,Gt Plains
+sorghum,46053,46,Gt Plains
+sorghum,46055,46,Gt Plains
+sorghum,46059,46,Gt Plains
+sorghum,46065,46,Gt Plains
+sorghum,46067,46,Gt Plains
+sorghum,46069,46,Gt Plains
+sorghum,46073,46,Gt Plains
+sorghum,46075,46,Gt Plains
+sorghum,46085,46,Gt Plains
+sorghum,46093,46,Gt Plains
+sorghum,46095,46,Gt Plains
+sorghum,46111,46,Gt Plains
+sorghum,46117,46,Gt Plains
+sorghum,46119,46,Gt Plains
+sorghum,46121,46,Gt Plains
+sorghum,46123,46,Gt Plains
+sorghum,48003,48,Gt Plains
+sorghum,48011,48,Gt Plains
+sorghum,48013,48,Gt Plains
+sorghum,48015,48,Gt Plains
+sorghum,48017,48,Gt Plains
+sorghum,48025,48,Gt Plains
+sorghum,48027,48,Gt Plains
+sorghum,48029,48,Gt Plains
+sorghum,48035,48,Gt Plains
+sorghum,48039,48,Gt Plains
+sorghum,48045,48,Gt Plains
+sorghum,48051,48,Gt Plains
+sorghum,48055,48,Gt Plains
+sorghum,48057,48,Gt Plains
+sorghum,48061,48,Gt Plains
+sorghum,48065,48,Gt Plains
+sorghum,48069,48,Gt Plains
+sorghum,48079,48,Gt Plains
+sorghum,48083,48,Gt Plains
+sorghum,48085,48,Gt Plains
+sorghum,48095,48,Gt Plains
+sorghum,48097,48,Gt Plains
+sorghum,48099,48,Gt Plains
+sorghum,48107,48,Gt Plains
+sorghum,48111,48,Gt Plains
+sorghum,48115,48,Gt Plains
+sorghum,48117,48,Gt Plains
+sorghum,48121,48,Gt Plains
+sorghum,48129,48,Gt Plains
+sorghum,48139,48,Gt Plains
+sorghum,48145,48,Gt Plains
+sorghum,48147,48,Gt Plains
+sorghum,48149,48,Gt Plains
+sorghum,48151,48,Gt Plains
+sorghum,48153,48,Gt Plains
+sorghum,48157,48,Gt Plains
+sorghum,48163,48,Gt Plains
+sorghum,48165,48,Gt Plains
+sorghum,48171,48,Gt Plains
+sorghum,48173,48,Gt Plains
+sorghum,48179,48,Gt Plains
+sorghum,48181,48,Gt Plains
+sorghum,48187,48,Gt Plains
+sorghum,48189,48,Gt Plains
+sorghum,48193,48,Gt Plains
+sorghum,48195,48,Gt Plains
+sorghum,48205,48,Gt Plains
+sorghum,48207,48,Gt Plains
+sorghum,48209,48,Gt Plains
+sorghum,48215,48,Gt Plains
+sorghum,48217,48,Gt Plains
+sorghum,48219,48,Gt Plains
+sorghum,48231,48,Gt Plains
+sorghum,48233,48,Gt Plains
+sorghum,48239,48,Gt Plains
+sorghum,48249,48,Gt Plains
+sorghum,48251,48,Gt Plains
+sorghum,48253,48,Gt Plains
+sorghum,48255,48,Gt Plains
+sorghum,48273,48,Gt Plains
+sorghum,48277,48,Gt Plains
+sorghum,48279,48,Gt Plains
+sorghum,48291,48,Gt Plains
+sorghum,48293,48,Gt Plains
+sorghum,48295,48,Gt Plains
+sorghum,48297,48,Gt Plains
+sorghum,48303,48,Gt Plains
+sorghum,48305,48,Gt Plains
+sorghum,48307,48,Gt Plains
+sorghum,48309,48,Gt Plains
+sorghum,48317,48,Gt Plains
+sorghum,48321,48,Gt Plains
+sorghum,48325,48,Gt Plains
+sorghum,48331,48,Gt Plains
+sorghum,48341,48,Gt Plains
+sorghum,48349,48,Gt Plains
+sorghum,48353,48,Gt Plains
+sorghum,48355,48,Gt Plains
+sorghum,48357,48,Gt Plains
+sorghum,48359,48,Gt Plains
+sorghum,48369,48,Gt Plains
+sorghum,48375,48,Gt Plains
+sorghum,48381,48,Gt Plains
+sorghum,48391,48,Gt Plains
+sorghum,48395,48,Gt Plains
+sorghum,48397,48,Gt Plains
+sorghum,48399,48,Gt Plains
+sorghum,48409,48,Gt Plains
+sorghum,48413,48,Gt Plains
+sorghum,48421,48,Gt Plains
+sorghum,48427,48,Gt Plains
+sorghum,48437,48,Gt Plains
+sorghum,48441,48,Gt Plains
+sorghum,48445,48,Gt Plains
+sorghum,48451,48,Gt Plains
+sorghum,48453,48,Gt Plains
+sorghum,48463,48,Gt Plains
+sorghum,48469,48,Gt Plains
+sorghum,48481,48,Gt Plains
+sorghum,48483,48,Gt Plains
+sorghum,48487,48,Gt Plains
+sorghum,48489,48,Gt Plains
+sorghum,48491,48,Gt Plains
+sorghum,48493,48,Gt Plains
+sorghum,48501,48,Gt Plains
+sorghum,48507,48,Gt Plains
+soybean,1001,1,Delta/SE
+soybean,1003,1,Delta/SE
+soybean,1009,1,Delta/SE
+soybean,1011,1,Delta/SE
+soybean,1013,1,Delta/SE
+soybean,1015,1,Delta/SE
+soybean,1019,1,Delta/SE
+soybean,1021,1,Delta/SE
+soybean,1029,1,Delta/SE
+soybean,1031,1,Delta/SE
+soybean,1033,1,Delta/SE
+soybean,1035,1,Delta/SE
+soybean,1039,1,Delta/SE
+soybean,1041,1,Delta/SE
+soybean,1043,1,Delta/SE
+soybean,1045,1,Delta/SE
+soybean,1047,1,Delta/SE
+soybean,1049,1,Delta/SE
+soybean,1051,1,Delta/SE
+soybean,1053,1,Delta/SE
+soybean,1055,1,Delta/SE
+soybean,1057,1,Delta/SE
+soybean,1059,1,Delta/SE
+soybean,1061,1,Delta/SE
+soybean,1063,1,Delta/SE
+soybean,1065,1,Delta/SE
+soybean,1067,1,Delta/SE
+soybean,1069,1,Delta/SE
+soybean,1071,1,Delta/SE
+soybean,1075,1,Delta/SE
+soybean,1077,1,Delta/SE
+soybean,1079,1,Delta/SE
+soybean,1083,1,Delta/SE
+soybean,1085,1,Delta/SE
+soybean,1087,1,Delta/SE
+soybean,1089,1,Delta/SE
+soybean,1091,1,Delta/SE
+soybean,1093,1,Delta/SE
+soybean,1095,1,Delta/SE
+soybean,1097,1,Delta/SE
+soybean,1099,1,Delta/SE
+soybean,1101,1,Delta/SE
+soybean,1103,1,Delta/SE
+soybean,1105,1,Delta/SE
+soybean,1107,1,Delta/SE
+soybean,1109,1,Delta/SE
+soybean,1113,1,Delta/SE
+soybean,1115,1,Delta/SE
+soybean,1117,1,Delta/SE
+soybean,1119,1,Delta/SE
+soybean,1121,1,Delta/SE
+soybean,1125,1,Delta/SE
+soybean,1127,1,Delta/SE
+soybean,1129,1,Delta/SE
+soybean,1131,1,Delta/SE
+soybean,5001,5,Delta/SE
+soybean,5003,5,Delta/SE
+soybean,5017,5,Delta/SE
+soybean,5019,5,Delta/SE
+soybean,5021,5,Delta/SE
+soybean,5029,5,Delta/SE
+soybean,5031,5,Delta/SE
+soybean,5033,5,Delta/SE
+soybean,5035,5,Delta/SE
+soybean,5037,5,Delta/SE
+soybean,5041,5,Delta/SE
+soybean,5043,5,Delta/SE
+soybean,5045,5,Delta/SE
+soybean,5047,5,Delta/SE
+soybean,5055,5,Delta/SE
+soybean,5057,5,Delta/SE
+soybean,5059,5,Delta/SE
+soybean,5063,5,Delta/SE
+soybean,5067,5,Delta/SE
+soybean,5069,5,Delta/SE
+soybean,5071,5,Delta/SE
+soybean,5073,5,Delta/SE
+soybean,5075,5,Delta/SE
+soybean,5077,5,Delta/SE
+soybean,5079,5,Delta/SE
+soybean,5081,5,Delta/SE
+soybean,5083,5,Delta/SE
+soybean,5085,5,Delta/SE
+soybean,5091,5,Delta/SE
+soybean,5093,5,Delta/SE
+soybean,5095,5,Delta/SE
+soybean,5099,5,Delta/SE
+soybean,5105,5,Delta/SE
+soybean,5107,5,Delta/SE
+soybean,5109,5,Delta/SE
+soybean,5111,5,Delta/SE
+soybean,5115,5,Delta/SE
+soybean,5117,5,Delta/SE
+soybean,5119,5,Delta/SE
+soybean,5121,5,Delta/SE
+soybean,5123,5,Delta/SE
+soybean,5125,5,Delta/SE
+soybean,5131,5,Delta/SE
+soybean,5133,5,Delta/SE
+soybean,5145,5,Delta/SE
+soybean,5147,5,Delta/SE
+soybean,5149,5,Delta/SE
+soybean,10001,10,Eastern
+soybean,10003,10,Eastern
+soybean,10005,10,Eastern
+soybean,12013,12,Delta/SE
+soybean,12033,12,Delta/SE
+soybean,12039,12,Delta/SE
+soybean,12059,12,Delta/SE
+soybean,12063,12,Delta/SE
+soybean,12065,12,Delta/SE
+soybean,12091,12,Delta/SE
+soybean,12113,12,Delta/SE
+soybean,12133,12,Delta/SE
+soybean,13001,13,Delta/SE
+soybean,13005,13,Delta/SE
+soybean,13015,13,Delta/SE
+soybean,13019,13,Delta/SE
+soybean,13021,13,Delta/SE
+soybean,13023,13,Delta/SE
+soybean,13027,13,Delta/SE
+soybean,13029,13,Delta/SE
+soybean,13031,13,Delta/SE
+soybean,13033,13,Delta/SE
+soybean,13043,13,Delta/SE
+soybean,13055,13,Delta/SE
+soybean,13069,13,Delta/SE
+soybean,13071,13,Delta/SE
+soybean,13075,13,Delta/SE
+soybean,13079,13,Delta/SE
+soybean,13081,13,Delta/SE
+soybean,13087,13,Delta/SE
+soybean,13091,13,Delta/SE
+soybean,13093,13,Delta/SE
+soybean,13095,13,Delta/SE
+soybean,13099,13,Delta/SE
+soybean,13103,13,Delta/SE
+soybean,13105,13,Delta/SE
+soybean,13107,13,Delta/SE
+soybean,13109,13,Delta/SE
+soybean,13115,13,Delta/SE
+soybean,13129,13,Delta/SE
+soybean,13131,13,Delta/SE
+soybean,13147,13,Delta/SE
+soybean,13151,13,Delta/SE
+soybean,13153,13,Delta/SE
+soybean,13155,13,Delta/SE
+soybean,13161,13,Delta/SE
+soybean,13163,13,Delta/SE
+soybean,13165,13,Delta/SE
+soybean,13167,13,Delta/SE
+soybean,13175,13,Delta/SE
+soybean,13177,13,Delta/SE
+soybean,13185,13,Delta/SE
+soybean,13193,13,Delta/SE
+soybean,13197,13,Delta/SE
+soybean,13201,13,Delta/SE
+soybean,13205,13,Delta/SE
+soybean,13209,13,Delta/SE
+soybean,13213,13,Delta/SE
+soybean,13225,13,Delta/SE
+soybean,13229,13,Delta/SE
+soybean,13233,13,Delta/SE
+soybean,13235,13,Delta/SE
+soybean,13243,13,Delta/SE
+soybean,13245,13,Delta/SE
+soybean,13251,13,Delta/SE
+soybean,13253,13,Delta/SE
+soybean,13261,13,Delta/SE
+soybean,13267,13,Delta/SE
+soybean,13269,13,Delta/SE
+soybean,13271,13,Delta/SE
+soybean,13273,13,Delta/SE
+soybean,13275,13,Delta/SE
+soybean,13277,13,Delta/SE
+soybean,13279,13,Delta/SE
+soybean,13287,13,Delta/SE
+soybean,13289,13,Delta/SE
+soybean,13295,13,Delta/SE
+soybean,13299,13,Delta/SE
+soybean,13303,13,Delta/SE
+soybean,13305,13,Delta/SE
+soybean,13309,13,Delta/SE
+soybean,13315,13,Delta/SE
+soybean,13321,13,Delta/SE
+soybean,17001,17,Corn Belt
+soybean,17003,17,Corn Belt
+soybean,17005,17,Corn Belt
+soybean,17007,17,Corn Belt
+soybean,17009,17,Corn Belt
+soybean,17011,17,Corn Belt
+soybean,17013,17,Corn Belt
+soybean,17015,17,Corn Belt
+soybean,17017,17,Corn Belt
+soybean,17019,17,Corn Belt
+soybean,17021,17,Corn Belt
+soybean,17023,17,Corn Belt
+soybean,17025,17,Corn Belt
+soybean,17027,17,Corn Belt
+soybean,17029,17,Corn Belt
+soybean,17031,17,Corn Belt
+soybean,17033,17,Corn Belt
+soybean,17035,17,Corn Belt
+soybean,17037,17,Corn Belt
+soybean,17039,17,Corn Belt
+soybean,17041,17,Corn Belt
+soybean,17043,17,Corn Belt
+soybean,17045,17,Corn Belt
+soybean,17047,17,Corn Belt
+soybean,17049,17,Corn Belt
+soybean,17051,17,Corn Belt
+soybean,17053,17,Corn Belt
+soybean,17055,17,Corn Belt
+soybean,17057,17,Corn Belt
+soybean,17059,17,Corn Belt
+soybean,17061,17,Corn Belt
+soybean,17063,17,Corn Belt
+soybean,17065,17,Corn Belt
+soybean,17067,17,Corn Belt
+soybean,17069,17,Corn Belt
+soybean,17071,17,Corn Belt
+soybean,17073,17,Corn Belt
+soybean,17075,17,Corn Belt
+soybean,17077,17,Corn Belt
+soybean,17079,17,Corn Belt
+soybean,17081,17,Corn Belt
+soybean,17083,17,Corn Belt
+soybean,17085,17,Corn Belt
+soybean,17087,17,Corn Belt
+soybean,17089,17,Corn Belt
+soybean,17091,17,Corn Belt
+soybean,17093,17,Corn Belt
+soybean,17095,17,Corn Belt
+soybean,17097,17,Corn Belt
+soybean,17099,17,Corn Belt
+soybean,17101,17,Corn Belt
+soybean,17103,17,Corn Belt
+soybean,17105,17,Corn Belt
+soybean,17107,17,Corn Belt
+soybean,17109,17,Corn Belt
+soybean,17111,17,Corn Belt
+soybean,17113,17,Corn Belt
+soybean,17115,17,Corn Belt
+soybean,17117,17,Corn Belt
+soybean,17119,17,Corn Belt
+soybean,17121,17,Corn Belt
+soybean,17123,17,Corn Belt
+soybean,17125,17,Corn Belt
+soybean,17127,17,Corn Belt
+soybean,17129,17,Corn Belt
+soybean,17131,17,Corn Belt
+soybean,17133,17,Corn Belt
+soybean,17135,17,Corn Belt
+soybean,17137,17,Corn Belt
+soybean,17139,17,Corn Belt
+soybean,17141,17,Corn Belt
+soybean,17143,17,Corn Belt
+soybean,17145,17,Corn Belt
+soybean,17147,17,Corn Belt
+soybean,17149,17,Corn Belt
+soybean,17151,17,Corn Belt
+soybean,17153,17,Corn Belt
+soybean,17155,17,Corn Belt
+soybean,17157,17,Corn Belt
+soybean,17159,17,Corn Belt
+soybean,17161,17,Corn Belt
+soybean,17163,17,Corn Belt
+soybean,17165,17,Corn Belt
+soybean,17167,17,Corn Belt
+soybean,17169,17,Corn Belt
+soybean,17171,17,Corn Belt
+soybean,17173,17,Corn Belt
+soybean,17175,17,Corn Belt
+soybean,17177,17,Corn Belt
+soybean,17179,17,Corn Belt
+soybean,17181,17,Corn Belt
+soybean,17183,17,Corn Belt
+soybean,17185,17,Corn Belt
+soybean,17187,17,Corn Belt
+soybean,17189,17,Corn Belt
+soybean,17191,17,Corn Belt
+soybean,17193,17,Corn Belt
+soybean,17195,17,Corn Belt
+soybean,17197,17,Corn Belt
+soybean,17199,17,Corn Belt
+soybean,17201,17,Corn Belt
+soybean,17203,17,Corn Belt
+soybean,18001,18,Corn Belt
+soybean,18003,18,Corn Belt
+soybean,18005,18,Corn Belt
+soybean,18007,18,Corn Belt
+soybean,18009,18,Corn Belt
+soybean,18011,18,Corn Belt
+soybean,18013,18,Corn Belt
+soybean,18015,18,Corn Belt
+soybean,18017,18,Corn Belt
+soybean,18019,18,Corn Belt
+soybean,18021,18,Corn Belt
+soybean,18023,18,Corn Belt
+soybean,18025,18,Corn Belt
+soybean,18027,18,Corn Belt
+soybean,18029,18,Corn Belt
+soybean,18031,18,Corn Belt
+soybean,18033,18,Corn Belt
+soybean,18035,18,Corn Belt
+soybean,18037,18,Corn Belt
+soybean,18039,18,Corn Belt
+soybean,18041,18,Corn Belt
+soybean,18043,18,Corn Belt
+soybean,18045,18,Corn Belt
+soybean,18047,18,Corn Belt
+soybean,18049,18,Corn Belt
+soybean,18051,18,Corn Belt
+soybean,18053,18,Corn Belt
+soybean,18055,18,Corn Belt
+soybean,18057,18,Corn Belt
+soybean,18059,18,Corn Belt
+soybean,18061,18,Corn Belt
+soybean,18063,18,Corn Belt
+soybean,18065,18,Corn Belt
+soybean,18067,18,Corn Belt
+soybean,18069,18,Corn Belt
+soybean,18071,18,Corn Belt
+soybean,18073,18,Corn Belt
+soybean,18075,18,Corn Belt
+soybean,18077,18,Corn Belt
+soybean,18079,18,Corn Belt
+soybean,18081,18,Corn Belt
+soybean,18083,18,Corn Belt
+soybean,18085,18,Corn Belt
+soybean,18087,18,Corn Belt
+soybean,18089,18,Corn Belt
+soybean,18091,18,Corn Belt
+soybean,18093,18,Corn Belt
+soybean,18095,18,Corn Belt
+soybean,18097,18,Corn Belt
+soybean,18099,18,Corn Belt
+soybean,18101,18,Corn Belt
+soybean,18103,18,Corn Belt
+soybean,18105,18,Corn Belt
+soybean,18107,18,Corn Belt
+soybean,18109,18,Corn Belt
+soybean,18111,18,Corn Belt
+soybean,18113,18,Corn Belt
+soybean,18115,18,Corn Belt
+soybean,18117,18,Corn Belt
+soybean,18119,18,Corn Belt
+soybean,18121,18,Corn Belt
+soybean,18123,18,Corn Belt
+soybean,18125,18,Corn Belt
+soybean,18127,18,Corn Belt
+soybean,18129,18,Corn Belt
+soybean,18131,18,Corn Belt
+soybean,18133,18,Corn Belt
+soybean,18135,18,Corn Belt
+soybean,18137,18,Corn Belt
+soybean,18139,18,Corn Belt
+soybean,18141,18,Corn Belt
+soybean,18143,18,Corn Belt
+soybean,18145,18,Corn Belt
+soybean,18147,18,Corn Belt
+soybean,18149,18,Corn Belt
+soybean,18151,18,Corn Belt
+soybean,18153,18,Corn Belt
+soybean,18155,18,Corn Belt
+soybean,18157,18,Corn Belt
+soybean,18159,18,Corn Belt
+soybean,18161,18,Corn Belt
+soybean,18163,18,Corn Belt
+soybean,18165,18,Corn Belt
+soybean,18167,18,Corn Belt
+soybean,18169,18,Corn Belt
+soybean,18171,18,Corn Belt
+soybean,18173,18,Corn Belt
+soybean,18175,18,Corn Belt
+soybean,18177,18,Corn Belt
+soybean,18179,18,Corn Belt
+soybean,18181,18,Corn Belt
+soybean,18183,18,Corn Belt
+soybean,19001,19,Corn Belt
+soybean,19003,19,Corn Belt
+soybean,19005,19,Corn Belt
+soybean,19007,19,Corn Belt
+soybean,19009,19,Corn Belt
+soybean,19011,19,Corn Belt
+soybean,19013,19,Corn Belt
+soybean,19015,19,Corn Belt
+soybean,19017,19,Corn Belt
+soybean,19019,19,Corn Belt
+soybean,19021,19,Corn Belt
+soybean,19023,19,Corn Belt
+soybean,19025,19,Corn Belt
+soybean,19027,19,Corn Belt
+soybean,19029,19,Corn Belt
+soybean,19031,19,Corn Belt
+soybean,19033,19,Corn Belt
+soybean,19035,19,Corn Belt
+soybean,19037,19,Corn Belt
+soybean,19039,19,Corn Belt
+soybean,19041,19,Corn Belt
+soybean,19043,19,Corn Belt
+soybean,19045,19,Corn Belt
+soybean,19047,19,Corn Belt
+soybean,19049,19,Corn Belt
+soybean,19051,19,Corn Belt
+soybean,19053,19,Corn Belt
+soybean,19055,19,Corn Belt
+soybean,19057,19,Corn Belt
+soybean,19059,19,Corn Belt
+soybean,19061,19,Corn Belt
+soybean,19063,19,Corn Belt
+soybean,19065,19,Corn Belt
+soybean,19067,19,Corn Belt
+soybean,19069,19,Corn Belt
+soybean,19071,19,Corn Belt
+soybean,19073,19,Corn Belt
+soybean,19075,19,Corn Belt
+soybean,19077,19,Corn Belt
+soybean,19079,19,Corn Belt
+soybean,19081,19,Corn Belt
+soybean,19083,19,Corn Belt
+soybean,19085,19,Corn Belt
+soybean,19087,19,Corn Belt
+soybean,19089,19,Corn Belt
+soybean,19091,19,Corn Belt
+soybean,19093,19,Corn Belt
+soybean,19095,19,Corn Belt
+soybean,19097,19,Corn Belt
+soybean,19099,19,Corn Belt
+soybean,19101,19,Corn Belt
+soybean,19103,19,Corn Belt
+soybean,19105,19,Corn Belt
+soybean,19107,19,Corn Belt
+soybean,19109,19,Corn Belt
+soybean,19111,19,Corn Belt
+soybean,19113,19,Corn Belt
+soybean,19115,19,Corn Belt
+soybean,19117,19,Corn Belt
+soybean,19119,19,Corn Belt
+soybean,19121,19,Corn Belt
+soybean,19123,19,Corn Belt
+soybean,19125,19,Corn Belt
+soybean,19127,19,Corn Belt
+soybean,19129,19,Corn Belt
+soybean,19131,19,Corn Belt
+soybean,19133,19,Corn Belt
+soybean,19135,19,Corn Belt
+soybean,19137,19,Corn Belt
+soybean,19139,19,Corn Belt
+soybean,19141,19,Corn Belt
+soybean,19143,19,Corn Belt
+soybean,19145,19,Corn Belt
+soybean,19147,19,Corn Belt
+soybean,19149,19,Corn Belt
+soybean,19151,19,Corn Belt
+soybean,19153,19,Corn Belt
+soybean,19155,19,Corn Belt
+soybean,19157,19,Corn Belt
+soybean,19159,19,Corn Belt
+soybean,19161,19,Corn Belt
+soybean,19163,19,Corn Belt
+soybean,19165,19,Corn Belt
+soybean,19167,19,Corn Belt
+soybean,19169,19,Corn Belt
+soybean,19171,19,Corn Belt
+soybean,19173,19,Corn Belt
+soybean,19175,19,Corn Belt
+soybean,19177,19,Corn Belt
+soybean,19179,19,Corn Belt
+soybean,19181,19,Corn Belt
+soybean,19183,19,Corn Belt
+soybean,19185,19,Corn Belt
+soybean,19187,19,Corn Belt
+soybean,19189,19,Corn Belt
+soybean,19191,19,Corn Belt
+soybean,19193,19,Corn Belt
+soybean,19195,19,Corn Belt
+soybean,19197,19,Corn Belt
+soybean,20001,20,Gt Plains
+soybean,20003,20,Gt Plains
+soybean,20005,20,Gt Plains
+soybean,20007,20,Gt Plains
+soybean,20009,20,Gt Plains
+soybean,20011,20,Gt Plains
+soybean,20013,20,Gt Plains
+soybean,20015,20,Gt Plains
+soybean,20017,20,Gt Plains
+soybean,20019,20,Gt Plains
+soybean,20021,20,Gt Plains
+soybean,20023,20,Gt Plains
+soybean,20027,20,Gt Plains
+soybean,20029,20,Gt Plains
+soybean,20031,20,Gt Plains
+soybean,20035,20,Gt Plains
+soybean,20037,20,Gt Plains
+soybean,20041,20,Gt Plains
+soybean,20043,20,Gt Plains
+soybean,20045,20,Gt Plains
+soybean,20047,20,Gt Plains
+soybean,20049,20,Gt Plains
+soybean,20051,20,Gt Plains
+soybean,20053,20,Gt Plains
+soybean,20055,20,Gt Plains
+soybean,20057,20,Gt Plains
+soybean,20059,20,Gt Plains
+soybean,20061,20,Gt Plains
+soybean,20065,20,Gt Plains
+soybean,20067,20,Gt Plains
+soybean,20069,20,Gt Plains
+soybean,20073,20,Gt Plains
+soybean,20077,20,Gt Plains
+soybean,20079,20,Gt Plains
+soybean,20081,20,Gt Plains
+soybean,20083,20,Gt Plains
+soybean,20085,20,Gt Plains
+soybean,20087,20,Gt Plains
+soybean,20089,20,Gt Plains
+soybean,20091,20,Gt Plains
+soybean,20093,20,Gt Plains
+soybean,20095,20,Gt Plains
+soybean,20097,20,Gt Plains
+soybean,20099,20,Gt Plains
+soybean,20101,20,Gt Plains
+soybean,20103,20,Gt Plains
+soybean,20105,20,Gt Plains
+soybean,20107,20,Gt Plains
+soybean,20111,20,Gt Plains
+soybean,20113,20,Gt Plains
+soybean,20115,20,Gt Plains
+soybean,20117,20,Gt Plains
+soybean,20119,20,Gt Plains
+soybean,20121,20,Gt Plains
+soybean,20123,20,Gt Plains
+soybean,20125,20,Gt Plains
+soybean,20127,20,Gt Plains
+soybean,20131,20,Gt Plains
+soybean,20133,20,Gt Plains
+soybean,20137,20,Gt Plains
+soybean,20139,20,Gt Plains
+soybean,20141,20,Gt Plains
+soybean,20143,20,Gt Plains
+soybean,20145,20,Gt Plains
+soybean,20147,20,Gt Plains
+soybean,20149,20,Gt Plains
+soybean,20151,20,Gt Plains
+soybean,20155,20,Gt Plains
+soybean,20157,20,Gt Plains
+soybean,20159,20,Gt Plains
+soybean,20161,20,Gt Plains
+soybean,20163,20,Gt Plains
+soybean,20165,20,Gt Plains
+soybean,20167,20,Gt Plains
+soybean,20169,20,Gt Plains
+soybean,20171,20,Gt Plains
+soybean,20173,20,Gt Plains
+soybean,20175,20,Gt Plains
+soybean,20177,20,Gt Plains
+soybean,20179,20,Gt Plains
+soybean,20181,20,Gt Plains
+soybean,20183,20,Gt Plains
+soybean,20185,20,Gt Plains
+soybean,20189,20,Gt Plains
+soybean,20191,20,Gt Plains
+soybean,20193,20,Gt Plains
+soybean,20197,20,Gt Plains
+soybean,20201,20,Gt Plains
+soybean,20203,20,Gt Plains
+soybean,20205,20,Gt Plains
+soybean,20207,20,Gt Plains
+soybean,20209,20,Gt Plains
+soybean,21001,21,Delta/SE
+soybean,21003,21,Delta/SE
+soybean,21007,21,Delta/SE
+soybean,21009,21,Delta/SE
+soybean,21011,21,Delta/SE
+soybean,21015,21,Delta/SE
+soybean,21017,21,Delta/SE
+soybean,21021,21,Delta/SE
+soybean,21027,21,Delta/SE
+soybean,21029,21,Delta/SE
+soybean,21031,21,Delta/SE
+soybean,21033,21,Delta/SE
+soybean,21035,21,Delta/SE
+soybean,21039,21,Delta/SE
+soybean,21041,21,Delta/SE
+soybean,21045,21,Delta/SE
+soybean,21047,21,Delta/SE
+soybean,21049,21,Delta/SE
+soybean,21055,21,Delta/SE
+soybean,21059,21,Delta/SE
+soybean,21061,21,Delta/SE
+soybean,21067,21,Delta/SE
+soybean,21069,21,Delta/SE
+soybean,21073,21,Delta/SE
+soybean,21075,21,Delta/SE
+soybean,21083,21,Delta/SE
+soybean,21085,21,Delta/SE
+soybean,21087,21,Delta/SE
+soybean,21091,21,Delta/SE
+soybean,21093,21,Delta/SE
+soybean,21097,21,Delta/SE
+soybean,21099,21,Delta/SE
+soybean,21101,21,Delta/SE
+soybean,21103,21,Delta/SE
+soybean,21105,21,Delta/SE
+soybean,21107,21,Delta/SE
+soybean,21111,21,Delta/SE
+soybean,21113,21,Delta/SE
+soybean,21123,21,Delta/SE
+soybean,21135,21,Delta/SE
+soybean,21137,21,Delta/SE
+soybean,21139,21,Delta/SE
+soybean,21141,21,Delta/SE
+soybean,21143,21,Delta/SE
+soybean,21145,21,Delta/SE
+soybean,21149,21,Delta/SE
+soybean,21155,21,Delta/SE
+soybean,21157,21,Delta/SE
+soybean,21161,21,Delta/SE
+soybean,21163,21,Delta/SE
+soybean,21167,21,Delta/SE
+soybean,21169,21,Delta/SE
+soybean,21177,21,Delta/SE
+soybean,21179,21,Delta/SE
+soybean,21183,21,Delta/SE
+soybean,21185,21,Delta/SE
+soybean,21191,21,Delta/SE
+soybean,21199,21,Delta/SE
+soybean,21207,21,Delta/SE
+soybean,21209,21,Delta/SE
+soybean,21211,21,Delta/SE
+soybean,21213,21,Delta/SE
+soybean,21215,21,Delta/SE
+soybean,21217,21,Delta/SE
+soybean,21219,21,Delta/SE
+soybean,21221,21,Delta/SE
+soybean,21223,21,Delta/SE
+soybean,21225,21,Delta/SE
+soybean,21227,21,Delta/SE
+soybean,21229,21,Delta/SE
+soybean,21231,21,Delta/SE
+soybean,21233,21,Delta/SE
+soybean,21239,21,Delta/SE
+soybean,22001,22,Delta/SE
+soybean,22003,22,Delta/SE
+soybean,22009,22,Delta/SE
+soybean,22011,22,Delta/SE
+soybean,22015,22,Delta/SE
+soybean,22017,22,Delta/SE
+soybean,22019,22,Delta/SE
+soybean,22021,22,Delta/SE
+soybean,22025,22,Delta/SE
+soybean,22029,22,Delta/SE
+soybean,22035,22,Delta/SE
+soybean,22039,22,Delta/SE
+soybean,22041,22,Delta/SE
+soybean,22043,22,Delta/SE
+soybean,22045,22,Delta/SE
+soybean,22047,22,Delta/SE
+soybean,22053,22,Delta/SE
+soybean,22055,22,Delta/SE
+soybean,22065,22,Delta/SE
+soybean,22067,22,Delta/SE
+soybean,22069,22,Delta/SE
+soybean,22073,22,Delta/SE
+soybean,22077,22,Delta/SE
+soybean,22079,22,Delta/SE
+soybean,22081,22,Delta/SE
+soybean,22083,22,Delta/SE
+soybean,22097,22,Delta/SE
+soybean,22099,22,Delta/SE
+soybean,22107,22,Delta/SE
+soybean,22113,22,Delta/SE
+soybean,22121,22,Delta/SE
+soybean,22123,22,Delta/SE
+soybean,24003,24,Eastern
+soybean,24005,24,Eastern
+soybean,24009,24,Eastern
+soybean,24011,24,Eastern
+soybean,24013,24,Eastern
+soybean,24015,24,Eastern
+soybean,24017,24,Eastern
+soybean,24019,24,Eastern
+soybean,24021,24,Eastern
+soybean,24025,24,Eastern
+soybean,24029,24,Eastern
+soybean,24031,24,Eastern
+soybean,24033,24,Eastern
+soybean,24035,24,Eastern
+soybean,24037,24,Eastern
+soybean,24039,24,Eastern
+soybean,24041,24,Eastern
+soybean,24043,24,Eastern
+soybean,24045,24,Eastern
+soybean,24047,24,Eastern
+soybean,26005,26,Corn Belt
+soybean,26011,26,Corn Belt
+soybean,26015,26,Corn Belt
+soybean,26017,26,Corn Belt
+soybean,26021,26,Corn Belt
+soybean,26023,26,Corn Belt
+soybean,26025,26,Corn Belt
+soybean,26027,26,Corn Belt
+soybean,26037,26,Corn Belt
+soybean,26045,26,Corn Belt
+soybean,26049,26,Corn Belt
+soybean,26051,26,Corn Belt
+soybean,26057,26,Corn Belt
+soybean,26059,26,Corn Belt
+soybean,26063,26,Corn Belt
+soybean,26065,26,Corn Belt
+soybean,26067,26,Corn Belt
+soybean,26073,26,Corn Belt
+soybean,26075,26,Corn Belt
+soybean,26077,26,Corn Belt
+soybean,26081,26,Corn Belt
+soybean,26087,26,Corn Belt
+soybean,26091,26,Corn Belt
+soybean,26093,26,Corn Belt
+soybean,26099,26,Corn Belt
+soybean,26105,26,Corn Belt
+soybean,26107,26,Corn Belt
+soybean,26111,26,Corn Belt
+soybean,26115,26,Corn Belt
+soybean,26117,26,Corn Belt
+soybean,26121,26,Corn Belt
+soybean,26123,26,Corn Belt
+soybean,26125,26,Corn Belt
+soybean,26139,26,Corn Belt
+soybean,26145,26,Corn Belt
+soybean,26147,26,Corn Belt
+soybean,26149,26,Corn Belt
+soybean,26151,26,Corn Belt
+soybean,26155,26,Corn Belt
+soybean,26157,26,Corn Belt
+soybean,26159,26,Corn Belt
+soybean,26161,26,Corn Belt
+soybean,26163,26,Corn Belt
+soybean,27001,27,Corn Belt
+soybean,27003,27,Corn Belt
+soybean,27005,27,Corn Belt
+soybean,27009,27,Corn Belt
+soybean,27011,27,Corn Belt
+soybean,27013,27,Corn Belt
+soybean,27015,27,Corn Belt
+soybean,27019,27,Corn Belt
+soybean,27023,27,Corn Belt
+soybean,27025,27,Corn Belt
+soybean,27027,27,Corn Belt
+soybean,27029,27,Corn Belt
+soybean,27033,27,Corn Belt
+soybean,27035,27,Corn Belt
+soybean,27037,27,Corn Belt
+soybean,27039,27,Corn Belt
+soybean,27041,27,Corn Belt
+soybean,27043,27,Corn Belt
+soybean,27045,27,Corn Belt
+soybean,27047,27,Corn Belt
+soybean,27049,27,Corn Belt
+soybean,27051,27,Corn Belt
+soybean,27053,27,Corn Belt
+soybean,27055,27,Corn Belt
+soybean,27059,27,Corn Belt
+soybean,27063,27,Corn Belt
+soybean,27065,27,Corn Belt
+soybean,27067,27,Corn Belt
+soybean,27069,27,Corn Belt
+soybean,27073,27,Corn Belt
+soybean,27079,27,Corn Belt
+soybean,27081,27,Corn Belt
+soybean,27083,27,Corn Belt
+soybean,27085,27,Corn Belt
+soybean,27087,27,Corn Belt
+soybean,27089,27,Corn Belt
+soybean,27091,27,Corn Belt
+soybean,27093,27,Corn Belt
+soybean,27095,27,Corn Belt
+soybean,27097,27,Corn Belt
+soybean,27099,27,Corn Belt
+soybean,27101,27,Corn Belt
+soybean,27103,27,Corn Belt
+soybean,27105,27,Corn Belt
+soybean,27107,27,Corn Belt
+soybean,27109,27,Corn Belt
+soybean,27111,27,Corn Belt
+soybean,27113,27,Corn Belt
+soybean,27115,27,Corn Belt
+soybean,27117,27,Corn Belt
+soybean,27119,27,Corn Belt
+soybean,27121,27,Corn Belt
+soybean,27125,27,Corn Belt
+soybean,27127,27,Corn Belt
+soybean,27129,27,Corn Belt
+soybean,27131,27,Corn Belt
+soybean,27133,27,Corn Belt
+soybean,27135,27,Corn Belt
+soybean,27139,27,Corn Belt
+soybean,27141,27,Corn Belt
+soybean,27143,27,Corn Belt
+soybean,27145,27,Corn Belt
+soybean,27147,27,Corn Belt
+soybean,27149,27,Corn Belt
+soybean,27151,27,Corn Belt
+soybean,27153,27,Corn Belt
+soybean,27155,27,Corn Belt
+soybean,27157,27,Corn Belt
+soybean,27159,27,Corn Belt
+soybean,27161,27,Corn Belt
+soybean,27163,27,Corn Belt
+soybean,27165,27,Corn Belt
+soybean,27167,27,Corn Belt
+soybean,27169,27,Corn Belt
+soybean,27171,27,Corn Belt
+soybean,27173,27,Corn Belt
+soybean,28001,28,Delta/SE
+soybean,28003,28,Delta/SE
+soybean,28007,28,Delta/SE
+soybean,28009,28,Delta/SE
+soybean,28011,28,Delta/SE
+soybean,28013,28,Delta/SE
+soybean,28015,28,Delta/SE
+soybean,28017,28,Delta/SE
+soybean,28021,28,Delta/SE
+soybean,28025,28,Delta/SE
+soybean,28027,28,Delta/SE
+soybean,28031,28,Delta/SE
+soybean,28033,28,Delta/SE
+soybean,28039,28,Delta/SE
+soybean,28043,28,Delta/SE
+soybean,28049,28,Delta/SE
+soybean,28051,28,Delta/SE
+soybean,28053,28,Delta/SE
+soybean,28055,28,Delta/SE
+soybean,28057,28,Delta/SE
+soybean,28063,28,Delta/SE
+soybean,28071,28,Delta/SE
+soybean,28079,28,Delta/SE
+soybean,28081,28,Delta/SE
+soybean,28083,28,Delta/SE
+soybean,28087,28,Delta/SE
+soybean,28089,28,Delta/SE
+soybean,28093,28,Delta/SE
+soybean,28095,28,Delta/SE
+soybean,28097,28,Delta/SE
+soybean,28103,28,Delta/SE
+soybean,28105,28,Delta/SE
+soybean,28107,28,Delta/SE
+soybean,28115,28,Delta/SE
+soybean,28117,28,Delta/SE
+soybean,28119,28,Delta/SE
+soybean,28121,28,Delta/SE
+soybean,28123,28,Delta/SE
+soybean,28125,28,Delta/SE
+soybean,28133,28,Delta/SE
+soybean,28135,28,Delta/SE
+soybean,28137,28,Delta/SE
+soybean,28139,28,Delta/SE
+soybean,28141,28,Delta/SE
+soybean,28143,28,Delta/SE
+soybean,28145,28,Delta/SE
+soybean,28149,28,Delta/SE
+soybean,28151,28,Delta/SE
+soybean,28155,28,Delta/SE
+soybean,28161,28,Delta/SE
+soybean,28163,28,Delta/SE
+soybean,29001,29,Corn Belt
+soybean,29003,29,Corn Belt
+soybean,29005,29,Corn Belt
+soybean,29007,29,Corn Belt
+soybean,29009,29,Corn Belt
+soybean,29011,29,Corn Belt
+soybean,29013,29,Corn Belt
+soybean,29015,29,Corn Belt
+soybean,29017,29,Corn Belt
+soybean,29019,29,Corn Belt
+soybean,29021,29,Corn Belt
+soybean,29023,29,Corn Belt
+soybean,29025,29,Corn Belt
+soybean,29027,29,Corn Belt
+soybean,29031,29,Corn Belt
+soybean,29033,29,Corn Belt
+soybean,29037,29,Corn Belt
+soybean,29039,29,Corn Belt
+soybean,29041,29,Corn Belt
+soybean,29045,29,Corn Belt
+soybean,29047,29,Corn Belt
+soybean,29049,29,Corn Belt
+soybean,29051,29,Corn Belt
+soybean,29053,29,Corn Belt
+soybean,29057,29,Corn Belt
+soybean,29059,29,Corn Belt
+soybean,29061,29,Corn Belt
+soybean,29063,29,Corn Belt
+soybean,29069,29,Corn Belt
+soybean,29071,29,Corn Belt
+soybean,29073,29,Corn Belt
+soybean,29075,29,Corn Belt
+soybean,29077,29,Corn Belt
+soybean,29079,29,Corn Belt
+soybean,29081,29,Corn Belt
+soybean,29083,29,Corn Belt
+soybean,29085,29,Corn Belt
+soybean,29087,29,Corn Belt
+soybean,29089,29,Corn Belt
+soybean,29095,29,Corn Belt
+soybean,29097,29,Corn Belt
+soybean,29099,29,Corn Belt
+soybean,29101,29,Corn Belt
+soybean,29103,29,Corn Belt
+soybean,29105,29,Corn Belt
+soybean,29107,29,Corn Belt
+soybean,29109,29,Corn Belt
+soybean,29111,29,Corn Belt
+soybean,29113,29,Corn Belt
+soybean,29115,29,Corn Belt
+soybean,29117,29,Corn Belt
+soybean,29121,29,Corn Belt
+soybean,29125,29,Corn Belt
+soybean,29127,29,Corn Belt
+soybean,29129,29,Corn Belt
+soybean,29131,29,Corn Belt
+soybean,29133,29,Corn Belt
+soybean,29135,29,Corn Belt
+soybean,29137,29,Corn Belt
+soybean,29139,29,Corn Belt
+soybean,29141,29,Corn Belt
+soybean,29143,29,Corn Belt
+soybean,29145,29,Corn Belt
+soybean,29147,29,Corn Belt
+soybean,29151,29,Corn Belt
+soybean,29155,29,Corn Belt
+soybean,29157,29,Corn Belt
+soybean,29159,29,Corn Belt
+soybean,29163,29,Corn Belt
+soybean,29165,29,Corn Belt
+soybean,29167,29,Corn Belt
+soybean,29171,29,Corn Belt
+soybean,29173,29,Corn Belt
+soybean,29175,29,Corn Belt
+soybean,29177,29,Corn Belt
+soybean,29181,29,Corn Belt
+soybean,29183,29,Corn Belt
+soybean,29185,29,Corn Belt
+soybean,29186,29,Corn Belt
+soybean,29187,29,Corn Belt
+soybean,29189,29,Corn Belt
+soybean,29195,29,Corn Belt
+soybean,29197,29,Corn Belt
+soybean,29199,29,Corn Belt
+soybean,29201,29,Corn Belt
+soybean,29205,29,Corn Belt
+soybean,29207,29,Corn Belt
+soybean,29211,29,Corn Belt
+soybean,29217,29,Corn Belt
+soybean,29219,29,Corn Belt
+soybean,29223,29,Corn Belt
+soybean,29227,29,Corn Belt
+soybean,31001,31,Gt Plains
+soybean,31003,31,Gt Plains
+soybean,31011,31,Gt Plains
+soybean,31015,31,Gt Plains
+soybean,31017,31,Gt Plains
+soybean,31019,31,Gt Plains
+soybean,31021,31,Gt Plains
+soybean,31023,31,Gt Plains
+soybean,31025,31,Gt Plains
+soybean,31027,31,Gt Plains
+soybean,31029,31,Gt Plains
+soybean,31035,31,Gt Plains
+soybean,31037,31,Gt Plains
+soybean,31039,31,Gt Plains
+soybean,31041,31,Gt Plains
+soybean,31043,31,Gt Plains
+soybean,31047,31,Gt Plains
+soybean,31051,31,Gt Plains
+soybean,31053,31,Gt Plains
+soybean,31055,31,Gt Plains
+soybean,31059,31,Gt Plains
+soybean,31061,31,Gt Plains
+soybean,31063,31,Gt Plains
+soybean,31065,31,Gt Plains
+soybean,31067,31,Gt Plains
+soybean,31071,31,Gt Plains
+soybean,31073,31,Gt Plains
+soybean,31077,31,Gt Plains
+soybean,31079,31,Gt Plains
+soybean,31081,31,Gt Plains
+soybean,31083,31,Gt Plains
+soybean,31087,31,Gt Plains
+soybean,31089,31,Gt Plains
+soybean,31093,31,Gt Plains
+soybean,31095,31,Gt Plains
+soybean,31097,31,Gt Plains
+soybean,31099,31,Gt Plains
+soybean,31101,31,Gt Plains
+soybean,31107,31,Gt Plains
+soybean,31109,31,Gt Plains
+soybean,31111,31,Gt Plains
+soybean,31119,31,Gt Plains
+soybean,31121,31,Gt Plains
+soybean,31125,31,Gt Plains
+soybean,31127,31,Gt Plains
+soybean,31129,31,Gt Plains
+soybean,31131,31,Gt Plains
+soybean,31133,31,Gt Plains
+soybean,31135,31,Gt Plains
+soybean,31137,31,Gt Plains
+soybean,31139,31,Gt Plains
+soybean,31141,31,Gt Plains
+soybean,31143,31,Gt Plains
+soybean,31145,31,Gt Plains
+soybean,31147,31,Gt Plains
+soybean,31149,31,Gt Plains
+soybean,31151,31,Gt Plains
+soybean,31153,31,Gt Plains
+soybean,31155,31,Gt Plains
+soybean,31159,31,Gt Plains
+soybean,31163,31,Gt Plains
+soybean,31167,31,Gt Plains
+soybean,31169,31,Gt Plains
+soybean,31173,31,Gt Plains
+soybean,31175,31,Gt Plains
+soybean,31177,31,Gt Plains
+soybean,31179,31,Gt Plains
+soybean,31181,31,Gt Plains
+soybean,31183,31,Gt Plains
+soybean,31185,31,Gt Plains
+soybean,34005,34,Eastern
+soybean,34011,34,Eastern
+soybean,34015,34,Eastern
+soybean,34019,34,Eastern
+soybean,34021,34,Eastern
+soybean,34025,34,Eastern
+soybean,34033,34,Eastern
+soybean,34035,34,Eastern
+soybean,34041,34,Eastern
+soybean,37001,37,Delta/SE
+soybean,37003,37,Delta/SE
+soybean,37007,37,Delta/SE
+soybean,37013,37,Delta/SE
+soybean,37015,37,Delta/SE
+soybean,37017,37,Delta/SE
+soybean,37019,37,Delta/SE
+soybean,37023,37,Delta/SE
+soybean,37025,37,Delta/SE
+soybean,37029,37,Delta/SE
+soybean,37031,37,Delta/SE
+soybean,37033,37,Delta/SE
+soybean,37035,37,Delta/SE
+soybean,37037,37,Delta/SE
+soybean,37041,37,Delta/SE
+soybean,37045,37,Delta/SE
+soybean,37047,37,Delta/SE
+soybean,37049,37,Delta/SE
+soybean,37051,37,Delta/SE
+soybean,37053,37,Delta/SE
+soybean,37057,37,Delta/SE
+soybean,37059,37,Delta/SE
+soybean,37061,37,Delta/SE
+soybean,37065,37,Delta/SE
+soybean,37067,37,Delta/SE
+soybean,37069,37,Delta/SE
+soybean,37071,37,Delta/SE
+soybean,37073,37,Delta/SE
+soybean,37077,37,Delta/SE
+soybean,37079,37,Delta/SE
+soybean,37081,37,Delta/SE
+soybean,37083,37,Delta/SE
+soybean,37085,37,Delta/SE
+soybean,37091,37,Delta/SE
+soybean,37093,37,Delta/SE
+soybean,37095,37,Delta/SE
+soybean,37097,37,Delta/SE
+soybean,37101,37,Delta/SE
+soybean,37103,37,Delta/SE
+soybean,37105,37,Delta/SE
+soybean,37107,37,Delta/SE
+soybean,37109,37,Delta/SE
+soybean,37117,37,Delta/SE
+soybean,37119,37,Delta/SE
+soybean,37123,37,Delta/SE
+soybean,37125,37,Delta/SE
+soybean,37127,37,Delta/SE
+soybean,37131,37,Delta/SE
+soybean,37133,37,Delta/SE
+soybean,37135,37,Delta/SE
+soybean,37137,37,Delta/SE
+soybean,37139,37,Delta/SE
+soybean,37143,37,Delta/SE
+soybean,37145,37,Delta/SE
+soybean,37147,37,Delta/SE
+soybean,37151,37,Delta/SE
+soybean,37153,37,Delta/SE
+soybean,37155,37,Delta/SE
+soybean,37157,37,Delta/SE
+soybean,37159,37,Delta/SE
+soybean,37161,37,Delta/SE
+soybean,37163,37,Delta/SE
+soybean,37165,37,Delta/SE
+soybean,37167,37,Delta/SE
+soybean,37169,37,Delta/SE
+soybean,37171,37,Delta/SE
+soybean,37177,37,Delta/SE
+soybean,37179,37,Delta/SE
+soybean,37181,37,Delta/SE
+soybean,37183,37,Delta/SE
+soybean,37185,37,Delta/SE
+soybean,37187,37,Delta/SE
+soybean,37191,37,Delta/SE
+soybean,37193,37,Delta/SE
+soybean,37195,37,Delta/SE
+soybean,37197,37,Delta/SE
+soybean,38003,38,Gt Plains
+soybean,38017,38,Gt Plains
+soybean,38019,38,Gt Plains
+soybean,38021,38,Gt Plains
+soybean,38035,38,Gt Plains
+soybean,38039,38,Gt Plains
+soybean,38045,38,Gt Plains
+soybean,38063,38,Gt Plains
+soybean,38067,38,Gt Plains
+soybean,38071,38,Gt Plains
+soybean,38073,38,Gt Plains
+soybean,38077,38,Gt Plains
+soybean,38081,38,Gt Plains
+soybean,38091,38,Gt Plains
+soybean,38093,38,Gt Plains
+soybean,38095,38,Gt Plains
+soybean,38097,38,Gt Plains
+soybean,38099,38,Gt Plains
+soybean,38103,38,Gt Plains
+soybean,39001,39,Corn Belt
+soybean,39003,39,Corn Belt
+soybean,39005,39,Corn Belt
+soybean,39007,39,Corn Belt
+soybean,39009,39,Corn Belt
+soybean,39011,39,Corn Belt
+soybean,39015,39,Corn Belt
+soybean,39017,39,Corn Belt
+soybean,39019,39,Corn Belt
+soybean,39021,39,Corn Belt
+soybean,39023,39,Corn Belt
+soybean,39025,39,Corn Belt
+soybean,39027,39,Corn Belt
+soybean,39029,39,Corn Belt
+soybean,39031,39,Corn Belt
+soybean,39033,39,Corn Belt
+soybean,39037,39,Corn Belt
+soybean,39039,39,Corn Belt
+soybean,39041,39,Corn Belt
+soybean,39043,39,Corn Belt
+soybean,39045,39,Corn Belt
+soybean,39047,39,Corn Belt
+soybean,39049,39,Corn Belt
+soybean,39051,39,Corn Belt
+soybean,39053,39,Corn Belt
+soybean,39055,39,Corn Belt
+soybean,39057,39,Corn Belt
+soybean,39059,39,Corn Belt
+soybean,39061,39,Corn Belt
+soybean,39063,39,Corn Belt
+soybean,39065,39,Corn Belt
+soybean,39067,39,Corn Belt
+soybean,39069,39,Corn Belt
+soybean,39071,39,Corn Belt
+soybean,39073,39,Corn Belt
+soybean,39075,39,Corn Belt
+soybean,39077,39,Corn Belt
+soybean,39079,39,Corn Belt
+soybean,39083,39,Corn Belt
+soybean,39087,39,Corn Belt
+soybean,39089,39,Corn Belt
+soybean,39091,39,Corn Belt
+soybean,39093,39,Corn Belt
+soybean,39095,39,Corn Belt
+soybean,39097,39,Corn Belt
+soybean,39099,39,Corn Belt
+soybean,39101,39,Corn Belt
+soybean,39103,39,Corn Belt
+soybean,39105,39,Corn Belt
+soybean,39107,39,Corn Belt
+soybean,39109,39,Corn Belt
+soybean,39113,39,Corn Belt
+soybean,39117,39,Corn Belt
+soybean,39119,39,Corn Belt
+soybean,39123,39,Corn Belt
+soybean,39125,39,Corn Belt
+soybean,39127,39,Corn Belt
+soybean,39129,39,Corn Belt
+soybean,39131,39,Corn Belt
+soybean,39133,39,Corn Belt
+soybean,39135,39,Corn Belt
+soybean,39137,39,Corn Belt
+soybean,39139,39,Corn Belt
+soybean,39141,39,Corn Belt
+soybean,39143,39,Corn Belt
+soybean,39145,39,Corn Belt
+soybean,39147,39,Corn Belt
+soybean,39149,39,Corn Belt
+soybean,39151,39,Corn Belt
+soybean,39153,39,Corn Belt
+soybean,39155,39,Corn Belt
+soybean,39157,39,Corn Belt
+soybean,39159,39,Corn Belt
+soybean,39161,39,Corn Belt
+soybean,39165,39,Corn Belt
+soybean,39167,39,Corn Belt
+soybean,39169,39,Corn Belt
+soybean,39171,39,Corn Belt
+soybean,39173,39,Corn Belt
+soybean,39175,39,Corn Belt
+soybean,40013,40,Gt Plains
+soybean,40017,40,Gt Plains
+soybean,40023,40,Gt Plains
+soybean,40035,40,Gt Plains
+soybean,40041,40,Gt Plains
+soybean,40049,40,Gt Plains
+soybean,40051,40,Gt Plains
+soybean,40061,40,Gt Plains
+soybean,40063,40,Gt Plains
+soybean,40071,40,Gt Plains
+soybean,40079,40,Gt Plains
+soybean,40087,40,Gt Plains
+soybean,40089,40,Gt Plains
+soybean,40091,40,Gt Plains
+soybean,40097,40,Gt Plains
+soybean,40101,40,Gt Plains
+soybean,40105,40,Gt Plains
+soybean,40107,40,Gt Plains
+soybean,40111,40,Gt Plains
+soybean,40113,40,Gt Plains
+soybean,40115,40,Gt Plains
+soybean,40117,40,Gt Plains
+soybean,40125,40,Gt Plains
+soybean,40131,40,Gt Plains
+soybean,40135,40,Gt Plains
+soybean,40143,40,Gt Plains
+soybean,40145,40,Gt Plains
+soybean,40147,40,Gt Plains
+soybean,45003,45,Delta/SE
+soybean,45005,45,Delta/SE
+soybean,45007,45,Delta/SE
+soybean,45009,45,Delta/SE
+soybean,45011,45,Delta/SE
+soybean,45015,45,Delta/SE
+soybean,45017,45,Delta/SE
+soybean,45025,45,Delta/SE
+soybean,45027,45,Delta/SE
+soybean,45029,45,Delta/SE
+soybean,45031,45,Delta/SE
+soybean,45033,45,Delta/SE
+soybean,45035,45,Delta/SE
+soybean,45037,45,Delta/SE
+soybean,45041,45,Delta/SE
+soybean,45043,45,Delta/SE
+soybean,45049,45,Delta/SE
+soybean,45051,45,Delta/SE
+soybean,45055,45,Delta/SE
+soybean,45061,45,Delta/SE
+soybean,45063,45,Delta/SE
+soybean,45067,45,Delta/SE
+soybean,45069,45,Delta/SE
+soybean,45071,45,Delta/SE
+soybean,45073,45,Delta/SE
+soybean,45075,45,Delta/SE
+soybean,45079,45,Delta/SE
+soybean,45083,45,Delta/SE
+soybean,45085,45,Delta/SE
+soybean,45089,45,Delta/SE
+soybean,45091,45,Delta/SE
+soybean,46005,46,Gt Plains
+soybean,46009,46,Gt Plains
+soybean,46011,46,Gt Plains
+soybean,46013,46,Gt Plains
+soybean,46015,46,Gt Plains
+soybean,46023,46,Gt Plains
+soybean,46025,46,Gt Plains
+soybean,46027,46,Gt Plains
+soybean,46029,46,Gt Plains
+soybean,46035,46,Gt Plains
+soybean,46037,46,Gt Plains
+soybean,46039,46,Gt Plains
+soybean,46043,46,Gt Plains
+soybean,46051,46,Gt Plains
+soybean,46057,46,Gt Plains
+soybean,46061,46,Gt Plains
+soybean,46067,46,Gt Plains
+soybean,46077,46,Gt Plains
+soybean,46079,46,Gt Plains
+soybean,46083,46,Gt Plains
+soybean,46087,46,Gt Plains
+soybean,46091,46,Gt Plains
+soybean,46097,46,Gt Plains
+soybean,46099,46,Gt Plains
+soybean,46101,46,Gt Plains
+soybean,46109,46,Gt Plains
+soybean,46111,46,Gt Plains
+soybean,46115,46,Gt Plains
+soybean,46119,46,Gt Plains
+soybean,46125,46,Gt Plains
+soybean,46127,46,Gt Plains
+soybean,46135,46,Gt Plains
+soybean,47003,47,Delta/SE
+soybean,47005,47,Delta/SE
+soybean,47007,47,Delta/SE
+soybean,47009,47,Delta/SE
+soybean,47015,47,Delta/SE
+soybean,47017,47,Delta/SE
+soybean,47021,47,Delta/SE
+soybean,47023,47,Delta/SE
+soybean,47031,47,Delta/SE
+soybean,47033,47,Delta/SE
+soybean,47039,47,Delta/SE
+soybean,47041,47,Delta/SE
+soybean,47045,47,Delta/SE
+soybean,47047,47,Delta/SE
+soybean,47051,47,Delta/SE
+soybean,47053,47,Delta/SE
+soybean,47055,47,Delta/SE
+soybean,47059,47,Delta/SE
+soybean,47061,47,Delta/SE
+soybean,47063,47,Delta/SE
+soybean,47069,47,Delta/SE
+soybean,47071,47,Delta/SE
+soybean,47075,47,Delta/SE
+soybean,47077,47,Delta/SE
+soybean,47079,47,Delta/SE
+soybean,47081,47,Delta/SE
+soybean,47085,47,Delta/SE
+soybean,47089,47,Delta/SE
+soybean,47095,47,Delta/SE
+soybean,47097,47,Delta/SE
+soybean,47099,47,Delta/SE
+soybean,47103,47,Delta/SE
+soybean,47105,47,Delta/SE
+soybean,47107,47,Delta/SE
+soybean,47109,47,Delta/SE
+soybean,47111,47,Delta/SE
+soybean,47113,47,Delta/SE
+soybean,47115,47,Delta/SE
+soybean,47117,47,Delta/SE
+soybean,47119,47,Delta/SE
+soybean,47123,47,Delta/SE
+soybean,47125,47,Delta/SE
+soybean,47131,47,Delta/SE
+soybean,47133,47,Delta/SE
+soybean,47135,47,Delta/SE
+soybean,47139,47,Delta/SE
+soybean,47143,47,Delta/SE
+soybean,47147,47,Delta/SE
+soybean,47149,47,Delta/SE
+soybean,47153,47,Delta/SE
+soybean,47157,47,Delta/SE
+soybean,47161,47,Delta/SE
+soybean,47165,47,Delta/SE
+soybean,47167,47,Delta/SE
+soybean,47177,47,Delta/SE
+soybean,47181,47,Delta/SE
+soybean,47183,47,Delta/SE
+soybean,47185,47,Delta/SE
+soybean,47187,47,Delta/SE
+soybean,47189,47,Delta/SE
+soybean,48037,48,Gt Plains
+soybean,48039,48,Gt Plains
+soybean,48119,48,Gt Plains
+soybean,48147,48,Gt Plains
+soybean,48157,48,Gt Plains
+soybean,48239,48,Gt Plains
+soybean,48277,48,Gt Plains
+soybean,48291,48,Gt Plains
+soybean,48321,48,Gt Plains
+soybean,48387,48,Gt Plains
+soybean,48481,48,Gt Plains
+soybean,51001,51,Delta/SE
+soybean,51003,51,Delta/SE
+soybean,51007,51,Delta/SE
+soybean,51011,51,Delta/SE
+soybean,51025,51,Delta/SE
+soybean,51029,51,Delta/SE
+soybean,51031,51,Delta/SE
+soybean,51033,51,Delta/SE
+soybean,51036,51,Delta/SE
+soybean,51037,51,Delta/SE
+soybean,51041,51,Delta/SE
+soybean,51047,51,Delta/SE
+soybean,51049,51,Delta/SE
+soybean,51053,51,Delta/SE
+soybean,51057,51,Delta/SE
+soybean,51061,51,Delta/SE
+soybean,51073,51,Delta/SE
+soybean,51075,51,Delta/SE
+soybean,51081,51,Delta/SE
+soybean,51083,51,Delta/SE
+soybean,51085,51,Delta/SE
+soybean,51087,51,Delta/SE
+soybean,51093,51,Delta/SE
+soybean,51095,51,Delta/SE
+soybean,51097,51,Delta/SE
+soybean,51099,51,Delta/SE
+soybean,51101,51,Delta/SE
+soybean,51103,51,Delta/SE
+soybean,51107,51,Delta/SE
+soybean,51109,51,Delta/SE
+soybean,51111,51,Delta/SE
+soybean,51113,51,Delta/SE
+soybean,51115,51,Delta/SE
+soybean,51117,51,Delta/SE
+soybean,51119,51,Delta/SE
+soybean,51127,51,Delta/SE
+soybean,51131,51,Delta/SE
+soybean,51133,51,Delta/SE
+soybean,51135,51,Delta/SE
+soybean,51137,51,Delta/SE
+soybean,51141,51,Delta/SE
+soybean,51143,51,Delta/SE
+soybean,51145,51,Delta/SE
+soybean,51147,51,Delta/SE
+soybean,51149,51,Delta/SE
+soybean,51153,51,Delta/SE
+soybean,51159,51,Delta/SE
+soybean,51165,51,Delta/SE
+soybean,51171,51,Delta/SE
+soybean,51175,51,Delta/SE
+soybean,51177,51,Delta/SE
+soybean,51179,51,Delta/SE
+soybean,51181,51,Delta/SE
+soybean,51183,51,Delta/SE
+soybean,51193,51,Delta/SE
+soybean,51550,51,Delta/SE
+soybean,51800,51,Delta/SE
+soybean,51810,51,Delta/SE
+soybean,55001,55,Corn Belt
+soybean,55005,55,Corn Belt
+soybean,55009,55,Corn Belt
+soybean,55011,55,Corn Belt
+soybean,55013,55,Corn Belt
+soybean,55015,55,Corn Belt
+soybean,55017,55,Corn Belt
+soybean,55019,55,Corn Belt
+soybean,55021,55,Corn Belt
+soybean,55023,55,Corn Belt
+soybean,55025,55,Corn Belt
+soybean,55027,55,Corn Belt
+soybean,55029,55,Corn Belt
+soybean,55033,55,Corn Belt
+soybean,55035,55,Corn Belt
+soybean,55039,55,Corn Belt
+soybean,55043,55,Corn Belt
+soybean,55045,55,Corn Belt
+soybean,55047,55,Corn Belt
+soybean,55049,55,Corn Belt
+soybean,55053,55,Corn Belt
+soybean,55055,55,Corn Belt
+soybean,55057,55,Corn Belt
+soybean,55059,55,Corn Belt
+soybean,55061,55,Corn Belt
+soybean,55063,55,Corn Belt
+soybean,55065,55,Corn Belt
+soybean,55067,55,Corn Belt
+soybean,55071,55,Corn Belt
+soybean,55073,55,Corn Belt
+soybean,55075,55,Corn Belt
+soybean,55077,55,Corn Belt
+soybean,55079,55,Corn Belt
+soybean,55081,55,Corn Belt
+soybean,55083,55,Corn Belt
+soybean,55087,55,Corn Belt
+soybean,55089,55,Corn Belt
+soybean,55091,55,Corn Belt
+soybean,55093,55,Corn Belt
+soybean,55095,55,Corn Belt
+soybean,55097,55,Corn Belt
+soybean,55101,55,Corn Belt
+soybean,55103,55,Corn Belt
+soybean,55105,55,Corn Belt
+soybean,55107,55,Corn Belt
+soybean,55109,55,Corn Belt
+soybean,55111,55,Corn Belt
+soybean,55115,55,Corn Belt
+soybean,55117,55,Corn Belt
+soybean,55119,55,Corn Belt
+soybean,55121,55,Corn Belt
+soybean,55123,55,Corn Belt
+soybean,55127,55,Corn Belt
+soybean,55129,55,Corn Belt
+soybean,55131,55,Corn Belt
+soybean,55133,55,Corn Belt
+soybean,55135,55,Corn Belt
+soybean,55137,55,Corn Belt
+soybean,55139,55,Corn Belt
+soybean,55141,55,Corn Belt
+winter_wheat,1001,1,Delta/SE
+winter_wheat,1003,1,Delta/SE
+winter_wheat,1005,1,Delta/SE
+winter_wheat,1019,1,Delta/SE
+winter_wheat,1031,1,Delta/SE
+winter_wheat,1033,1,Delta/SE
+winter_wheat,1035,1,Delta/SE
+winter_wheat,1039,1,Delta/SE
+winter_wheat,1041,1,Delta/SE
+winter_wheat,1043,1,Delta/SE
+winter_wheat,1045,1,Delta/SE
+winter_wheat,1047,1,Delta/SE
+winter_wheat,1049,1,Delta/SE
+winter_wheat,1051,1,Delta/SE
+winter_wheat,1053,1,Delta/SE
+winter_wheat,1061,1,Delta/SE
+winter_wheat,1065,1,Delta/SE
+winter_wheat,1067,1,Delta/SE
+winter_wheat,1069,1,Delta/SE
+winter_wheat,1071,1,Delta/SE
+winter_wheat,1077,1,Delta/SE
+winter_wheat,1079,1,Delta/SE
+winter_wheat,1083,1,Delta/SE
+winter_wheat,1085,1,Delta/SE
+winter_wheat,1087,1,Delta/SE
+winter_wheat,1089,1,Delta/SE
+winter_wheat,1095,1,Delta/SE
+winter_wheat,1097,1,Delta/SE
+winter_wheat,1099,1,Delta/SE
+winter_wheat,1101,1,Delta/SE
+winter_wheat,1103,1,Delta/SE
+winter_wheat,1105,1,Delta/SE
+winter_wheat,1107,1,Delta/SE
+winter_wheat,1109,1,Delta/SE
+winter_wheat,1113,1,Delta/SE
+winter_wheat,1121,1,Delta/SE
+winter_wheat,1125,1,Delta/SE
+winter_wheat,1129,1,Delta/SE
+winter_wheat,5001,5,Delta/SE
+winter_wheat,5003,5,Delta/SE
+winter_wheat,5017,5,Delta/SE
+winter_wheat,5021,5,Delta/SE
+winter_wheat,5029,5,Delta/SE
+winter_wheat,5031,5,Delta/SE
+winter_wheat,5033,5,Delta/SE
+winter_wheat,5035,5,Delta/SE
+winter_wheat,5037,5,Delta/SE
+winter_wheat,5041,5,Delta/SE
+winter_wheat,5043,5,Delta/SE
+winter_wheat,5045,5,Delta/SE
+winter_wheat,5055,5,Delta/SE
+winter_wheat,5063,5,Delta/SE
+winter_wheat,5067,5,Delta/SE
+winter_wheat,5069,5,Delta/SE
+winter_wheat,5073,5,Delta/SE
+winter_wheat,5075,5,Delta/SE
+winter_wheat,5077,5,Delta/SE
+winter_wheat,5079,5,Delta/SE
+winter_wheat,5081,5,Delta/SE
+winter_wheat,5083,5,Delta/SE
+winter_wheat,5085,5,Delta/SE
+winter_wheat,5091,5,Delta/SE
+winter_wheat,5093,5,Delta/SE
+winter_wheat,5095,5,Delta/SE
+winter_wheat,5107,5,Delta/SE
+winter_wheat,5111,5,Delta/SE
+winter_wheat,5115,5,Delta/SE
+winter_wheat,5117,5,Delta/SE
+winter_wheat,5119,5,Delta/SE
+winter_wheat,5121,5,Delta/SE
+winter_wheat,5123,5,Delta/SE
+winter_wheat,5145,5,Delta/SE
+winter_wheat,5147,5,Delta/SE
+winter_wheat,5149,5,Delta/SE
+winter_wheat,6001,6,West
+winter_wheat,6005,6,West
+winter_wheat,6007,6,West
+winter_wheat,6011,6,West
+winter_wheat,6013,6,West
+winter_wheat,6019,6,West
+winter_wheat,6021,6,West
+winter_wheat,6025,6,West
+winter_wheat,6029,6,West
+winter_wheat,6031,6,West
+winter_wheat,6035,6,West
+winter_wheat,6037,6,West
+winter_wheat,6039,6,West
+winter_wheat,6047,6,West
+winter_wheat,6049,6,West
+winter_wheat,6053,6,West
+winter_wheat,6061,6,West
+winter_wheat,6065,6,West
+winter_wheat,6067,6,West
+winter_wheat,6069,6,West
+winter_wheat,6073,6,West
+winter_wheat,6077,6,West
+winter_wheat,6079,6,West
+winter_wheat,6083,6,West
+winter_wheat,6085,6,West
+winter_wheat,6089,6,West
+winter_wheat,6093,6,West
+winter_wheat,6095,6,West
+winter_wheat,6097,6,West
+winter_wheat,6099,6,West
+winter_wheat,6101,6,West
+winter_wheat,6103,6,West
+winter_wheat,6107,6,West
+winter_wheat,6113,6,West
+winter_wheat,6115,6,West
+winter_wheat,8001,8,West
+winter_wheat,8005,8,West
+winter_wheat,8007,8,West
+winter_wheat,8009,8,West
+winter_wheat,8011,8,West
+winter_wheat,8013,8,West
+winter_wheat,8017,8,West
+winter_wheat,8025,8,West
+winter_wheat,8029,8,West
+winter_wheat,8033,8,West
+winter_wheat,8035,8,West
+winter_wheat,8039,8,West
+winter_wheat,8041,8,West
+winter_wheat,8043,8,West
+winter_wheat,8045,8,West
+winter_wheat,8059,8,West
+winter_wheat,8061,8,West
+winter_wheat,8063,8,West
+winter_wheat,8067,8,West
+winter_wheat,8069,8,West
+winter_wheat,8071,8,West
+winter_wheat,8073,8,West
+winter_wheat,8075,8,West
+winter_wheat,8077,8,West
+winter_wheat,8081,8,West
+winter_wheat,8083,8,West
+winter_wheat,8085,8,West
+winter_wheat,8087,8,West
+winter_wheat,8089,8,West
+winter_wheat,8095,8,West
+winter_wheat,8099,8,West
+winter_wheat,8101,8,West
+winter_wheat,8103,8,West
+winter_wheat,8107,8,West
+winter_wheat,8113,8,West
+winter_wheat,8115,8,West
+winter_wheat,8121,8,West
+winter_wheat,8123,8,West
+winter_wheat,8125,8,West
+winter_wheat,10001,10,Eastern
+winter_wheat,10003,10,Eastern
+winter_wheat,10005,10,Eastern
+winter_wheat,13001,13,Delta/SE
+winter_wheat,13003,13,Delta/SE
+winter_wheat,13005,13,Delta/SE
+winter_wheat,13007,13,Delta/SE
+winter_wheat,13011,13,Delta/SE
+winter_wheat,13015,13,Delta/SE
+winter_wheat,13017,13,Delta/SE
+winter_wheat,13019,13,Delta/SE
+winter_wheat,13021,13,Delta/SE
+winter_wheat,13023,13,Delta/SE
+winter_wheat,13027,13,Delta/SE
+winter_wheat,13031,13,Delta/SE
+winter_wheat,13033,13,Delta/SE
+winter_wheat,13035,13,Delta/SE
+winter_wheat,13037,13,Delta/SE
+winter_wheat,13043,13,Delta/SE
+winter_wheat,13045,13,Delta/SE
+winter_wheat,13055,13,Delta/SE
+winter_wheat,13059,13,Delta/SE
+winter_wheat,13061,13,Delta/SE
+winter_wheat,13069,13,Delta/SE
+winter_wheat,13071,13,Delta/SE
+winter_wheat,13075,13,Delta/SE
+winter_wheat,13077,13,Delta/SE
+winter_wheat,13079,13,Delta/SE
+winter_wheat,13081,13,Delta/SE
+winter_wheat,13087,13,Delta/SE
+winter_wheat,13091,13,Delta/SE
+winter_wheat,13093,13,Delta/SE
+winter_wheat,13095,13,Delta/SE
+winter_wheat,13099,13,Delta/SE
+winter_wheat,13103,13,Delta/SE
+winter_wheat,13105,13,Delta/SE
+winter_wheat,13107,13,Delta/SE
+winter_wheat,13109,13,Delta/SE
+winter_wheat,13115,13,Delta/SE
+winter_wheat,13119,13,Delta/SE
+winter_wheat,13125,13,Delta/SE
+winter_wheat,13129,13,Delta/SE
+winter_wheat,13131,13,Delta/SE
+winter_wheat,13133,13,Delta/SE
+winter_wheat,13139,13,Delta/SE
+winter_wheat,13147,13,Delta/SE
+winter_wheat,13149,13,Delta/SE
+winter_wheat,13151,13,Delta/SE
+winter_wheat,13153,13,Delta/SE
+winter_wheat,13155,13,Delta/SE
+winter_wheat,13157,13,Delta/SE
+winter_wheat,13159,13,Delta/SE
+winter_wheat,13161,13,Delta/SE
+winter_wheat,13163,13,Delta/SE
+winter_wheat,13165,13,Delta/SE
+winter_wheat,13167,13,Delta/SE
+winter_wheat,13169,13,Delta/SE
+winter_wheat,13171,13,Delta/SE
+winter_wheat,13175,13,Delta/SE
+winter_wheat,13177,13,Delta/SE
+winter_wheat,13185,13,Delta/SE
+winter_wheat,13189,13,Delta/SE
+winter_wheat,13193,13,Delta/SE
+winter_wheat,13195,13,Delta/SE
+winter_wheat,13197,13,Delta/SE
+winter_wheat,13199,13,Delta/SE
+winter_wheat,13201,13,Delta/SE
+winter_wheat,13205,13,Delta/SE
+winter_wheat,13207,13,Delta/SE
+winter_wheat,13209,13,Delta/SE
+winter_wheat,13211,13,Delta/SE
+winter_wheat,13213,13,Delta/SE
+winter_wheat,13217,13,Delta/SE
+winter_wheat,13219,13,Delta/SE
+winter_wheat,13221,13,Delta/SE
+winter_wheat,13225,13,Delta/SE
+winter_wheat,13231,13,Delta/SE
+winter_wheat,13233,13,Delta/SE
+winter_wheat,13235,13,Delta/SE
+winter_wheat,13237,13,Delta/SE
+winter_wheat,13243,13,Delta/SE
+winter_wheat,13245,13,Delta/SE
+winter_wheat,13249,13,Delta/SE
+winter_wheat,13251,13,Delta/SE
+winter_wheat,13253,13,Delta/SE
+winter_wheat,13255,13,Delta/SE
+winter_wheat,13259,13,Delta/SE
+winter_wheat,13261,13,Delta/SE
+winter_wheat,13267,13,Delta/SE
+winter_wheat,13269,13,Delta/SE
+winter_wheat,13271,13,Delta/SE
+winter_wheat,13273,13,Delta/SE
+winter_wheat,13275,13,Delta/SE
+winter_wheat,13277,13,Delta/SE
+winter_wheat,13279,13,Delta/SE
+winter_wheat,13283,13,Delta/SE
+winter_wheat,13287,13,Delta/SE
+winter_wheat,13289,13,Delta/SE
+winter_wheat,13293,13,Delta/SE
+winter_wheat,13295,13,Delta/SE
+winter_wheat,13297,13,Delta/SE
+winter_wheat,13301,13,Delta/SE
+winter_wheat,13303,13,Delta/SE
+winter_wheat,13307,13,Delta/SE
+winter_wheat,13309,13,Delta/SE
+winter_wheat,13315,13,Delta/SE
+winter_wheat,13317,13,Delta/SE
+winter_wheat,13319,13,Delta/SE
+winter_wheat,13321,13,Delta/SE
+winter_wheat,16001,16,West
+winter_wheat,16003,16,West
+winter_wheat,16005,16,West
+winter_wheat,16007,16,West
+winter_wheat,16009,16,West
+winter_wheat,16011,16,West
+winter_wheat,16013,16,West
+winter_wheat,16019,16,West
+winter_wheat,16021,16,West
+winter_wheat,16023,16,West
+winter_wheat,16025,16,West
+winter_wheat,16027,16,West
+winter_wheat,16029,16,West
+winter_wheat,16031,16,West
+winter_wheat,16033,16,West
+winter_wheat,16035,16,West
+winter_wheat,16039,16,West
+winter_wheat,16041,16,West
+winter_wheat,16043,16,West
+winter_wheat,16045,16,West
+winter_wheat,16047,16,West
+winter_wheat,16049,16,West
+winter_wheat,16051,16,West
+winter_wheat,16053,16,West
+winter_wheat,16055,16,West
+winter_wheat,16057,16,West
+winter_wheat,16061,16,West
+winter_wheat,16063,16,West
+winter_wheat,16065,16,West
+winter_wheat,16067,16,West
+winter_wheat,16069,16,West
+winter_wheat,16071,16,West
+winter_wheat,16073,16,West
+winter_wheat,16075,16,West
+winter_wheat,16077,16,West
+winter_wheat,16081,16,West
+winter_wheat,16083,16,West
+winter_wheat,16087,16,West
+winter_wheat,17001,17,Corn Belt
+winter_wheat,17003,17,Corn Belt
+winter_wheat,17005,17,Corn Belt
+winter_wheat,17007,17,Corn Belt
+winter_wheat,17009,17,Corn Belt
+winter_wheat,17011,17,Corn Belt
+winter_wheat,17013,17,Corn Belt
+winter_wheat,17015,17,Corn Belt
+winter_wheat,17017,17,Corn Belt
+winter_wheat,17019,17,Corn Belt
+winter_wheat,17021,17,Corn Belt
+winter_wheat,17023,17,Corn Belt
+winter_wheat,17025,17,Corn Belt
+winter_wheat,17027,17,Corn Belt
+winter_wheat,17029,17,Corn Belt
+winter_wheat,17031,17,Corn Belt
+winter_wheat,17033,17,Corn Belt
+winter_wheat,17035,17,Corn Belt
+winter_wheat,17037,17,Corn Belt
+winter_wheat,17039,17,Corn Belt
+winter_wheat,17041,17,Corn Belt
+winter_wheat,17043,17,Corn Belt
+winter_wheat,17045,17,Corn Belt
+winter_wheat,17047,17,Corn Belt
+winter_wheat,17049,17,Corn Belt
+winter_wheat,17051,17,Corn Belt
+winter_wheat,17053,17,Corn Belt
+winter_wheat,17055,17,Corn Belt
+winter_wheat,17057,17,Corn Belt
+winter_wheat,17059,17,Corn Belt
+winter_wheat,17061,17,Corn Belt
+winter_wheat,17063,17,Corn Belt
+winter_wheat,17065,17,Corn Belt
+winter_wheat,17067,17,Corn Belt
+winter_wheat,17071,17,Corn Belt
+winter_wheat,17073,17,Corn Belt
+winter_wheat,17075,17,Corn Belt
+winter_wheat,17077,17,Corn Belt
+winter_wheat,17079,17,Corn Belt
+winter_wheat,17081,17,Corn Belt
+winter_wheat,17083,17,Corn Belt
+winter_wheat,17085,17,Corn Belt
+winter_wheat,17087,17,Corn Belt
+winter_wheat,17089,17,Corn Belt
+winter_wheat,17091,17,Corn Belt
+winter_wheat,17093,17,Corn Belt
+winter_wheat,17095,17,Corn Belt
+winter_wheat,17097,17,Corn Belt
+winter_wheat,17099,17,Corn Belt
+winter_wheat,17101,17,Corn Belt
+winter_wheat,17103,17,Corn Belt
+winter_wheat,17105,17,Corn Belt
+winter_wheat,17107,17,Corn Belt
+winter_wheat,17109,17,Corn Belt
+winter_wheat,17111,17,Corn Belt
+winter_wheat,17113,17,Corn Belt
+winter_wheat,17115,17,Corn Belt
+winter_wheat,17117,17,Corn Belt
+winter_wheat,17119,17,Corn Belt
+winter_wheat,17121,17,Corn Belt
+winter_wheat,17123,17,Corn Belt
+winter_wheat,17125,17,Corn Belt
+winter_wheat,17127,17,Corn Belt
+winter_wheat,17129,17,Corn Belt
+winter_wheat,17131,17,Corn Belt
+winter_wheat,17133,17,Corn Belt
+winter_wheat,17135,17,Corn Belt
+winter_wheat,17137,17,Corn Belt
+winter_wheat,17139,17,Corn Belt
+winter_wheat,17141,17,Corn Belt
+winter_wheat,17143,17,Corn Belt
+winter_wheat,17145,17,Corn Belt
+winter_wheat,17147,17,Corn Belt
+winter_wheat,17149,17,Corn Belt
+winter_wheat,17151,17,Corn Belt
+winter_wheat,17153,17,Corn Belt
+winter_wheat,17155,17,Corn Belt
+winter_wheat,17157,17,Corn Belt
+winter_wheat,17159,17,Corn Belt
+winter_wheat,17161,17,Corn Belt
+winter_wheat,17163,17,Corn Belt
+winter_wheat,17165,17,Corn Belt
+winter_wheat,17167,17,Corn Belt
+winter_wheat,17169,17,Corn Belt
+winter_wheat,17171,17,Corn Belt
+winter_wheat,17173,17,Corn Belt
+winter_wheat,17175,17,Corn Belt
+winter_wheat,17177,17,Corn Belt
+winter_wheat,17179,17,Corn Belt
+winter_wheat,17181,17,Corn Belt
+winter_wheat,17183,17,Corn Belt
+winter_wheat,17185,17,Corn Belt
+winter_wheat,17187,17,Corn Belt
+winter_wheat,17189,17,Corn Belt
+winter_wheat,17191,17,Corn Belt
+winter_wheat,17193,17,Corn Belt
+winter_wheat,17195,17,Corn Belt
+winter_wheat,17197,17,Corn Belt
+winter_wheat,17199,17,Corn Belt
+winter_wheat,17201,17,Corn Belt
+winter_wheat,17203,17,Corn Belt
+winter_wheat,18001,18,Corn Belt
+winter_wheat,18003,18,Corn Belt
+winter_wheat,18005,18,Corn Belt
+winter_wheat,18007,18,Corn Belt
+winter_wheat,18009,18,Corn Belt
+winter_wheat,18011,18,Corn Belt
+winter_wheat,18013,18,Corn Belt
+winter_wheat,18015,18,Corn Belt
+winter_wheat,18017,18,Corn Belt
+winter_wheat,18019,18,Corn Belt
+winter_wheat,18021,18,Corn Belt
+winter_wheat,18023,18,Corn Belt
+winter_wheat,18025,18,Corn Belt
+winter_wheat,18027,18,Corn Belt
+winter_wheat,18029,18,Corn Belt
+winter_wheat,18031,18,Corn Belt
+winter_wheat,18033,18,Corn Belt
+winter_wheat,18035,18,Corn Belt
+winter_wheat,18037,18,Corn Belt
+winter_wheat,18039,18,Corn Belt
+winter_wheat,18041,18,Corn Belt
+winter_wheat,18043,18,Corn Belt
+winter_wheat,18045,18,Corn Belt
+winter_wheat,18047,18,Corn Belt
+winter_wheat,18049,18,Corn Belt
+winter_wheat,18051,18,Corn Belt
+winter_wheat,18053,18,Corn Belt
+winter_wheat,18055,18,Corn Belt
+winter_wheat,18057,18,Corn Belt
+winter_wheat,18059,18,Corn Belt
+winter_wheat,18061,18,Corn Belt
+winter_wheat,18063,18,Corn Belt
+winter_wheat,18065,18,Corn Belt
+winter_wheat,18067,18,Corn Belt
+winter_wheat,18069,18,Corn Belt
+winter_wheat,18071,18,Corn Belt
+winter_wheat,18073,18,Corn Belt
+winter_wheat,18075,18,Corn Belt
+winter_wheat,18077,18,Corn Belt
+winter_wheat,18079,18,Corn Belt
+winter_wheat,18081,18,Corn Belt
+winter_wheat,18083,18,Corn Belt
+winter_wheat,18085,18,Corn Belt
+winter_wheat,18087,18,Corn Belt
+winter_wheat,18089,18,Corn Belt
+winter_wheat,18091,18,Corn Belt
+winter_wheat,18093,18,Corn Belt
+winter_wheat,18095,18,Corn Belt
+winter_wheat,18097,18,Corn Belt
+winter_wheat,18099,18,Corn Belt
+winter_wheat,18101,18,Corn Belt
+winter_wheat,18103,18,Corn Belt
+winter_wheat,18105,18,Corn Belt
+winter_wheat,18107,18,Corn Belt
+winter_wheat,18109,18,Corn Belt
+winter_wheat,18111,18,Corn Belt
+winter_wheat,18113,18,Corn Belt
+winter_wheat,18115,18,Corn Belt
+winter_wheat,18117,18,Corn Belt
+winter_wheat,18119,18,Corn Belt
+winter_wheat,18121,18,Corn Belt
+winter_wheat,18123,18,Corn Belt
+winter_wheat,18125,18,Corn Belt
+winter_wheat,18127,18,Corn Belt
+winter_wheat,18129,18,Corn Belt
+winter_wheat,18131,18,Corn Belt
+winter_wheat,18133,18,Corn Belt
+winter_wheat,18135,18,Corn Belt
+winter_wheat,18137,18,Corn Belt
+winter_wheat,18139,18,Corn Belt
+winter_wheat,18141,18,Corn Belt
+winter_wheat,18143,18,Corn Belt
+winter_wheat,18145,18,Corn Belt
+winter_wheat,18147,18,Corn Belt
+winter_wheat,18149,18,Corn Belt
+winter_wheat,18151,18,Corn Belt
+winter_wheat,18153,18,Corn Belt
+winter_wheat,18155,18,Corn Belt
+winter_wheat,18157,18,Corn Belt
+winter_wheat,18159,18,Corn Belt
+winter_wheat,18161,18,Corn Belt
+winter_wheat,18163,18,Corn Belt
+winter_wheat,18165,18,Corn Belt
+winter_wheat,18167,18,Corn Belt
+winter_wheat,18169,18,Corn Belt
+winter_wheat,18171,18,Corn Belt
+winter_wheat,18173,18,Corn Belt
+winter_wheat,18175,18,Corn Belt
+winter_wheat,18177,18,Corn Belt
+winter_wheat,18179,18,Corn Belt
+winter_wheat,18181,18,Corn Belt
+winter_wheat,18183,18,Corn Belt
+winter_wheat,20001,20,Gt Plains
+winter_wheat,20003,20,Gt Plains
+winter_wheat,20005,20,Gt Plains
+winter_wheat,20007,20,Gt Plains
+winter_wheat,20009,20,Gt Plains
+winter_wheat,20011,20,Gt Plains
+winter_wheat,20013,20,Gt Plains
+winter_wheat,20015,20,Gt Plains
+winter_wheat,20017,20,Gt Plains
+winter_wheat,20019,20,Gt Plains
+winter_wheat,20021,20,Gt Plains
+winter_wheat,20023,20,Gt Plains
+winter_wheat,20025,20,Gt Plains
+winter_wheat,20027,20,Gt Plains
+winter_wheat,20029,20,Gt Plains
+winter_wheat,20031,20,Gt Plains
+winter_wheat,20033,20,Gt Plains
+winter_wheat,20035,20,Gt Plains
+winter_wheat,20037,20,Gt Plains
+winter_wheat,20039,20,Gt Plains
+winter_wheat,20041,20,Gt Plains
+winter_wheat,20043,20,Gt Plains
+winter_wheat,20045,20,Gt Plains
+winter_wheat,20047,20,Gt Plains
+winter_wheat,20049,20,Gt Plains
+winter_wheat,20051,20,Gt Plains
+winter_wheat,20053,20,Gt Plains
+winter_wheat,20055,20,Gt Plains
+winter_wheat,20057,20,Gt Plains
+winter_wheat,20059,20,Gt Plains
+winter_wheat,20061,20,Gt Plains
+winter_wheat,20063,20,Gt Plains
+winter_wheat,20065,20,Gt Plains
+winter_wheat,20067,20,Gt Plains
+winter_wheat,20069,20,Gt Plains
+winter_wheat,20071,20,Gt Plains
+winter_wheat,20073,20,Gt Plains
+winter_wheat,20075,20,Gt Plains
+winter_wheat,20077,20,Gt Plains
+winter_wheat,20079,20,Gt Plains
+winter_wheat,20081,20,Gt Plains
+winter_wheat,20083,20,Gt Plains
+winter_wheat,20085,20,Gt Plains
+winter_wheat,20087,20,Gt Plains
+winter_wheat,20089,20,Gt Plains
+winter_wheat,20091,20,Gt Plains
+winter_wheat,20093,20,Gt Plains
+winter_wheat,20095,20,Gt Plains
+winter_wheat,20097,20,Gt Plains
+winter_wheat,20099,20,Gt Plains
+winter_wheat,20101,20,Gt Plains
+winter_wheat,20103,20,Gt Plains
+winter_wheat,20105,20,Gt Plains
+winter_wheat,20107,20,Gt Plains
+winter_wheat,20109,20,Gt Plains
+winter_wheat,20111,20,Gt Plains
+winter_wheat,20113,20,Gt Plains
+winter_wheat,20115,20,Gt Plains
+winter_wheat,20117,20,Gt Plains
+winter_wheat,20119,20,Gt Plains
+winter_wheat,20121,20,Gt Plains
+winter_wheat,20123,20,Gt Plains
+winter_wheat,20125,20,Gt Plains
+winter_wheat,20127,20,Gt Plains
+winter_wheat,20129,20,Gt Plains
+winter_wheat,20131,20,Gt Plains
+winter_wheat,20133,20,Gt Plains
+winter_wheat,20135,20,Gt Plains
+winter_wheat,20137,20,Gt Plains
+winter_wheat,20139,20,Gt Plains
+winter_wheat,20141,20,Gt Plains
+winter_wheat,20143,20,Gt Plains
+winter_wheat,20145,20,Gt Plains
+winter_wheat,20147,20,Gt Plains
+winter_wheat,20149,20,Gt Plains
+winter_wheat,20151,20,Gt Plains
+winter_wheat,20153,20,Gt Plains
+winter_wheat,20155,20,Gt Plains
+winter_wheat,20157,20,Gt Plains
+winter_wheat,20159,20,Gt Plains
+winter_wheat,20161,20,Gt Plains
+winter_wheat,20163,20,Gt Plains
+winter_wheat,20165,20,Gt Plains
+winter_wheat,20167,20,Gt Plains
+winter_wheat,20169,20,Gt Plains
+winter_wheat,20171,20,Gt Plains
+winter_wheat,20173,20,Gt Plains
+winter_wheat,20175,20,Gt Plains
+winter_wheat,20177,20,Gt Plains
+winter_wheat,20179,20,Gt Plains
+winter_wheat,20181,20,Gt Plains
+winter_wheat,20183,20,Gt Plains
+winter_wheat,20185,20,Gt Plains
+winter_wheat,20187,20,Gt Plains
+winter_wheat,20189,20,Gt Plains
+winter_wheat,20191,20,Gt Plains
+winter_wheat,20193,20,Gt Plains
+winter_wheat,20195,20,Gt Plains
+winter_wheat,20197,20,Gt Plains
+winter_wheat,20199,20,Gt Plains
+winter_wheat,20201,20,Gt Plains
+winter_wheat,20203,20,Gt Plains
+winter_wheat,20205,20,Gt Plains
+winter_wheat,20207,20,Gt Plains
+winter_wheat,20209,20,Gt Plains
+winter_wheat,21007,21,Delta/SE
+winter_wheat,21009,21,Delta/SE
+winter_wheat,21017,21,Delta/SE
+winter_wheat,21027,21,Delta/SE
+winter_wheat,21033,21,Delta/SE
+winter_wheat,21035,21,Delta/SE
+winter_wheat,21039,21,Delta/SE
+winter_wheat,21047,21,Delta/SE
+winter_wheat,21055,21,Delta/SE
+winter_wheat,21059,21,Delta/SE
+winter_wheat,21067,21,Delta/SE
+winter_wheat,21075,21,Delta/SE
+winter_wheat,21083,21,Delta/SE
+winter_wheat,21085,21,Delta/SE
+winter_wheat,21093,21,Delta/SE
+winter_wheat,21097,21,Delta/SE
+winter_wheat,21101,21,Delta/SE
+winter_wheat,21103,21,Delta/SE
+winter_wheat,21105,21,Delta/SE
+winter_wheat,21107,21,Delta/SE
+winter_wheat,21123,21,Delta/SE
+winter_wheat,21137,21,Delta/SE
+winter_wheat,21141,21,Delta/SE
+winter_wheat,21145,21,Delta/SE
+winter_wheat,21149,21,Delta/SE
+winter_wheat,21155,21,Delta/SE
+winter_wheat,21157,21,Delta/SE
+winter_wheat,21161,21,Delta/SE
+winter_wheat,21163,21,Delta/SE
+winter_wheat,21177,21,Delta/SE
+winter_wheat,21179,21,Delta/SE
+winter_wheat,21183,21,Delta/SE
+winter_wheat,21185,21,Delta/SE
+winter_wheat,21199,21,Delta/SE
+winter_wheat,21211,21,Delta/SE
+winter_wheat,21213,21,Delta/SE
+winter_wheat,21217,21,Delta/SE
+winter_wheat,21219,21,Delta/SE
+winter_wheat,21221,21,Delta/SE
+winter_wheat,21225,21,Delta/SE
+winter_wheat,21227,21,Delta/SE
+winter_wheat,21229,21,Delta/SE
+winter_wheat,21231,21,Delta/SE
+winter_wheat,22015,22,Delta/SE
+winter_wheat,22017,22,Delta/SE
+winter_wheat,22025,22,Delta/SE
+winter_wheat,22029,22,Delta/SE
+winter_wheat,22035,22,Delta/SE
+winter_wheat,22041,22,Delta/SE
+winter_wheat,22065,22,Delta/SE
+winter_wheat,22067,22,Delta/SE
+winter_wheat,22077,22,Delta/SE
+winter_wheat,22081,22,Delta/SE
+winter_wheat,22083,22,Delta/SE
+winter_wheat,22097,22,Delta/SE
+winter_wheat,22107,22,Delta/SE
+winter_wheat,22123,22,Delta/SE
+winter_wheat,24003,24,Eastern
+winter_wheat,24005,24,Eastern
+winter_wheat,24009,24,Eastern
+winter_wheat,24011,24,Eastern
+winter_wheat,24013,24,Eastern
+winter_wheat,24015,24,Eastern
+winter_wheat,24017,24,Eastern
+winter_wheat,24019,24,Eastern
+winter_wheat,24021,24,Eastern
+winter_wheat,24025,24,Eastern
+winter_wheat,24027,24,Eastern
+winter_wheat,24029,24,Eastern
+winter_wheat,24031,24,Eastern
+winter_wheat,24033,24,Eastern
+winter_wheat,24035,24,Eastern
+winter_wheat,24037,24,Eastern
+winter_wheat,24039,24,Eastern
+winter_wheat,24041,24,Eastern
+winter_wheat,24043,24,Eastern
+winter_wheat,24045,24,Eastern
+winter_wheat,24047,24,Eastern
+winter_wheat,26001,26,Corn Belt
+winter_wheat,26005,26,Corn Belt
+winter_wheat,26007,26,Corn Belt
+winter_wheat,26009,26,Corn Belt
+winter_wheat,26011,26,Corn Belt
+winter_wheat,26015,26,Corn Belt
+winter_wheat,26017,26,Corn Belt
+winter_wheat,26019,26,Corn Belt
+winter_wheat,26021,26,Corn Belt
+winter_wheat,26023,26,Corn Belt
+winter_wheat,26025,26,Corn Belt
+winter_wheat,26027,26,Corn Belt
+winter_wheat,26029,26,Corn Belt
+winter_wheat,26031,26,Corn Belt
+winter_wheat,26033,26,Corn Belt
+winter_wheat,26035,26,Corn Belt
+winter_wheat,26037,26,Corn Belt
+winter_wheat,26041,26,Corn Belt
+winter_wheat,26045,26,Corn Belt
+winter_wheat,26047,26,Corn Belt
+winter_wheat,26049,26,Corn Belt
+winter_wheat,26051,26,Corn Belt
+winter_wheat,26055,26,Corn Belt
+winter_wheat,26057,26,Corn Belt
+winter_wheat,26059,26,Corn Belt
+winter_wheat,26063,26,Corn Belt
+winter_wheat,26065,26,Corn Belt
+winter_wheat,26067,26,Corn Belt
+winter_wheat,26069,26,Corn Belt
+winter_wheat,26073,26,Corn Belt
+winter_wheat,26075,26,Corn Belt
+winter_wheat,26077,26,Corn Belt
+winter_wheat,26079,26,Corn Belt
+winter_wheat,26081,26,Corn Belt
+winter_wheat,26085,26,Corn Belt
+winter_wheat,26087,26,Corn Belt
+winter_wheat,26089,26,Corn Belt
+winter_wheat,26091,26,Corn Belt
+winter_wheat,26093,26,Corn Belt
+winter_wheat,26097,26,Corn Belt
+winter_wheat,26099,26,Corn Belt
+winter_wheat,26101,26,Corn Belt
+winter_wheat,26105,26,Corn Belt
+winter_wheat,26107,26,Corn Belt
+winter_wheat,26109,26,Corn Belt
+winter_wheat,26111,26,Corn Belt
+winter_wheat,26113,26,Corn Belt
+winter_wheat,26115,26,Corn Belt
+winter_wheat,26117,26,Corn Belt
+winter_wheat,26119,26,Corn Belt
+winter_wheat,26121,26,Corn Belt
+winter_wheat,26123,26,Corn Belt
+winter_wheat,26125,26,Corn Belt
+winter_wheat,26127,26,Corn Belt
+winter_wheat,26129,26,Corn Belt
+winter_wheat,26133,26,Corn Belt
+winter_wheat,26137,26,Corn Belt
+winter_wheat,26139,26,Corn Belt
+winter_wheat,26141,26,Corn Belt
+winter_wheat,26145,26,Corn Belt
+winter_wheat,26147,26,Corn Belt
+winter_wheat,26149,26,Corn Belt
+winter_wheat,26151,26,Corn Belt
+winter_wheat,26155,26,Corn Belt
+winter_wheat,26157,26,Corn Belt
+winter_wheat,26159,26,Corn Belt
+winter_wheat,26161,26,Corn Belt
+winter_wheat,26163,26,Corn Belt
+winter_wheat,26165,26,Corn Belt
+winter_wheat,27119,27,Corn Belt
+winter_wheat,27135,27,Corn Belt
+winter_wheat,27143,27,Corn Belt
+winter_wheat,28011,28,Delta/SE
+winter_wheat,28015,28,Delta/SE
+winter_wheat,28017,28,Delta/SE
+winter_wheat,28027,28,Delta/SE
+winter_wheat,28033,28,Delta/SE
+winter_wheat,28051,28,Delta/SE
+winter_wheat,28053,28,Delta/SE
+winter_wheat,28055,28,Delta/SE
+winter_wheat,28081,28,Delta/SE
+winter_wheat,28083,28,Delta/SE
+winter_wheat,28087,28,Delta/SE
+winter_wheat,28089,28,Delta/SE
+winter_wheat,28093,28,Delta/SE
+winter_wheat,28095,28,Delta/SE
+winter_wheat,28103,28,Delta/SE
+winter_wheat,28107,28,Delta/SE
+winter_wheat,28119,28,Delta/SE
+winter_wheat,28125,28,Delta/SE
+winter_wheat,28133,28,Delta/SE
+winter_wheat,28135,28,Delta/SE
+winter_wheat,28137,28,Delta/SE
+winter_wheat,28143,28,Delta/SE
+winter_wheat,28151,28,Delta/SE
+winter_wheat,28163,28,Delta/SE
+winter_wheat,29001,29,Corn Belt
+winter_wheat,29003,29,Corn Belt
+winter_wheat,29005,29,Corn Belt
+winter_wheat,29007,29,Corn Belt
+winter_wheat,29009,29,Corn Belt
+winter_wheat,29011,29,Corn Belt
+winter_wheat,29013,29,Corn Belt
+winter_wheat,29015,29,Corn Belt
+winter_wheat,29017,29,Corn Belt
+winter_wheat,29019,29,Corn Belt
+winter_wheat,29021,29,Corn Belt
+winter_wheat,29023,29,Corn Belt
+winter_wheat,29025,29,Corn Belt
+winter_wheat,29027,29,Corn Belt
+winter_wheat,29031,29,Corn Belt
+winter_wheat,29033,29,Corn Belt
+winter_wheat,29037,29,Corn Belt
+winter_wheat,29039,29,Corn Belt
+winter_wheat,29041,29,Corn Belt
+winter_wheat,29043,29,Corn Belt
+winter_wheat,29045,29,Corn Belt
+winter_wheat,29047,29,Corn Belt
+winter_wheat,29049,29,Corn Belt
+winter_wheat,29051,29,Corn Belt
+winter_wheat,29053,29,Corn Belt
+winter_wheat,29055,29,Corn Belt
+winter_wheat,29057,29,Corn Belt
+winter_wheat,29059,29,Corn Belt
+winter_wheat,29061,29,Corn Belt
+winter_wheat,29063,29,Corn Belt
+winter_wheat,29065,29,Corn Belt
+winter_wheat,29069,29,Corn Belt
+winter_wheat,29071,29,Corn Belt
+winter_wheat,29073,29,Corn Belt
+winter_wheat,29075,29,Corn Belt
+winter_wheat,29077,29,Corn Belt
+winter_wheat,29079,29,Corn Belt
+winter_wheat,29081,29,Corn Belt
+winter_wheat,29083,29,Corn Belt
+winter_wheat,29085,29,Corn Belt
+winter_wheat,29087,29,Corn Belt
+winter_wheat,29089,29,Corn Belt
+winter_wheat,29091,29,Corn Belt
+winter_wheat,29095,29,Corn Belt
+winter_wheat,29097,29,Corn Belt
+winter_wheat,29099,29,Corn Belt
+winter_wheat,29101,29,Corn Belt
+winter_wheat,29103,29,Corn Belt
+winter_wheat,29105,29,Corn Belt
+winter_wheat,29107,29,Corn Belt
+winter_wheat,29109,29,Corn Belt
+winter_wheat,29111,29,Corn Belt
+winter_wheat,29113,29,Corn Belt
+winter_wheat,29115,29,Corn Belt
+winter_wheat,29117,29,Corn Belt
+winter_wheat,29119,29,Corn Belt
+winter_wheat,29121,29,Corn Belt
+winter_wheat,29125,29,Corn Belt
+winter_wheat,29127,29,Corn Belt
+winter_wheat,29129,29,Corn Belt
+winter_wheat,29131,29,Corn Belt
+winter_wheat,29133,29,Corn Belt
+winter_wheat,29135,29,Corn Belt
+winter_wheat,29137,29,Corn Belt
+winter_wheat,29139,29,Corn Belt
+winter_wheat,29141,29,Corn Belt
+winter_wheat,29143,29,Corn Belt
+winter_wheat,29145,29,Corn Belt
+winter_wheat,29147,29,Corn Belt
+winter_wheat,29149,29,Corn Belt
+winter_wheat,29151,29,Corn Belt
+winter_wheat,29155,29,Corn Belt
+winter_wheat,29157,29,Corn Belt
+winter_wheat,29159,29,Corn Belt
+winter_wheat,29161,29,Corn Belt
+winter_wheat,29163,29,Corn Belt
+winter_wheat,29165,29,Corn Belt
+winter_wheat,29167,29,Corn Belt
+winter_wheat,29171,29,Corn Belt
+winter_wheat,29173,29,Corn Belt
+winter_wheat,29175,29,Corn Belt
+winter_wheat,29177,29,Corn Belt
+winter_wheat,29181,29,Corn Belt
+winter_wheat,29183,29,Corn Belt
+winter_wheat,29185,29,Corn Belt
+winter_wheat,29186,29,Corn Belt
+winter_wheat,29187,29,Corn Belt
+winter_wheat,29189,29,Corn Belt
+winter_wheat,29195,29,Corn Belt
+winter_wheat,29197,29,Corn Belt
+winter_wheat,29199,29,Corn Belt
+winter_wheat,29201,29,Corn Belt
+winter_wheat,29205,29,Corn Belt
+winter_wheat,29207,29,Corn Belt
+winter_wheat,29211,29,Corn Belt
+winter_wheat,29215,29,Corn Belt
+winter_wheat,29217,29,Corn Belt
+winter_wheat,29219,29,Corn Belt
+winter_wheat,29223,29,Corn Belt
+winter_wheat,29225,29,Corn Belt
+winter_wheat,29227,29,Corn Belt
+winter_wheat,29229,29,Corn Belt
+winter_wheat,30001,30,West
+winter_wheat,30003,30,West
+winter_wheat,30005,30,West
+winter_wheat,30007,30,West
+winter_wheat,30009,30,West
+winter_wheat,30011,30,West
+winter_wheat,30013,30,West
+winter_wheat,30015,30,West
+winter_wheat,30017,30,West
+winter_wheat,30019,30,West
+winter_wheat,30021,30,West
+winter_wheat,30025,30,West
+winter_wheat,30027,30,West
+winter_wheat,30029,30,West
+winter_wheat,30031,30,West
+winter_wheat,30033,30,West
+winter_wheat,30035,30,West
+winter_wheat,30037,30,West
+winter_wheat,30041,30,West
+winter_wheat,30043,30,West
+winter_wheat,30045,30,West
+winter_wheat,30047,30,West
+winter_wheat,30049,30,West
+winter_wheat,30051,30,West
+winter_wheat,30055,30,West
+winter_wheat,30057,30,West
+winter_wheat,30059,30,West
+winter_wheat,30061,30,West
+winter_wheat,30063,30,West
+winter_wheat,30065,30,West
+winter_wheat,30067,30,West
+winter_wheat,30069,30,West
+winter_wheat,30071,30,West
+winter_wheat,30073,30,West
+winter_wheat,30075,30,West
+winter_wheat,30077,30,West
+winter_wheat,30079,30,West
+winter_wheat,30081,30,West
+winter_wheat,30083,30,West
+winter_wheat,30085,30,West
+winter_wheat,30087,30,West
+winter_wheat,30089,30,West
+winter_wheat,30091,30,West
+winter_wheat,30095,30,West
+winter_wheat,30097,30,West
+winter_wheat,30099,30,West
+winter_wheat,30101,30,West
+winter_wheat,30103,30,West
+winter_wheat,30105,30,West
+winter_wheat,30107,30,West
+winter_wheat,30109,30,West
+winter_wheat,30111,30,West
+winter_wheat,31001,31,Gt Plains
+winter_wheat,31003,31,Gt Plains
+winter_wheat,31007,31,Gt Plains
+winter_wheat,31011,31,Gt Plains
+winter_wheat,31013,31,Gt Plains
+winter_wheat,31015,31,Gt Plains
+winter_wheat,31019,31,Gt Plains
+winter_wheat,31021,31,Gt Plains
+winter_wheat,31023,31,Gt Plains
+winter_wheat,31025,31,Gt Plains
+winter_wheat,31027,31,Gt Plains
+winter_wheat,31029,31,Gt Plains
+winter_wheat,31031,31,Gt Plains
+winter_wheat,31033,31,Gt Plains
+winter_wheat,31035,31,Gt Plains
+winter_wheat,31037,31,Gt Plains
+winter_wheat,31041,31,Gt Plains
+winter_wheat,31045,31,Gt Plains
+winter_wheat,31047,31,Gt Plains
+winter_wheat,31049,31,Gt Plains
+winter_wheat,31053,31,Gt Plains
+winter_wheat,31055,31,Gt Plains
+winter_wheat,31057,31,Gt Plains
+winter_wheat,31059,31,Gt Plains
+winter_wheat,31061,31,Gt Plains
+winter_wheat,31063,31,Gt Plains
+winter_wheat,31065,31,Gt Plains
+winter_wheat,31067,31,Gt Plains
+winter_wheat,31069,31,Gt Plains
+winter_wheat,31073,31,Gt Plains
+winter_wheat,31077,31,Gt Plains
+winter_wheat,31079,31,Gt Plains
+winter_wheat,31081,31,Gt Plains
+winter_wheat,31083,31,Gt Plains
+winter_wheat,31085,31,Gt Plains
+winter_wheat,31087,31,Gt Plains
+winter_wheat,31089,31,Gt Plains
+winter_wheat,31093,31,Gt Plains
+winter_wheat,31095,31,Gt Plains
+winter_wheat,31097,31,Gt Plains
+winter_wheat,31099,31,Gt Plains
+winter_wheat,31101,31,Gt Plains
+winter_wheat,31103,31,Gt Plains
+winter_wheat,31105,31,Gt Plains
+winter_wheat,31107,31,Gt Plains
+winter_wheat,31109,31,Gt Plains
+winter_wheat,31111,31,Gt Plains
+winter_wheat,31113,31,Gt Plains
+winter_wheat,31119,31,Gt Plains
+winter_wheat,31121,31,Gt Plains
+winter_wheat,31123,31,Gt Plains
+winter_wheat,31125,31,Gt Plains
+winter_wheat,31127,31,Gt Plains
+winter_wheat,31129,31,Gt Plains
+winter_wheat,31131,31,Gt Plains
+winter_wheat,31133,31,Gt Plains
+winter_wheat,31135,31,Gt Plains
+winter_wheat,31137,31,Gt Plains
+winter_wheat,31139,31,Gt Plains
+winter_wheat,31141,31,Gt Plains
+winter_wheat,31143,31,Gt Plains
+winter_wheat,31145,31,Gt Plains
+winter_wheat,31147,31,Gt Plains
+winter_wheat,31151,31,Gt Plains
+winter_wheat,31153,31,Gt Plains
+winter_wheat,31155,31,Gt Plains
+winter_wheat,31157,31,Gt Plains
+winter_wheat,31159,31,Gt Plains
+winter_wheat,31161,31,Gt Plains
+winter_wheat,31163,31,Gt Plains
+winter_wheat,31165,31,Gt Plains
+winter_wheat,31167,31,Gt Plains
+winter_wheat,31169,31,Gt Plains
+winter_wheat,31173,31,Gt Plains
+winter_wheat,31175,31,Gt Plains
+winter_wheat,31177,31,Gt Plains
+winter_wheat,31181,31,Gt Plains
+winter_wheat,31185,31,Gt Plains
+winter_wheat,34005,34,Eastern
+winter_wheat,34011,34,Eastern
+winter_wheat,34015,34,Eastern
+winter_wheat,34019,34,Eastern
+winter_wheat,34025,34,Eastern
+winter_wheat,34033,34,Eastern
+winter_wheat,34035,34,Eastern
+winter_wheat,34041,34,Eastern
+winter_wheat,35009,35,West
+winter_wheat,35025,35,West
+winter_wheat,35037,35,West
+winter_wheat,35041,35,West
+winter_wheat,35045,35,West
+winter_wheat,35059,35,West
+winter_wheat,36011,36,Eastern
+winter_wheat,36037,36,Eastern
+winter_wheat,36051,36,Eastern
+winter_wheat,36053,36,Eastern
+winter_wheat,36055,36,Eastern
+winter_wheat,36063,36,Eastern
+winter_wheat,36065,36,Eastern
+winter_wheat,36067,36,Eastern
+winter_wheat,36069,36,Eastern
+winter_wheat,36073,36,Eastern
+winter_wheat,36099,36,Eastern
+winter_wheat,36101,36,Eastern
+winter_wheat,36109,36,Eastern
+winter_wheat,36117,36,Eastern
+winter_wheat,36121,36,Eastern
+winter_wheat,36123,36,Eastern
+winter_wheat,37001,37,Delta/SE
+winter_wheat,37003,37,Delta/SE
+winter_wheat,37007,37,Delta/SE
+winter_wheat,37013,37,Delta/SE
+winter_wheat,37015,37,Delta/SE
+winter_wheat,37017,37,Delta/SE
+winter_wheat,37025,37,Delta/SE
+winter_wheat,37029,37,Delta/SE
+winter_wheat,37033,37,Delta/SE
+winter_wheat,37035,37,Delta/SE
+winter_wheat,37037,37,Delta/SE
+winter_wheat,37041,37,Delta/SE
+winter_wheat,37045,37,Delta/SE
+winter_wheat,37047,37,Delta/SE
+winter_wheat,37049,37,Delta/SE
+winter_wheat,37051,37,Delta/SE
+winter_wheat,37053,37,Delta/SE
+winter_wheat,37057,37,Delta/SE
+winter_wheat,37059,37,Delta/SE
+winter_wheat,37061,37,Delta/SE
+winter_wheat,37065,37,Delta/SE
+winter_wheat,37067,37,Delta/SE
+winter_wheat,37069,37,Delta/SE
+winter_wheat,37071,37,Delta/SE
+winter_wheat,37073,37,Delta/SE
+winter_wheat,37077,37,Delta/SE
+winter_wheat,37079,37,Delta/SE
+winter_wheat,37081,37,Delta/SE
+winter_wheat,37083,37,Delta/SE
+winter_wheat,37085,37,Delta/SE
+winter_wheat,37091,37,Delta/SE
+winter_wheat,37093,37,Delta/SE
+winter_wheat,37095,37,Delta/SE
+winter_wheat,37097,37,Delta/SE
+winter_wheat,37101,37,Delta/SE
+winter_wheat,37103,37,Delta/SE
+winter_wheat,37105,37,Delta/SE
+winter_wheat,37107,37,Delta/SE
+winter_wheat,37109,37,Delta/SE
+winter_wheat,37117,37,Delta/SE
+winter_wheat,37119,37,Delta/SE
+winter_wheat,37125,37,Delta/SE
+winter_wheat,37127,37,Delta/SE
+winter_wheat,37131,37,Delta/SE
+winter_wheat,37133,37,Delta/SE
+winter_wheat,37135,37,Delta/SE
+winter_wheat,37137,37,Delta/SE
+winter_wheat,37139,37,Delta/SE
+winter_wheat,37141,37,Delta/SE
+winter_wheat,37143,37,Delta/SE
+winter_wheat,37145,37,Delta/SE
+winter_wheat,37147,37,Delta/SE
+winter_wheat,37151,37,Delta/SE
+winter_wheat,37155,37,Delta/SE
+winter_wheat,37157,37,Delta/SE
+winter_wheat,37159,37,Delta/SE
+winter_wheat,37163,37,Delta/SE
+winter_wheat,37165,37,Delta/SE
+winter_wheat,37167,37,Delta/SE
+winter_wheat,37169,37,Delta/SE
+winter_wheat,37171,37,Delta/SE
+winter_wheat,37177,37,Delta/SE
+winter_wheat,37179,37,Delta/SE
+winter_wheat,37181,37,Delta/SE
+winter_wheat,37183,37,Delta/SE
+winter_wheat,37185,37,Delta/SE
+winter_wheat,37187,37,Delta/SE
+winter_wheat,37191,37,Delta/SE
+winter_wheat,37195,37,Delta/SE
+winter_wheat,37197,37,Delta/SE
+winter_wheat,38011,38,Gt Plains
+winter_wheat,38029,38,Gt Plains
+winter_wheat,38033,38,Gt Plains
+winter_wheat,38037,38,Gt Plains
+winter_wheat,38041,38,Gt Plains
+winter_wheat,38053,38,Gt Plains
+winter_wheat,38055,38,Gt Plains
+winter_wheat,38089,38,Gt Plains
+winter_wheat,38101,38,Gt Plains
+winter_wheat,38105,38,Gt Plains
+winter_wheat,39001,39,Corn Belt
+winter_wheat,39003,39,Corn Belt
+winter_wheat,39005,39,Corn Belt
+winter_wheat,39007,39,Corn Belt
+winter_wheat,39011,39,Corn Belt
+winter_wheat,39015,39,Corn Belt
+winter_wheat,39017,39,Corn Belt
+winter_wheat,39019,39,Corn Belt
+winter_wheat,39021,39,Corn Belt
+winter_wheat,39023,39,Corn Belt
+winter_wheat,39025,39,Corn Belt
+winter_wheat,39027,39,Corn Belt
+winter_wheat,39029,39,Corn Belt
+winter_wheat,39031,39,Corn Belt
+winter_wheat,39033,39,Corn Belt
+winter_wheat,39037,39,Corn Belt
+winter_wheat,39039,39,Corn Belt
+winter_wheat,39041,39,Corn Belt
+winter_wheat,39043,39,Corn Belt
+winter_wheat,39045,39,Corn Belt
+winter_wheat,39047,39,Corn Belt
+winter_wheat,39049,39,Corn Belt
+winter_wheat,39051,39,Corn Belt
+winter_wheat,39055,39,Corn Belt
+winter_wheat,39057,39,Corn Belt
+winter_wheat,39063,39,Corn Belt
+winter_wheat,39065,39,Corn Belt
+winter_wheat,39069,39,Corn Belt
+winter_wheat,39071,39,Corn Belt
+winter_wheat,39073,39,Corn Belt
+winter_wheat,39075,39,Corn Belt
+winter_wheat,39077,39,Corn Belt
+winter_wheat,39079,39,Corn Belt
+winter_wheat,39083,39,Corn Belt
+winter_wheat,39089,39,Corn Belt
+winter_wheat,39091,39,Corn Belt
+winter_wheat,39093,39,Corn Belt
+winter_wheat,39095,39,Corn Belt
+winter_wheat,39097,39,Corn Belt
+winter_wheat,39099,39,Corn Belt
+winter_wheat,39101,39,Corn Belt
+winter_wheat,39103,39,Corn Belt
+winter_wheat,39107,39,Corn Belt
+winter_wheat,39109,39,Corn Belt
+winter_wheat,39113,39,Corn Belt
+winter_wheat,39117,39,Corn Belt
+winter_wheat,39119,39,Corn Belt
+winter_wheat,39123,39,Corn Belt
+winter_wheat,39125,39,Corn Belt
+winter_wheat,39127,39,Corn Belt
+winter_wheat,39129,39,Corn Belt
+winter_wheat,39131,39,Corn Belt
+winter_wheat,39133,39,Corn Belt
+winter_wheat,39135,39,Corn Belt
+winter_wheat,39137,39,Corn Belt
+winter_wheat,39139,39,Corn Belt
+winter_wheat,39141,39,Corn Belt
+winter_wheat,39143,39,Corn Belt
+winter_wheat,39145,39,Corn Belt
+winter_wheat,39147,39,Corn Belt
+winter_wheat,39149,39,Corn Belt
+winter_wheat,39151,39,Corn Belt
+winter_wheat,39155,39,Corn Belt
+winter_wheat,39157,39,Corn Belt
+winter_wheat,39159,39,Corn Belt
+winter_wheat,39161,39,Corn Belt
+winter_wheat,39165,39,Corn Belt
+winter_wheat,39167,39,Corn Belt
+winter_wheat,39169,39,Corn Belt
+winter_wheat,39171,39,Corn Belt
+winter_wheat,39173,39,Corn Belt
+winter_wheat,39175,39,Corn Belt
+winter_wheat,40001,40,Gt Plains
+winter_wheat,40003,40,Gt Plains
+winter_wheat,40005,40,Gt Plains
+winter_wheat,40007,40,Gt Plains
+winter_wheat,40009,40,Gt Plains
+winter_wheat,40011,40,Gt Plains
+winter_wheat,40013,40,Gt Plains
+winter_wheat,40015,40,Gt Plains
+winter_wheat,40017,40,Gt Plains
+winter_wheat,40019,40,Gt Plains
+winter_wheat,40021,40,Gt Plains
+winter_wheat,40023,40,Gt Plains
+winter_wheat,40025,40,Gt Plains
+winter_wheat,40027,40,Gt Plains
+winter_wheat,40029,40,Gt Plains
+winter_wheat,40031,40,Gt Plains
+winter_wheat,40033,40,Gt Plains
+winter_wheat,40035,40,Gt Plains
+winter_wheat,40037,40,Gt Plains
+winter_wheat,40039,40,Gt Plains
+winter_wheat,40041,40,Gt Plains
+winter_wheat,40043,40,Gt Plains
+winter_wheat,40045,40,Gt Plains
+winter_wheat,40047,40,Gt Plains
+winter_wheat,40049,40,Gt Plains
+winter_wheat,40051,40,Gt Plains
+winter_wheat,40053,40,Gt Plains
+winter_wheat,40055,40,Gt Plains
+winter_wheat,40057,40,Gt Plains
+winter_wheat,40059,40,Gt Plains
+winter_wheat,40061,40,Gt Plains
+winter_wheat,40063,40,Gt Plains
+winter_wheat,40065,40,Gt Plains
+winter_wheat,40067,40,Gt Plains
+winter_wheat,40069,40,Gt Plains
+winter_wheat,40071,40,Gt Plains
+winter_wheat,40073,40,Gt Plains
+winter_wheat,40075,40,Gt Plains
+winter_wheat,40079,40,Gt Plains
+winter_wheat,40081,40,Gt Plains
+winter_wheat,40083,40,Gt Plains
+winter_wheat,40085,40,Gt Plains
+winter_wheat,40087,40,Gt Plains
+winter_wheat,40089,40,Gt Plains
+winter_wheat,40091,40,Gt Plains
+winter_wheat,40093,40,Gt Plains
+winter_wheat,40095,40,Gt Plains
+winter_wheat,40097,40,Gt Plains
+winter_wheat,40099,40,Gt Plains
+winter_wheat,40101,40,Gt Plains
+winter_wheat,40103,40,Gt Plains
+winter_wheat,40105,40,Gt Plains
+winter_wheat,40107,40,Gt Plains
+winter_wheat,40109,40,Gt Plains
+winter_wheat,40111,40,Gt Plains
+winter_wheat,40113,40,Gt Plains
+winter_wheat,40115,40,Gt Plains
+winter_wheat,40117,40,Gt Plains
+winter_wheat,40119,40,Gt Plains
+winter_wheat,40121,40,Gt Plains
+winter_wheat,40123,40,Gt Plains
+winter_wheat,40125,40,Gt Plains
+winter_wheat,40129,40,Gt Plains
+winter_wheat,40131,40,Gt Plains
+winter_wheat,40133,40,Gt Plains
+winter_wheat,40135,40,Gt Plains
+winter_wheat,40137,40,Gt Plains
+winter_wheat,40139,40,Gt Plains
+winter_wheat,40141,40,Gt Plains
+winter_wheat,40143,40,Gt Plains
+winter_wheat,40145,40,Gt Plains
+winter_wheat,40147,40,Gt Plains
+winter_wheat,40149,40,Gt Plains
+winter_wheat,40151,40,Gt Plains
+winter_wheat,40153,40,Gt Plains
+winter_wheat,41001,41,West
+winter_wheat,41003,41,West
+winter_wheat,41005,41,West
+winter_wheat,41009,41,West
+winter_wheat,41013,41,West
+winter_wheat,41017,41,West
+winter_wheat,41019,41,West
+winter_wheat,41021,41,West
+winter_wheat,41023,41,West
+winter_wheat,41029,41,West
+winter_wheat,41031,41,West
+winter_wheat,41033,41,West
+winter_wheat,41035,41,West
+winter_wheat,41037,41,West
+winter_wheat,41039,41,West
+winter_wheat,41043,41,West
+winter_wheat,41045,41,West
+winter_wheat,41047,41,West
+winter_wheat,41049,41,West
+winter_wheat,41051,41,West
+winter_wheat,41053,41,West
+winter_wheat,41055,41,West
+winter_wheat,41059,41,West
+winter_wheat,41061,41,West
+winter_wheat,41063,41,West
+winter_wheat,41065,41,West
+winter_wheat,41067,41,West
+winter_wheat,41069,41,West
+winter_wheat,41071,41,West
+winter_wheat,42001,42,Eastern
+winter_wheat,42003,42,Eastern
+winter_wheat,42005,42,Eastern
+winter_wheat,42007,42,Eastern
+winter_wheat,42009,42,Eastern
+winter_wheat,42011,42,Eastern
+winter_wheat,42013,42,Eastern
+winter_wheat,42015,42,Eastern
+winter_wheat,42017,42,Eastern
+winter_wheat,42019,42,Eastern
+winter_wheat,42021,42,Eastern
+winter_wheat,42025,42,Eastern
+winter_wheat,42027,42,Eastern
+winter_wheat,42029,42,Eastern
+winter_wheat,42031,42,Eastern
+winter_wheat,42033,42,Eastern
+winter_wheat,42035,42,Eastern
+winter_wheat,42037,42,Eastern
+winter_wheat,42039,42,Eastern
+winter_wheat,42041,42,Eastern
+winter_wheat,42043,42,Eastern
+winter_wheat,42049,42,Eastern
+winter_wheat,42051,42,Eastern
+winter_wheat,42055,42,Eastern
+winter_wheat,42057,42,Eastern
+winter_wheat,42061,42,Eastern
+winter_wheat,42063,42,Eastern
+winter_wheat,42065,42,Eastern
+winter_wheat,42067,42,Eastern
+winter_wheat,42071,42,Eastern
+winter_wheat,42073,42,Eastern
+winter_wheat,42075,42,Eastern
+winter_wheat,42077,42,Eastern
+winter_wheat,42079,42,Eastern
+winter_wheat,42081,42,Eastern
+winter_wheat,42085,42,Eastern
+winter_wheat,42087,42,Eastern
+winter_wheat,42089,42,Eastern
+winter_wheat,42091,42,Eastern
+winter_wheat,42093,42,Eastern
+winter_wheat,42095,42,Eastern
+winter_wheat,42097,42,Eastern
+winter_wheat,42099,42,Eastern
+winter_wheat,42105,42,Eastern
+winter_wheat,42107,42,Eastern
+winter_wheat,42109,42,Eastern
+winter_wheat,42111,42,Eastern
+winter_wheat,42117,42,Eastern
+winter_wheat,42119,42,Eastern
+winter_wheat,42121,42,Eastern
+winter_wheat,42125,42,Eastern
+winter_wheat,42129,42,Eastern
+winter_wheat,42133,42,Eastern
+winter_wheat,45003,45,Delta/SE
+winter_wheat,45005,45,Delta/SE
+winter_wheat,45007,45,Delta/SE
+winter_wheat,45009,45,Delta/SE
+winter_wheat,45011,45,Delta/SE
+winter_wheat,45023,45,Delta/SE
+winter_wheat,45025,45,Delta/SE
+winter_wheat,45027,45,Delta/SE
+winter_wheat,45031,45,Delta/SE
+winter_wheat,45033,45,Delta/SE
+winter_wheat,45041,45,Delta/SE
+winter_wheat,45049,45,Delta/SE
+winter_wheat,45051,45,Delta/SE
+winter_wheat,45055,45,Delta/SE
+winter_wheat,45061,45,Delta/SE
+winter_wheat,45067,45,Delta/SE
+winter_wheat,45069,45,Delta/SE
+winter_wheat,45071,45,Delta/SE
+winter_wheat,45073,45,Delta/SE
+winter_wheat,45075,45,Delta/SE
+winter_wheat,45079,45,Delta/SE
+winter_wheat,45081,45,Delta/SE
+winter_wheat,45083,45,Delta/SE
+winter_wheat,45085,45,Delta/SE
+winter_wheat,45089,45,Delta/SE
+winter_wheat,45091,45,Delta/SE
+winter_wheat,46003,46,Gt Plains
+winter_wheat,46005,46,Gt Plains
+winter_wheat,46007,46,Gt Plains
+winter_wheat,46009,46,Gt Plains
+winter_wheat,46011,46,Gt Plains
+winter_wheat,46013,46,Gt Plains
+winter_wheat,46015,46,Gt Plains
+winter_wheat,46017,46,Gt Plains
+winter_wheat,46019,46,Gt Plains
+winter_wheat,46021,46,Gt Plains
+winter_wheat,46023,46,Gt Plains
+winter_wheat,46025,46,Gt Plains
+winter_wheat,46027,46,Gt Plains
+winter_wheat,46029,46,Gt Plains
+winter_wheat,46031,46,Gt Plains
+winter_wheat,46033,46,Gt Plains
+winter_wheat,46035,46,Gt Plains
+winter_wheat,46037,46,Gt Plains
+winter_wheat,46039,46,Gt Plains
+winter_wheat,46041,46,Gt Plains
+winter_wheat,46043,46,Gt Plains
+winter_wheat,46045,46,Gt Plains
+winter_wheat,46047,46,Gt Plains
+winter_wheat,46049,46,Gt Plains
+winter_wheat,46051,46,Gt Plains
+winter_wheat,46053,46,Gt Plains
+winter_wheat,46055,46,Gt Plains
+winter_wheat,46057,46,Gt Plains
+winter_wheat,46059,46,Gt Plains
+winter_wheat,46061,46,Gt Plains
+winter_wheat,46063,46,Gt Plains
+winter_wheat,46065,46,Gt Plains
+winter_wheat,46067,46,Gt Plains
+winter_wheat,46069,46,Gt Plains
+winter_wheat,46071,46,Gt Plains
+winter_wheat,46073,46,Gt Plains
+winter_wheat,46075,46,Gt Plains
+winter_wheat,46077,46,Gt Plains
+winter_wheat,46081,46,Gt Plains
+winter_wheat,46085,46,Gt Plains
+winter_wheat,46087,46,Gt Plains
+winter_wheat,46089,46,Gt Plains
+winter_wheat,46091,46,Gt Plains
+winter_wheat,46093,46,Gt Plains
+winter_wheat,46095,46,Gt Plains
+winter_wheat,46097,46,Gt Plains
+winter_wheat,46101,46,Gt Plains
+winter_wheat,46102,46,Gt Plains
+winter_wheat,46103,46,Gt Plains
+winter_wheat,46105,46,Gt Plains
+winter_wheat,46107,46,Gt Plains
+winter_wheat,46109,46,Gt Plains
+winter_wheat,46111,46,Gt Plains
+winter_wheat,46115,46,Gt Plains
+winter_wheat,46117,46,Gt Plains
+winter_wheat,46119,46,Gt Plains
+winter_wheat,46121,46,Gt Plains
+winter_wheat,46123,46,Gt Plains
+winter_wheat,46125,46,Gt Plains
+winter_wheat,46127,46,Gt Plains
+winter_wheat,46129,46,Gt Plains
+winter_wheat,46135,46,Gt Plains
+winter_wheat,46137,46,Gt Plains
+winter_wheat,47003,47,Delta/SE
+winter_wheat,47005,47,Delta/SE
+winter_wheat,47007,47,Delta/SE
+winter_wheat,47009,47,Delta/SE
+winter_wheat,47011,47,Delta/SE
+winter_wheat,47015,47,Delta/SE
+winter_wheat,47017,47,Delta/SE
+winter_wheat,47021,47,Delta/SE
+winter_wheat,47023,47,Delta/SE
+winter_wheat,47025,47,Delta/SE
+winter_wheat,47029,47,Delta/SE
+winter_wheat,47031,47,Delta/SE
+winter_wheat,47033,47,Delta/SE
+winter_wheat,47035,47,Delta/SE
+winter_wheat,47037,47,Delta/SE
+winter_wheat,47039,47,Delta/SE
+winter_wheat,47041,47,Delta/SE
+winter_wheat,47043,47,Delta/SE
+winter_wheat,47045,47,Delta/SE
+winter_wheat,47047,47,Delta/SE
+winter_wheat,47051,47,Delta/SE
+winter_wheat,47053,47,Delta/SE
+winter_wheat,47055,47,Delta/SE
+winter_wheat,47057,47,Delta/SE
+winter_wheat,47059,47,Delta/SE
+winter_wheat,47061,47,Delta/SE
+winter_wheat,47063,47,Delta/SE
+winter_wheat,47065,47,Delta/SE
+winter_wheat,47069,47,Delta/SE
+winter_wheat,47071,47,Delta/SE
+winter_wheat,47073,47,Delta/SE
+winter_wheat,47075,47,Delta/SE
+winter_wheat,47077,47,Delta/SE
+winter_wheat,47079,47,Delta/SE
+winter_wheat,47081,47,Delta/SE
+winter_wheat,47085,47,Delta/SE
+winter_wheat,47089,47,Delta/SE
+winter_wheat,47093,47,Delta/SE
+winter_wheat,47095,47,Delta/SE
+winter_wheat,47097,47,Delta/SE
+winter_wheat,47099,47,Delta/SE
+winter_wheat,47103,47,Delta/SE
+winter_wheat,47105,47,Delta/SE
+winter_wheat,47107,47,Delta/SE
+winter_wheat,47109,47,Delta/SE
+winter_wheat,47111,47,Delta/SE
+winter_wheat,47113,47,Delta/SE
+winter_wheat,47115,47,Delta/SE
+winter_wheat,47117,47,Delta/SE
+winter_wheat,47119,47,Delta/SE
+winter_wheat,47121,47,Delta/SE
+winter_wheat,47123,47,Delta/SE
+winter_wheat,47125,47,Delta/SE
+winter_wheat,47131,47,Delta/SE
+winter_wheat,47133,47,Delta/SE
+winter_wheat,47135,47,Delta/SE
+winter_wheat,47139,47,Delta/SE
+winter_wheat,47141,47,Delta/SE
+winter_wheat,47143,47,Delta/SE
+winter_wheat,47147,47,Delta/SE
+winter_wheat,47149,47,Delta/SE
+winter_wheat,47153,47,Delta/SE
+winter_wheat,47155,47,Delta/SE
+winter_wheat,47157,47,Delta/SE
+winter_wheat,47159,47,Delta/SE
+winter_wheat,47165,47,Delta/SE
+winter_wheat,47167,47,Delta/SE
+winter_wheat,47169,47,Delta/SE
+winter_wheat,47177,47,Delta/SE
+winter_wheat,47179,47,Delta/SE
+winter_wheat,47181,47,Delta/SE
+winter_wheat,47183,47,Delta/SE
+winter_wheat,47185,47,Delta/SE
+winter_wheat,47187,47,Delta/SE
+winter_wheat,47189,47,Delta/SE
+winter_wheat,48009,48,Gt Plains
+winter_wheat,48011,48,Gt Plains
+winter_wheat,48013,48,Gt Plains
+winter_wheat,48017,48,Gt Plains
+winter_wheat,48023,48,Gt Plains
+winter_wheat,48027,48,Gt Plains
+winter_wheat,48029,48,Gt Plains
+winter_wheat,48033,48,Gt Plains
+winter_wheat,48035,48,Gt Plains
+winter_wheat,48037,48,Gt Plains
+winter_wheat,48045,48,Gt Plains
+winter_wheat,48049,48,Gt Plains
+winter_wheat,48055,48,Gt Plains
+winter_wheat,48059,48,Gt Plains
+winter_wheat,48065,48,Gt Plains
+winter_wheat,48069,48,Gt Plains
+winter_wheat,48075,48,Gt Plains
+winter_wheat,48077,48,Gt Plains
+winter_wheat,48079,48,Gt Plains
+winter_wheat,48081,48,Gt Plains
+winter_wheat,48083,48,Gt Plains
+winter_wheat,48085,48,Gt Plains
+winter_wheat,48087,48,Gt Plains
+winter_wheat,48093,48,Gt Plains
+winter_wheat,48095,48,Gt Plains
+winter_wheat,48097,48,Gt Plains
+winter_wheat,48099,48,Gt Plains
+winter_wheat,48101,48,Gt Plains
+winter_wheat,48107,48,Gt Plains
+winter_wheat,48111,48,Gt Plains
+winter_wheat,48113,48,Gt Plains
+winter_wheat,48115,48,Gt Plains
+winter_wheat,48117,48,Gt Plains
+winter_wheat,48119,48,Gt Plains
+winter_wheat,48121,48,Gt Plains
+winter_wheat,48125,48,Gt Plains
+winter_wheat,48129,48,Gt Plains
+winter_wheat,48133,48,Gt Plains
+winter_wheat,48139,48,Gt Plains
+winter_wheat,48145,48,Gt Plains
+winter_wheat,48147,48,Gt Plains
+winter_wheat,48151,48,Gt Plains
+winter_wheat,48153,48,Gt Plains
+winter_wheat,48155,48,Gt Plains
+winter_wheat,48163,48,Gt Plains
+winter_wheat,48165,48,Gt Plains
+winter_wheat,48171,48,Gt Plains
+winter_wheat,48173,48,Gt Plains
+winter_wheat,48179,48,Gt Plains
+winter_wheat,48181,48,Gt Plains
+winter_wheat,48187,48,Gt Plains
+winter_wheat,48189,48,Gt Plains
+winter_wheat,48191,48,Gt Plains
+winter_wheat,48193,48,Gt Plains
+winter_wheat,48195,48,Gt Plains
+winter_wheat,48197,48,Gt Plains
+winter_wheat,48205,48,Gt Plains
+winter_wheat,48207,48,Gt Plains
+winter_wheat,48209,48,Gt Plains
+winter_wheat,48211,48,Gt Plains
+winter_wheat,48217,48,Gt Plains
+winter_wheat,48219,48,Gt Plains
+winter_wheat,48231,48,Gt Plains
+winter_wheat,48233,48,Gt Plains
+winter_wheat,48237,48,Gt Plains
+winter_wheat,48251,48,Gt Plains
+winter_wheat,48253,48,Gt Plains
+winter_wheat,48255,48,Gt Plains
+winter_wheat,48257,48,Gt Plains
+winter_wheat,48263,48,Gt Plains
+winter_wheat,48269,48,Gt Plains
+winter_wheat,48275,48,Gt Plains
+winter_wheat,48277,48,Gt Plains
+winter_wheat,48279,48,Gt Plains
+winter_wheat,48281,48,Gt Plains
+winter_wheat,48293,48,Gt Plains
+winter_wheat,48295,48,Gt Plains
+winter_wheat,48303,48,Gt Plains
+winter_wheat,48305,48,Gt Plains
+winter_wheat,48307,48,Gt Plains
+winter_wheat,48309,48,Gt Plains
+winter_wheat,48317,48,Gt Plains
+winter_wheat,48325,48,Gt Plains
+winter_wheat,48327,48,Gt Plains
+winter_wheat,48331,48,Gt Plains
+winter_wheat,48333,48,Gt Plains
+winter_wheat,48335,48,Gt Plains
+winter_wheat,48337,48,Gt Plains
+winter_wheat,48341,48,Gt Plains
+winter_wheat,48345,48,Gt Plains
+winter_wheat,48349,48,Gt Plains
+winter_wheat,48353,48,Gt Plains
+winter_wheat,48357,48,Gt Plains
+winter_wheat,48359,48,Gt Plains
+winter_wheat,48363,48,Gt Plains
+winter_wheat,48369,48,Gt Plains
+winter_wheat,48375,48,Gt Plains
+winter_wheat,48381,48,Gt Plains
+winter_wheat,48383,48,Gt Plains
+winter_wheat,48393,48,Gt Plains
+winter_wheat,48399,48,Gt Plains
+winter_wheat,48411,48,Gt Plains
+winter_wheat,48413,48,Gt Plains
+winter_wheat,48415,48,Gt Plains
+winter_wheat,48417,48,Gt Plains
+winter_wheat,48421,48,Gt Plains
+winter_wheat,48429,48,Gt Plains
+winter_wheat,48433,48,Gt Plains
+winter_wheat,48437,48,Gt Plains
+winter_wheat,48439,48,Gt Plains
+winter_wheat,48441,48,Gt Plains
+winter_wheat,48445,48,Gt Plains
+winter_wheat,48447,48,Gt Plains
+winter_wheat,48451,48,Gt Plains
+winter_wheat,48453,48,Gt Plains
+winter_wheat,48463,48,Gt Plains
+winter_wheat,48483,48,Gt Plains
+winter_wheat,48485,48,Gt Plains
+winter_wheat,48487,48,Gt Plains
+winter_wheat,48491,48,Gt Plains
+winter_wheat,48493,48,Gt Plains
+winter_wheat,48497,48,Gt Plains
+winter_wheat,48501,48,Gt Plains
+winter_wheat,48503,48,Gt Plains
+winter_wheat,48507,48,Gt Plains
+winter_wheat,51001,51,Delta/SE
+winter_wheat,51007,51,Delta/SE
+winter_wheat,51011,51,Delta/SE
+winter_wheat,51015,51,Delta/SE
+winter_wheat,51019,51,Delta/SE
+winter_wheat,51025,51,Delta/SE
+winter_wheat,51031,51,Delta/SE
+winter_wheat,51033,51,Delta/SE
+winter_wheat,51036,51,Delta/SE
+winter_wheat,51037,51,Delta/SE
+winter_wheat,51041,51,Delta/SE
+winter_wheat,51043,51,Delta/SE
+winter_wheat,51047,51,Delta/SE
+winter_wheat,51049,51,Delta/SE
+winter_wheat,51053,51,Delta/SE
+winter_wheat,51057,51,Delta/SE
+winter_wheat,51061,51,Delta/SE
+winter_wheat,51065,51,Delta/SE
+winter_wheat,51067,51,Delta/SE
+winter_wheat,51069,51,Delta/SE
+winter_wheat,51073,51,Delta/SE
+winter_wheat,51075,51,Delta/SE
+winter_wheat,51081,51,Delta/SE
+winter_wheat,51083,51,Delta/SE
+winter_wheat,51085,51,Delta/SE
+winter_wheat,51087,51,Delta/SE
+winter_wheat,51093,51,Delta/SE
+winter_wheat,51095,51,Delta/SE
+winter_wheat,51097,51,Delta/SE
+winter_wheat,51099,51,Delta/SE
+winter_wheat,51101,51,Delta/SE
+winter_wheat,51103,51,Delta/SE
+winter_wheat,51107,51,Delta/SE
+winter_wheat,51109,51,Delta/SE
+winter_wheat,51111,51,Delta/SE
+winter_wheat,51113,51,Delta/SE
+winter_wheat,51117,51,Delta/SE
+winter_wheat,51119,51,Delta/SE
+winter_wheat,51127,51,Delta/SE
+winter_wheat,51131,51,Delta/SE
+winter_wheat,51133,51,Delta/SE
+winter_wheat,51135,51,Delta/SE
+winter_wheat,51137,51,Delta/SE
+winter_wheat,51139,51,Delta/SE
+winter_wheat,51143,51,Delta/SE
+winter_wheat,51145,51,Delta/SE
+winter_wheat,51147,51,Delta/SE
+winter_wheat,51149,51,Delta/SE
+winter_wheat,51153,51,Delta/SE
+winter_wheat,51159,51,Delta/SE
+winter_wheat,51165,51,Delta/SE
+winter_wheat,51171,51,Delta/SE
+winter_wheat,51175,51,Delta/SE
+winter_wheat,51177,51,Delta/SE
+winter_wheat,51181,51,Delta/SE
+winter_wheat,51183,51,Delta/SE
+winter_wheat,51193,51,Delta/SE
+winter_wheat,51550,51,Delta/SE
+winter_wheat,51800,51,Delta/SE
+winter_wheat,51810,51,Delta/SE
+winter_wheat,53001,53,West
+winter_wheat,53003,53,West
+winter_wheat,53005,53,West
+winter_wheat,53013,53,West
+winter_wheat,53017,53,West
+winter_wheat,53021,53,West
+winter_wheat,53023,53,West
+winter_wheat,53025,53,West
+winter_wheat,53039,53,West
+winter_wheat,53043,53,West
+winter_wheat,53047,53,West
+winter_wheat,53063,53,West
+winter_wheat,53065,53,West
+winter_wheat,53071,53,West
+winter_wheat,53075,53,West
+winter_wheat,53077,53,West
+winter_wheat,54003,54,Delta/SE
+winter_wheat,54023,54,Delta/SE
+winter_wheat,54025,54,Delta/SE
+winter_wheat,54027,54,Delta/SE
+winter_wheat,54029,54,Delta/SE
+winter_wheat,54031,54,Delta/SE
+winter_wheat,54035,54,Delta/SE
+winter_wheat,54037,54,Delta/SE
+winter_wheat,54053,54,Delta/SE
+winter_wheat,54057,54,Delta/SE
+winter_wheat,54063,54,Delta/SE
+winter_wheat,54065,54,Delta/SE
+winter_wheat,54071,54,Delta/SE
+winter_wheat,54075,54,Delta/SE
+winter_wheat,54077,54,Delta/SE
+winter_wheat,54079,54,Delta/SE
+winter_wheat,54089,54,Delta/SE
+winter_wheat,54107,54,Delta/SE
+winter_wheat,55005,55,Corn Belt
+winter_wheat,55009,55,Corn Belt
+winter_wheat,55015,55,Corn Belt
+winter_wheat,55019,55,Corn Belt
+winter_wheat,55021,55,Corn Belt
+winter_wheat,55025,55,Corn Belt
+winter_wheat,55027,55,Corn Belt
+winter_wheat,55029,55,Corn Belt
+winter_wheat,55039,55,Corn Belt
+winter_wheat,55043,55,Corn Belt
+winter_wheat,55045,55,Corn Belt
+winter_wheat,55047,55,Corn Belt
+winter_wheat,55049,55,Corn Belt
+winter_wheat,55055,55,Corn Belt
+winter_wheat,55057,55,Corn Belt
+winter_wheat,55059,55,Corn Belt
+winter_wheat,55061,55,Corn Belt
+winter_wheat,55065,55,Corn Belt
+winter_wheat,55067,55,Corn Belt
+winter_wheat,55071,55,Corn Belt
+winter_wheat,55073,55,Corn Belt
+winter_wheat,55075,55,Corn Belt
+winter_wheat,55077,55,Corn Belt
+winter_wheat,55083,55,Corn Belt
+winter_wheat,55087,55,Corn Belt
+winter_wheat,55089,55,Corn Belt
+winter_wheat,55095,55,Corn Belt
+winter_wheat,55101,55,Corn Belt
+winter_wheat,55105,55,Corn Belt
+winter_wheat,55111,55,Corn Belt
+winter_wheat,55115,55,Corn Belt
+winter_wheat,55117,55,Corn Belt
+winter_wheat,55127,55,Corn Belt
+winter_wheat,55131,55,Corn Belt
+winter_wheat,55135,55,Corn Belt
+winter_wheat,55137,55,Corn Belt
+winter_wheat,55139,55,Corn Belt
+winter_wheat,56003,56,West
+winter_wheat,56005,56,West
+winter_wheat,56007,56,West
+winter_wheat,56009,56,West
+winter_wheat,56011,56,West
+winter_wheat,56015,56,West
+winter_wheat,56019,56,West
+winter_wheat,56021,56,West
+winter_wheat,56023,56,West
+winter_wheat,56027,56,West
+winter_wheat,56029,56,West
+winter_wheat,56031,56,West
+winter_wheat,56033,56,West
+winter_wheat,56045,56,West

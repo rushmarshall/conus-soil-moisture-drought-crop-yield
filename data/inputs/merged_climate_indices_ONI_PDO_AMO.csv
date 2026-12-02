@@ -1,0 +1,901 @@
+Date,ONI,PDO,ENSO_Phase,AMO,AMO_Phase,Combined_Phase
+1950-01-01,-1.53,-1.61,La Niña,0.105,AMO+,AMO+ PDO- (SW Drought Risk)
+1950-02-01,-1.34,-2.17,La Niña,-0.04,AMO-,AMO- PDO- (Moderate)
+1950-03-01,-1.16,-1.89,La Niña,-0.112,AMO-,AMO- PDO- (Moderate)
+1950-04-01,-1.18,-1.99,La Niña,-0.137,AMO-,AMO- PDO- (Moderate)
+1950-05-01,-1.07,-3.19,La Niña,-0.065,AMO-,AMO- PDO- (Moderate)
+1950-06-01,-0.85,-2.52,La Niña,-0.049,AMO-,AMO- PDO- (Moderate)
+1950-07-01,-0.54,-3.65,La Niña,-0.062,AMO-,AMO- PDO- (Moderate)
+1950-08-01,-0.42,-2.98,Neutral,0.014,AMO+,AMO+ PDO- (SW Drought Risk)
+1950-09-01,-0.39,-2.4,Neutral,0.003,AMO+,AMO+ PDO- (SW Drought Risk)
+1950-10-01,-0.44,-1.92,Neutral,-0.097,AMO-,AMO- PDO- (Moderate)
+1950-11-01,-0.6,-1.45,La Niña,0.073,AMO+,AMO+ PDO- (SW Drought Risk)
+1950-12-01,-0.8,-1.06,La Niña,0.082,AMO+,AMO+ PDO- (SW Drought Risk)
+1951-01-01,-0.82,-1.19,La Niña,0.096,AMO+,AMO+ PDO- (SW Drought Risk)
+1951-02-01,-0.54,-1.52,La Niña,-0.008,AMO-,AMO- PDO- (Moderate)
+1951-03-01,-0.17,-1.72,Neutral,0.006,AMO+,AMO+ PDO- (SW Drought Risk)
+1951-04-01,0.18,-1.35,Neutral,0.162,AMO+,AMO+ PDO- (SW Drought Risk)
+1951-05-01,0.36,-1.29,Neutral,0.166,AMO+,AMO+ PDO- (SW Drought Risk)
+1951-06-01,0.58,-1.77,El Niño,0.283,AMO+,AMO+ PDO- (SW Drought Risk)
+1951-07-01,0.7,-0.23,El Niño,0.415,AMO+,Mixed/Neutral
+1951-08-01,0.89,-1.76,El Niño,0.297,AMO+,AMO+ PDO- (SW Drought Risk)
+1951-09-01,0.99,-0.78,El Niño,0.243,AMO+,AMO+ PDO- (SW Drought Risk)
+1951-10-01,1.15,-0.09,El Niño,0.252,AMO+,Mixed/Neutral
+1951-11-01,1.04,-0.31,El Niño,0.168,AMO+,Mixed/Neutral
+1951-12-01,0.81,-1.45,El Niño,0.168,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-01-01,0.53,-2.19,El Niño,0.165,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-02-01,0.37,-1.35,Neutral,0.176,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-03-01,0.34,-1.67,Neutral,0.224,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-04-01,0.29,-1.92,Neutral,0.184,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-05-01,0.2,-2.07,Neutral,0.174,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-06-01,0.0,-2.13,Neutral,0.376,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-07-01,-0.08,-2.05,Neutral,0.366,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-08-01,0.0,-1.58,Neutral,0.397,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-09-01,0.15,-1.36,Neutral,0.355,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-10-01,0.1,-0.91,Neutral,0.348,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-11-01,0.04,-0.53,Neutral,0.244,AMO+,AMO+ PDO- (SW Drought Risk)
+1952-12-01,0.15,-0.83,Neutral,0.334,AMO+,AMO+ PDO- (SW Drought Risk)
+1953-01-01,0.4,-0.16,Neutral,0.258,AMO+,Mixed/Neutral
+1953-02-01,0.6,-0.46,El Niño,0.178,AMO+,Mixed/Neutral
+1953-03-01,0.63,-1.27,El Niño,0.134,AMO+,AMO+ PDO- (SW Drought Risk)
+1953-04-01,0.66,-0.9,El Niño,0.306,AMO+,AMO+ PDO- (SW Drought Risk)
+1953-05-01,0.75,-0.55,El Niño,0.335,AMO+,AMO+ PDO- (SW Drought Risk)
+1953-06-01,0.77,-0.2,El Niño,0.268,AMO+,Mixed/Neutral
+1953-07-01,0.75,0.06,El Niño,0.337,AMO+,Mixed/Neutral
+1953-08-01,0.73,-0.92,El Niño,0.251,AMO+,AMO+ PDO- (SW Drought Risk)
+1953-09-01,0.78,-1.11,El Niño,0.273,AMO+,AMO+ PDO- (SW Drought Risk)
+1953-10-01,0.84,-1.48,El Niño,0.141,AMO+,AMO+ PDO- (SW Drought Risk)
+1953-11-01,0.84,-0.51,El Niño,0.237,AMO+,AMO+ PDO- (SW Drought Risk)
+1953-12-01,0.81,-0.18,El Niño,0.251,AMO+,Mixed/Neutral
+1954-01-01,0.76,-1.13,El Niño,0.22,AMO+,AMO+ PDO- (SW Drought Risk)
+1954-02-01,0.47,-0.95,Neutral,0.088,AMO+,AMO+ PDO- (SW Drought Risk)
+1954-03-01,-0.05,-1.15,Neutral,0.093,AMO+,AMO+ PDO- (SW Drought Risk)
+1954-04-01,-0.41,-1.25,Neutral,-0.021,AMO-,AMO- PDO- (Moderate)
+1954-05-01,-0.54,-0.76,La Niña,0.062,AMO+,AMO+ PDO- (SW Drought Risk)
+1954-06-01,-0.5,0.49,La Niña,0.092,AMO+,Mixed/Neutral
+1954-07-01,-0.64,-0.08,La Niña,-0.052,AMO-,Mixed/Neutral
+1954-08-01,-0.84,-0.32,La Niña,-0.022,AMO-,Mixed/Neutral
+1954-09-01,-0.9,-1.05,La Niña,-0.018,AMO-,AMO- PDO- (Moderate)
+1954-10-01,-0.77,0.02,La Niña,-0.04,AMO-,Mixed/Neutral
+1954-11-01,-0.73,0.85,La Niña,-0.034,AMO-,AMO- PDO+ (Low Risk)
+1954-12-01,-0.66,0.49,La Niña,-0.059,AMO-,Mixed/Neutral
+1955-01-01,-0.68,-0.23,La Niña,0.068,AMO+,Mixed/Neutral
+1955-02-01,-0.62,-1.01,La Niña,0.033,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-03-01,-0.69,-1.24,La Niña,0.034,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-04-01,-0.8,-2.21,La Niña,0.088,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-05-01,-0.79,-1.89,La Niña,0.169,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-06-01,-0.72,-2.18,La Niña,0.186,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-07-01,-0.68,-2.75,La Niña,0.261,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-08-01,-0.75,-2.66,La Niña,0.167,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-09-01,-1.09,-2.48,La Niña,0.195,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-10-01,-1.42,-3.35,La Niña,0.271,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-11-01,-1.67,-2.63,La Niña,0.378,AMO+,AMO+ PDO- (SW Drought Risk)
+1955-12-01,-1.47,-2.2,La Niña,0.249,AMO+,AMO+ PDO- (SW Drought Risk)
+1956-01-01,-1.11,-2.26,La Niña,0.179,AMO+,AMO+ PDO- (SW Drought Risk)
+1956-02-01,-0.76,-2.28,La Niña,0.087,AMO+,AMO+ PDO- (SW Drought Risk)
+1956-03-01,-0.63,-2.93,La Niña,0.006,AMO+,AMO+ PDO- (SW Drought Risk)
+1956-04-01,-0.54,-2.55,La Niña,0.056,AMO+,AMO+ PDO- (SW Drought Risk)
+1956-05-01,-0.52,-1.62,La Niña,-0.066,AMO-,AMO- PDO- (Moderate)
+1956-06-01,-0.51,-1.98,La Niña,-0.272,AMO-,AMO- PDO- (Moderate)
+1956-07-01,-0.57,-1.48,La Niña,-0.098,AMO-,AMO- PDO- (Moderate)
+1956-08-01,-0.55,-1.0,La Niña,-0.106,AMO-,AMO- PDO- (Moderate)
+1956-09-01,-0.46,-0.28,Neutral,-0.097,AMO-,Mixed/Neutral
+1956-10-01,-0.42,-1.66,Neutral,-0.051,AMO-,AMO- PDO- (Moderate)
+1956-11-01,-0.43,-2.44,Neutral,-0.095,AMO-,AMO- PDO- (Moderate)
+1956-12-01,-0.43,-1.27,Neutral,0.011,AMO+,AMO+ PDO- (SW Drought Risk)
+1957-01-01,-0.25,-1.31,Neutral,-0.089,AMO-,AMO- PDO- (Moderate)
+1957-02-01,0.06,-1.57,Neutral,-0.114,AMO-,AMO- PDO- (Moderate)
+1957-03-01,0.41,-0.83,Neutral,-0.027,AMO-,AMO- PDO- (Moderate)
+1957-04-01,0.72,-0.81,El Niño,-0.082,AMO-,AMO- PDO- (Moderate)
+1957-05-01,0.92,-0.02,El Niño,-0.129,AMO-,Mixed/Neutral
+1957-06-01,1.11,1.53,El Niño,-0.02,AMO-,AMO- PDO+ (Low Risk)
+1957-07-01,1.25,0.59,El Niño,0.032,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1957-08-01,1.32,0.34,El Niño,0.194,AMO+,Mixed/Neutral
+1957-09-01,1.33,1.84,El Niño,0.213,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1957-10-01,1.39,1.72,El Niño,0.141,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1957-11-01,1.53,1.54,El Niño,0.076,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1957-12-01,1.74,0.46,El Niño,0.071,AMO+,Mixed/Neutral
+1958-01-01,1.81,0.83,El Niño,0.04,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1958-02-01,1.66,0.94,El Niño,0.18,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1958-03-01,1.27,0.62,El Niño,0.336,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1958-04-01,0.93,0.56,El Niño,0.338,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1958-05-01,0.74,1.46,El Niño,0.193,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1958-06-01,0.64,1.82,El Niño,0.213,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1958-07-01,0.57,0.61,El Niño,0.156,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1958-08-01,0.43,1.06,Neutral,0.152,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1958-09-01,0.39,0.77,Neutral,0.204,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1958-10-01,0.44,0.28,Neutral,0.143,AMO+,Mixed/Neutral
+1958-11-01,0.5,0.28,El Niño,0.176,AMO+,Mixed/Neutral
+1958-12-01,0.61,1.14,El Niño,0.211,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1959-01-01,0.61,1.04,El Niño,0.091,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1959-02-01,0.62,0.35,El Niño,0.106,AMO+,Mixed/Neutral
+1959-03-01,0.52,-0.14,El Niño,-0.036,AMO-,Mixed/Neutral
+1959-04-01,0.33,-0.16,Neutral,-0.013,AMO-,Mixed/Neutral
+1959-05-01,0.2,-0.13,Neutral,-0.002,AMO-,Mixed/Neutral
+1959-06-01,-0.07,0.23,Neutral,-0.068,AMO-,Mixed/Neutral
+1959-07-01,-0.18,-0.42,Neutral,-0.041,AMO-,Mixed/Neutral
+1959-08-01,-0.28,-0.31,Neutral,0.003,AMO+,Mixed/Neutral
+1959-09-01,-0.09,-0.53,Neutral,0.116,AMO+,AMO+ PDO- (SW Drought Risk)
+1959-10-01,-0.03,0.96,Neutral,0.103,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1959-11-01,0.05,1.38,Neutral,0.042,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1959-12-01,-0.04,1.02,Neutral,0.1,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1960-01-01,-0.1,0.24,Neutral,0.167,AMO+,Mixed/Neutral
+1960-02-01,-0.1,0.61,Neutral,0.207,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1960-03-01,-0.07,0.23,Neutral,0.079,AMO+,Mixed/Neutral
+1960-04-01,0.03,0.21,Neutral,0.088,AMO+,Mixed/Neutral
+1960-05-01,0.02,0.35,Neutral,0.293,AMO+,Mixed/Neutral
+1960-06-01,0.03,1.2,Neutral,0.31,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1960-07-01,0.13,-0.42,Neutral,0.261,AMO+,Mixed/Neutral
+1960-08-01,0.24,-0.31,Neutral,0.326,AMO+,Mixed/Neutral
+1960-09-01,0.27,-0.96,Neutral,0.201,AMO+,AMO+ PDO- (SW Drought Risk)
+1960-10-01,0.2,-0.34,Neutral,0.287,AMO+,Mixed/Neutral
+1960-11-01,0.12,-0.34,Neutral,0.241,AMO+,Mixed/Neutral
+1960-12-01,0.05,0.0,Neutral,0.128,AMO+,Mixed/Neutral
+1961-01-01,0.04,0.89,Neutral,0.051,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1961-02-01,0.03,0.92,Neutral,0.071,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1961-03-01,0.04,0.64,Neutral,0.139,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1961-04-01,0.09,0.28,Neutral,0.217,AMO+,Mixed/Neutral
+1961-05-01,0.23,-0.54,Neutral,0.184,AMO+,AMO+ PDO- (SW Drought Risk)
+1961-06-01,0.27,-0.7,Neutral,0.023,AMO+,AMO+ PDO- (SW Drought Risk)
+1961-07-01,0.14,-1.23,Neutral,-0.029,AMO-,AMO- PDO- (Moderate)
+1961-08-01,-0.13,-0.87,Neutral,0.026,AMO+,AMO+ PDO- (SW Drought Risk)
+1961-09-01,-0.3,-1.34,Neutral,-0.007,AMO-,AMO- PDO- (Moderate)
+1961-10-01,-0.26,-1.78,Neutral,0.019,AMO+,AMO+ PDO- (SW Drought Risk)
+1961-11-01,-0.19,-1.43,Neutral,0.057,AMO+,AMO+ PDO- (SW Drought Risk)
+1961-12-01,-0.16,-1.73,Neutral,0.203,AMO+,AMO+ PDO- (SW Drought Risk)
+1962-01-01,-0.24,-1.0,Neutral,0.139,AMO+,AMO+ PDO- (SW Drought Risk)
+1962-02-01,-0.22,-0.87,Neutral,0.142,AMO+,AMO+ PDO- (SW Drought Risk)
+1962-03-01,-0.2,-1.06,Neutral,0.155,AMO+,AMO+ PDO- (SW Drought Risk)
+1962-04-01,-0.26,-0.95,Neutral,0.077,AMO+,AMO+ PDO- (SW Drought Risk)
+1962-05-01,-0.28,-1.3,Neutral,0.013,AMO+,AMO+ PDO- (SW Drought Risk)
+1962-06-01,-0.2,-1.71,Neutral,-0.081,AMO-,AMO- PDO- (Moderate)
+1962-07-01,-0.04,-1.83,Neutral,-0.018,AMO-,AMO- PDO- (Moderate)
+1962-08-01,-0.07,-0.66,Neutral,-0.073,AMO-,AMO- PDO- (Moderate)
+1962-09-01,-0.11,-1.47,Neutral,-0.006,AMO-,AMO- PDO- (Moderate)
+1962-10-01,-0.22,-1.76,Neutral,0.055,AMO+,AMO+ PDO- (SW Drought Risk)
+1962-11-01,-0.31,-0.38,Neutral,0.036,AMO+,Mixed/Neutral
+1962-12-01,-0.43,-0.23,Neutral,0.18,AMO+,Mixed/Neutral
+1963-01-01,-0.4,0.12,Neutral,0.147,AMO+,Mixed/Neutral
+1963-02-01,-0.15,0.15,Neutral,0.155,AMO+,Mixed/Neutral
+1963-03-01,0.15,-0.28,Neutral,0.123,AMO+,Mixed/Neutral
+1963-04-01,0.27,-0.27,Neutral,0.093,AMO+,Mixed/Neutral
+1963-05-01,0.31,-1.26,Neutral,-0.095,AMO-,AMO- PDO- (Moderate)
+1963-06-01,0.52,-0.6,El Niño,-0.058,AMO-,AMO- PDO- (Moderate)
+1963-07-01,0.86,-1.11,El Niño,-0.046,AMO-,AMO- PDO- (Moderate)
+1963-08-01,1.14,-1.01,El Niño,-0.084,AMO-,AMO- PDO- (Moderate)
+1963-09-01,1.22,1.08,El Niño,-0.213,AMO-,AMO- PDO+ (Low Risk)
+1963-10-01,1.29,0.34,El Niño,-0.082,AMO-,Mixed/Neutral
+1963-11-01,1.37,-0.5,El Niño,-0.068,AMO-,Mixed/Neutral
+1963-12-01,1.31,0.45,El Niño,-0.071,AMO-,Mixed/Neutral
+1964-01-01,1.07,0.34,El Niño,-0.086,AMO-,Mixed/Neutral
+1964-02-01,0.62,0.21,El Niño,0.01,AMO+,Mixed/Neutral
+1964-03-01,0.12,-0.71,Neutral,0.028,AMO+,AMO+ PDO- (SW Drought Risk)
+1964-04-01,-0.33,-1.27,Neutral,-0.157,AMO-,AMO- PDO- (Moderate)
+1964-05-01,-0.58,-2.39,La Niña,0.03,AMO+,AMO+ PDO- (SW Drought Risk)
+1964-06-01,-0.58,-0.86,La Niña,-0.007,AMO-,AMO- PDO- (Moderate)
+1964-07-01,-0.6,-1.08,La Niña,-0.155,AMO-,AMO- PDO- (Moderate)
+1964-08-01,-0.66,-1.6,La Niña,-0.245,AMO-,AMO- PDO- (Moderate)
+1964-09-01,-0.76,-1.35,La Niña,-0.231,AMO-,AMO- PDO- (Moderate)
+1964-10-01,-0.8,-0.64,La Niña,-0.282,AMO-,AMO- PDO- (Moderate)
+1964-11-01,-0.82,-0.68,La Niña,-0.177,AMO-,AMO- PDO- (Moderate)
+1964-12-01,-0.78,-0.62,La Niña,-0.132,AMO-,AMO- PDO- (Moderate)
+1965-01-01,-0.59,-0.95,La Niña,-0.21,AMO-,AMO- PDO- (Moderate)
+1965-02-01,-0.28,-0.61,Neutral,-0.188,AMO-,AMO- PDO- (Moderate)
+1965-03-01,-0.07,-0.17,Neutral,-0.089,AMO-,Mixed/Neutral
+1965-04-01,0.18,-0.01,Neutral,-0.108,AMO-,Mixed/Neutral
+1965-05-01,0.46,-0.66,Neutral,-0.11,AMO-,AMO- PDO- (Moderate)
+1965-06-01,0.83,-0.76,El Niño,-0.138,AMO-,AMO- PDO- (Moderate)
+1965-07-01,1.22,-0.74,El Niño,-0.199,AMO-,AMO- PDO- (Moderate)
+1965-08-01,1.54,0.32,El Niño,-0.221,AMO-,Mixed/Neutral
+1965-09-01,1.85,0.83,El Niño,-0.233,AMO-,AMO- PDO+ (Low Risk)
+1965-10-01,1.98,0.3,El Niño,-0.259,AMO-,Mixed/Neutral
+1965-11-01,1.97,0.47,El Niño,-0.288,AMO-,Mixed/Neutral
+1965-12-01,1.72,0.25,El Niño,-0.135,AMO-,Mixed/Neutral
+1966-01-01,1.37,-0.67,El Niño,-0.087,AMO-,AMO- PDO- (Moderate)
+1966-02-01,1.17,-0.43,El Niño,-0.001,AMO-,Mixed/Neutral
+1966-03-01,0.98,-1.0,El Niño,-0.021,AMO-,AMO- PDO- (Moderate)
+1966-04-01,0.66,-0.37,El Niño,0.032,AMO+,Mixed/Neutral
+1966-05-01,0.35,-0.76,Neutral,-0.01,AMO-,AMO- PDO- (Moderate)
+1966-06-01,0.24,0.1,Neutral,-0.057,AMO-,Mixed/Neutral
+1966-07-01,0.24,0.01,Neutral,-0.067,AMO-,Mixed/Neutral
+1966-08-01,0.12,-0.29,Neutral,-0.055,AMO-,Mixed/Neutral
+1966-09-01,-0.05,-0.35,Neutral,-0.012,AMO-,Mixed/Neutral
+1966-10-01,-0.1,-0.6,Neutral,0.002,AMO+,AMO+ PDO- (SW Drought Risk)
+1966-11-01,-0.18,-0.71,Neutral,-0.009,AMO-,AMO- PDO- (Moderate)
+1966-12-01,-0.3,-0.21,Neutral,0.068,AMO+,Mixed/Neutral
+1967-01-01,-0.41,-0.24,Neutral,0.07,AMO+,Mixed/Neutral
+1967-02-01,-0.48,-0.25,Neutral,0.076,AMO+,Mixed/Neutral
+1967-03-01,-0.53,-0.8,La Niña,-0.046,AMO-,AMO- PDO- (Moderate)
+1967-04-01,-0.45,-1.13,Neutral,-0.027,AMO-,AMO- PDO- (Moderate)
+1967-05-01,-0.24,-1.54,Neutral,-0.199,AMO-,AMO- PDO- (Moderate)
+1967-06-01,-0.0,-1.2,Neutral,-0.273,AMO-,AMO- PDO- (Moderate)
+1967-07-01,0.05,-1.21,Neutral,-0.242,AMO-,AMO- PDO- (Moderate)
+1967-08-01,-0.16,-1.55,Neutral,-0.177,AMO-,AMO- PDO- (Moderate)
+1967-09-01,-0.3,-0.6,Neutral,-0.109,AMO-,AMO- PDO- (Moderate)
+1967-10-01,-0.38,-0.06,Neutral,-0.112,AMO-,Mixed/Neutral
+1967-11-01,-0.34,0.36,Neutral,-0.246,AMO-,Mixed/Neutral
+1967-12-01,-0.44,-0.68,Neutral,-0.165,AMO-,AMO- PDO- (Moderate)
+1968-01-01,-0.64,-0.65,La Niña,-0.259,AMO-,AMO- PDO- (Moderate)
+1968-02-01,-0.74,-0.19,La Niña,-0.21,AMO-,Mixed/Neutral
+1968-03-01,-0.62,0.08,La Niña,-0.221,AMO-,Mixed/Neutral
+1968-04-01,-0.44,-0.69,Neutral,-0.168,AMO-,AMO- PDO- (Moderate)
+1968-05-01,-0.04,-0.79,Neutral,-0.136,AMO-,AMO- PDO- (Moderate)
+1968-06-01,0.28,0.14,Neutral,-0.275,AMO-,Mixed/Neutral
+1968-07-01,0.58,0.44,El Niño,-0.242,AMO-,Mixed/Neutral
+1968-08-01,0.53,-0.01,El Niño,-0.226,AMO-,Mixed/Neutral
+1968-09-01,0.45,0.26,Neutral,-0.162,AMO-,Mixed/Neutral
+1968-10-01,0.55,-0.18,El Niño,-0.126,AMO-,Mixed/Neutral
+1968-11-01,0.73,0.03,El Niño,-0.12,AMO-,Mixed/Neutral
+1968-12-01,0.98,-0.29,El Niño,-0.139,AMO-,Mixed/Neutral
+1969-01-01,1.13,-0.71,El Niño,-0.075,AMO-,AMO- PDO- (Moderate)
+1969-02-01,1.09,-1.22,El Niño,0.092,AMO+,AMO+ PDO- (SW Drought Risk)
+1969-03-01,0.95,-1.21,El Niño,0.194,AMO+,AMO+ PDO- (SW Drought Risk)
+1969-04-01,0.77,-1.07,El Niño,0.136,AMO+,AMO+ PDO- (SW Drought Risk)
+1969-05-01,0.61,-1.06,El Niño,-0.002,AMO-,AMO- PDO- (Moderate)
+1969-06-01,0.43,0.84,Neutral,0.016,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1969-07-01,0.36,-0.37,Neutral,0.081,AMO+,Mixed/Neutral
+1969-08-01,0.51,-0.92,El Niño,-0.114,AMO-,AMO- PDO- (Moderate)
+1969-09-01,0.79,-1.07,El Niño,-0.12,AMO-,AMO- PDO- (Moderate)
+1969-10-01,0.86,0.95,El Niño,-0.198,AMO-,AMO- PDO+ (Low Risk)
+1969-11-01,0.81,0.58,El Niño,-0.137,AMO-,AMO- PDO+ (Low Risk)
+1969-12-01,0.63,1.13,El Niño,-0.044,AMO-,AMO- PDO+ (Low Risk)
+1970-01-01,0.51,1.06,El Niño,-0.023,AMO-,AMO- PDO+ (Low Risk)
+1970-02-01,0.34,1.01,Neutral,-0.061,AMO-,AMO- PDO+ (Low Risk)
+1970-03-01,0.29,1.2,Neutral,0.006,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1970-04-01,0.19,0.31,Neutral,0.007,AMO+,Mixed/Neutral
+1970-05-01,0.04,-0.89,Neutral,-0.059,AMO-,AMO- PDO- (Moderate)
+1970-06-01,-0.3,-0.12,Neutral,-0.195,AMO-,Mixed/Neutral
+1970-07-01,-0.63,-0.92,La Niña,-0.213,AMO-,AMO- PDO- (Moderate)
+1970-08-01,-0.76,-1.79,La Niña,-0.153,AMO-,AMO- PDO- (Moderate)
+1970-09-01,-0.77,-1.68,La Niña,-0.151,AMO-,AMO- PDO- (Moderate)
+1970-10-01,-0.74,-1.2,La Niña,-0.209,AMO-,AMO- PDO- (Moderate)
+1970-11-01,-0.86,-0.92,La Niña,-0.253,AMO-,AMO- PDO- (Moderate)
+1970-12-01,-1.15,-0.91,La Niña,-0.222,AMO-,AMO- PDO- (Moderate)
+1971-01-01,-1.36,-1.34,La Niña,-0.259,AMO-,AMO- PDO- (Moderate)
+1971-02-01,-1.38,-1.45,La Niña,-0.305,AMO-,AMO- PDO- (Moderate)
+1971-03-01,-1.12,-1.55,La Niña,-0.323,AMO-,AMO- PDO- (Moderate)
+1971-04-01,-0.85,-1.7,La Niña,-0.426,AMO-,AMO- PDO- (Moderate)
+1971-05-01,-0.73,-1.75,La Niña,-0.339,AMO-,AMO- PDO- (Moderate)
+1971-06-01,-0.74,-1.86,La Niña,-0.376,AMO-,AMO- PDO- (Moderate)
+1971-07-01,-0.8,-2.25,La Niña,-0.362,AMO-,AMO- PDO- (Moderate)
+1971-08-01,-0.77,-0.32,La Niña,-0.448,AMO-,Mixed/Neutral
+1971-09-01,-0.82,-0.17,La Niña,-0.379,AMO-,Mixed/Neutral
+1971-10-01,-0.85,-0.35,La Niña,-0.248,AMO-,Mixed/Neutral
+1971-11-01,-0.96,-1.28,La Niña,-0.256,AMO-,AMO- PDO- (Moderate)
+1971-12-01,-0.9,-1.77,La Niña,-0.321,AMO-,AMO- PDO- (Moderate)
+1972-01-01,-0.71,-2.12,La Niña,-0.331,AMO-,AMO- PDO- (Moderate)
+1972-02-01,-0.35,-1.95,Neutral,-0.393,AMO-,AMO- PDO- (Moderate)
+1972-03-01,0.06,-1.53,Neutral,-0.452,AMO-,AMO- PDO- (Moderate)
+1972-04-01,0.41,-1.7,Neutral,-0.339,AMO-,AMO- PDO- (Moderate)
+1972-05-01,0.67,-2.16,El Niño,-0.482,AMO-,AMO- PDO- (Moderate)
+1972-06-01,0.92,-1.84,El Niño,-0.501,AMO-,AMO- PDO- (Moderate)
+1972-07-01,1.13,-1.48,El Niño,-0.388,AMO-,AMO- PDO- (Moderate)
+1972-08-01,1.37,-0.11,El Niño,-0.396,AMO-,Mixed/Neutral
+1972-09-01,1.58,-0.2,El Niño,-0.316,AMO-,Mixed/Neutral
+1972-10-01,1.84,-0.22,El Niño,-0.299,AMO-,Mixed/Neutral
+1972-11-01,2.09,-0.05,El Niño,-0.29,AMO-,Mixed/Neutral
+1972-12-01,2.12,-0.37,El Niño,-0.364,AMO-,Mixed/Neutral
+1973-01-01,1.84,-0.15,El Niño,-0.387,AMO-,Mixed/Neutral
+1973-02-01,1.25,-0.55,El Niño,-0.406,AMO-,AMO- PDO- (Moderate)
+1973-03-01,0.54,-0.88,El Niño,-0.357,AMO-,AMO- PDO- (Moderate)
+1973-04-01,-0.1,-1.35,Neutral,-0.277,AMO-,AMO- PDO- (Moderate)
+1973-05-01,-0.54,-1.59,La Niña,-0.182,AMO-,AMO- PDO- (Moderate)
+1973-06-01,-0.87,-1.44,La Niña,-0.188,AMO-,AMO- PDO- (Moderate)
+1973-07-01,-1.11,-1.4,La Niña,-0.117,AMO-,AMO- PDO- (Moderate)
+1973-08-01,-1.28,-1.56,La Niña,-0.146,AMO-,AMO- PDO- (Moderate)
+1973-09-01,-1.45,-1.05,La Niña,-0.144,AMO-,AMO- PDO- (Moderate)
+1973-10-01,-1.71,-1.36,La Niña,-0.229,AMO-,AMO- PDO- (Moderate)
+1973-11-01,-1.95,-1.42,La Niña,-0.222,AMO-,AMO- PDO- (Moderate)
+1973-12-01,-2.03,-0.89,La Niña,-0.251,AMO-,AMO- PDO- (Moderate)
+1974-01-01,-1.84,-0.86,La Niña,-0.289,AMO-,AMO- PDO- (Moderate)
+1974-02-01,-1.55,-1.38,La Niña,-0.296,AMO-,AMO- PDO- (Moderate)
+1974-03-01,-1.23,-1.21,La Niña,-0.414,AMO-,AMO- PDO- (Moderate)
+1974-04-01,-1.03,-0.62,La Niña,-0.536,AMO-,AMO- PDO- (Moderate)
+1974-05-01,-0.91,-0.72,La Niña,-0.513,AMO-,AMO- PDO- (Moderate)
+1974-06-01,-0.77,-0.37,La Niña,-0.46,AMO-,Mixed/Neutral
+1974-07-01,-0.53,0.02,La Niña,-0.528,AMO-,Mixed/Neutral
+1974-08-01,-0.37,-0.27,Neutral,-0.481,AMO-,Mixed/Neutral
+1974-09-01,-0.41,0.71,Neutral,-0.519,AMO-,AMO- PDO+ (Low Risk)
+1974-10-01,-0.61,0.19,La Niña,-0.521,AMO-,Mixed/Neutral
+1974-11-01,-0.75,0.61,La Niña,-0.439,AMO-,AMO- PDO+ (Low Risk)
+1974-12-01,-0.64,0.27,La Niña,-0.374,AMO-,Mixed/Neutral
+1975-01-01,-0.54,-0.65,La Niña,-0.286,AMO-,AMO- PDO- (Moderate)
+1975-02-01,-0.57,-0.93,La Niña,-0.351,AMO-,AMO- PDO- (Moderate)
+1975-03-01,-0.65,-1.07,La Niña,-0.322,AMO-,AMO- PDO- (Moderate)
+1975-04-01,-0.73,-1.79,La Niña,-0.358,AMO-,AMO- PDO- (Moderate)
+1975-05-01,-0.83,-2.08,La Niña,-0.401,AMO-,AMO- PDO- (Moderate)
+1975-06-01,-0.98,-1.61,La Niña,-0.308,AMO-,AMO- PDO- (Moderate)
+1975-07-01,-1.13,-0.84,La Niña,-0.285,AMO-,AMO- PDO- (Moderate)
+1975-08-01,-1.2,-1.56,La Niña,-0.198,AMO-,AMO- PDO- (Moderate)
+1975-09-01,-1.37,-1.6,La Niña,-0.349,AMO-,AMO- PDO- (Moderate)
+1975-10-01,-1.43,-1.59,La Niña,-0.367,AMO-,AMO- PDO- (Moderate)
+1975-11-01,-1.55,-1.73,La Niña,-0.354,AMO-,AMO- PDO- (Moderate)
+1975-12-01,-1.65,-1.49,La Niña,-0.335,AMO-,AMO- PDO- (Moderate)
+1976-01-01,-1.56,-1.08,La Niña,-0.398,AMO-,AMO- PDO- (Moderate)
+1976-02-01,-1.17,-1.01,La Niña,-0.454,AMO-,AMO- PDO- (Moderate)
+1976-03-01,-0.73,-1.31,La Niña,-0.507,AMO-,AMO- PDO- (Moderate)
+1976-04-01,-0.47,-1.38,Neutral,-0.439,AMO-,AMO- PDO- (Moderate)
+1976-05-01,-0.28,-1.23,Neutral,-0.501,AMO-,AMO- PDO- (Moderate)
+1976-06-01,-0.05,-1.26,Neutral,-0.497,AMO-,AMO- PDO- (Moderate)
+1976-07-01,0.18,0.28,Neutral,-0.32,AMO-,Mixed/Neutral
+1976-08-01,0.35,0.97,Neutral,-0.198,AMO-,AMO- PDO+ (Low Risk)
+1976-09-01,0.62,0.58,El Niño,-0.206,AMO-,AMO- PDO+ (Low Risk)
+1976-10-01,0.81,1.12,El Niño,-0.306,AMO-,AMO- PDO+ (Low Risk)
+1976-11-01,0.86,1.33,El Niño,-0.429,AMO-,AMO- PDO+ (Low Risk)
+1976-12-01,0.85,1.2,El Niño,-0.445,AMO-,AMO- PDO+ (Low Risk)
+1977-01-01,0.71,1.24,El Niño,-0.402,AMO-,AMO- PDO+ (Low Risk)
+1977-02-01,0.64,1.51,El Niño,-0.346,AMO-,AMO- PDO+ (Low Risk)
+1977-03-01,0.34,0.62,Neutral,-0.196,AMO-,AMO- PDO+ (Low Risk)
+1977-04-01,0.23,-0.25,Neutral,-0.23,AMO-,Mixed/Neutral
+1977-05-01,0.21,-0.47,Neutral,-0.183,AMO-,Mixed/Neutral
+1977-06-01,0.34,0.03,Neutral,-0.12,AMO-,Mixed/Neutral
+1977-07-01,0.35,-0.06,Neutral,-0.119,AMO-,Mixed/Neutral
+1977-08-01,0.42,-0.09,Neutral,-0.158,AMO-,Mixed/Neutral
+1977-09-01,0.57,-0.64,El Niño,-0.245,AMO-,AMO- PDO- (Moderate)
+1977-10-01,0.73,-0.84,El Niño,-0.237,AMO-,AMO- PDO- (Moderate)
+1977-11-01,0.81,-0.45,El Niño,-0.156,AMO-,Mixed/Neutral
+1977-12-01,0.79,-0.06,El Niño,-0.218,AMO-,Mixed/Neutral
+1978-01-01,0.69,0.58,El Niño,-0.119,AMO-,AMO- PDO+ (Low Risk)
+1978-02-01,0.42,0.78,Neutral,-0.16,AMO-,AMO- PDO+ (Low Risk)
+1978-03-01,0.06,1.13,Neutral,-0.171,AMO-,AMO- PDO+ (Low Risk)
+1978-04-01,-0.18,1.03,Neutral,-0.208,AMO-,AMO- PDO+ (Low Risk)
+1978-05-01,-0.31,0.77,Neutral,-0.217,AMO-,AMO- PDO+ (Low Risk)
+1978-06-01,-0.29,0.33,Neutral,-0.346,AMO-,Mixed/Neutral
+1978-07-01,-0.36,-1.62,Neutral,-0.289,AMO-,AMO- PDO- (Moderate)
+1978-08-01,-0.42,-0.91,Neutral,-0.24,AMO-,AMO- PDO- (Moderate)
+1978-09-01,-0.42,-0.78,Neutral,-0.203,AMO-,AMO- PDO- (Moderate)
+1978-10-01,-0.29,0.07,Neutral,-0.22,AMO-,Mixed/Neutral
+1978-11-01,-0.08,-0.01,Neutral,-0.132,AMO-,Mixed/Neutral
+1978-12-01,0.0,-0.51,Neutral,-0.195,AMO-,AMO- PDO- (Moderate)
+1979-01-01,0.03,-0.38,Neutral,-0.205,AMO-,Mixed/Neutral
+1979-02-01,0.07,-1.29,Neutral,-0.164,AMO-,AMO- PDO- (Moderate)
+1979-03-01,0.2,-0.68,Neutral,-0.241,AMO-,AMO- PDO- (Moderate)
+1979-04-01,0.28,-0.12,Neutral,-0.25,AMO-,Mixed/Neutral
+1979-05-01,0.23,0.57,Neutral,-0.13,AMO-,AMO- PDO+ (Low Risk)
+1979-06-01,0.05,0.22,Neutral,-0.055,AMO-,Mixed/Neutral
+1979-07-01,0.04,0.3,Neutral,-0.107,AMO-,Mixed/Neutral
+1979-08-01,0.17,0.05,Neutral,-0.128,AMO-,Mixed/Neutral
+1979-09-01,0.33,0.88,Neutral,-0.122,AMO-,AMO- PDO+ (Low Risk)
+1979-10-01,0.45,1.1,Neutral,-0.1,AMO-,AMO- PDO+ (Low Risk)
+1979-11-01,0.52,0.58,El Niño,-0.098,AMO-,AMO- PDO+ (Low Risk)
+1979-12-01,0.64,0.06,El Niño,-0.072,AMO-,Mixed/Neutral
+1980-01-01,0.59,0.06,El Niño,-0.014,AMO-,Mixed/Neutral
+1980-02-01,0.46,0.58,Neutral,-0.091,AMO-,AMO- PDO+ (Low Risk)
+1980-03-01,0.34,0.62,Neutral,-0.151,AMO-,AMO- PDO+ (Low Risk)
+1980-04-01,0.38,0.78,Neutral,-0.013,AMO-,AMO- PDO+ (Low Risk)
+1980-05-01,0.48,0.64,Neutral,0.117,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1980-06-01,0.46,-0.72,Neutral,0.096,AMO+,AMO+ PDO- (SW Drought Risk)
+1980-07-01,0.25,-0.21,Neutral,0.038,AMO+,Mixed/Neutral
+1980-08-01,0.03,0.08,Neutral,0.011,AMO+,Mixed/Neutral
+1980-09-01,-0.07,-0.13,Neutral,-0.02,AMO-,Mixed/Neutral
+1980-10-01,0.02,0.99,Neutral,-0.074,AMO-,AMO- PDO+ (Low Risk)
+1980-11-01,0.11,0.71,Neutral,-0.209,AMO-,AMO- PDO+ (Low Risk)
+1980-12-01,-0.01,0.3,Neutral,-0.261,AMO-,Mixed/Neutral
+1981-01-01,-0.26,1.18,Neutral,-0.189,AMO-,AMO- PDO+ (Low Risk)
+1981-02-01,-0.5,1.24,La Niña,-0.188,AMO-,AMO- PDO+ (Low Risk)
+1981-03-01,-0.47,1.22,Neutral,-0.007,AMO-,AMO- PDO+ (Low Risk)
+1981-04-01,-0.37,1.07,Neutral,-0.103,AMO-,AMO- PDO+ (Low Risk)
+1981-05-01,-0.26,1.29,Neutral,-0.091,AMO-,AMO- PDO+ (Low Risk)
+1981-06-01,-0.29,1.82,Neutral,-0.07,AMO-,AMO- PDO+ (Low Risk)
+1981-07-01,-0.3,0.82,Neutral,-0.102,AMO-,AMO- PDO+ (Low Risk)
+1981-08-01,-0.25,-0.05,Neutral,-0.123,AMO-,Mixed/Neutral
+1981-09-01,-0.16,0.43,Neutral,-0.044,AMO-,Mixed/Neutral
+1981-10-01,-0.13,-0.09,Neutral,-0.194,AMO-,Mixed/Neutral
+1981-11-01,-0.15,0.54,Neutral,-0.144,AMO-,AMO- PDO+ (Low Risk)
+1981-12-01,-0.08,0.59,Neutral,-0.014,AMO-,AMO- PDO+ (Low Risk)
+1982-01-01,-0.05,0.11,Neutral,-0.089,AMO-,Mixed/Neutral
+1982-02-01,0.07,-0.19,Neutral,-0.086,AMO-,Mixed/Neutral
+1982-03-01,0.19,-0.37,Neutral,-0.088,AMO-,Mixed/Neutral
+1982-04-01,0.47,-0.7,Neutral,-0.19,AMO-,AMO- PDO- (Moderate)
+1982-05-01,0.66,-1.21,El Niño,-0.199,AMO-,AMO- PDO- (Moderate)
+1982-06-01,0.72,-0.99,El Niño,-0.192,AMO-,AMO- PDO- (Moderate)
+1982-07-01,0.79,0.12,El Niño,-0.236,AMO-,Mixed/Neutral
+1982-08-01,1.07,-0.08,El Niño,-0.317,AMO-,Mixed/Neutral
+1982-09-01,1.58,0.51,El Niño,-0.315,AMO-,AMO- PDO+ (Low Risk)
+1982-10-01,1.97,0.15,El Niño,-0.379,AMO-,Mixed/Neutral
+1982-11-01,2.18,-0.6,El Niño,-0.425,AMO-,AMO- PDO- (Moderate)
+1982-12-01,2.23,0.16,El Niño,-0.388,AMO-,Mixed/Neutral
+1983-01-01,2.18,0.4,El Niño,-0.306,AMO-,Mixed/Neutral
+1983-02-01,1.92,0.97,El Niño,-0.112,AMO-,AMO- PDO+ (Low Risk)
+1983-03-01,1.54,1.73,El Niño,0.073,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1983-04-01,1.29,1.26,El Niño,0.051,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1983-05-01,1.06,1.01,El Niño,-0.056,AMO-,AMO- PDO+ (Low Risk)
+1983-06-01,0.72,1.9,El Niño,-0.062,AMO-,AMO- PDO+ (Low Risk)
+1983-07-01,0.31,2.47,Neutral,-0.023,AMO-,AMO- PDO+ (Low Risk)
+1983-08-01,-0.08,1.18,Neutral,-0.166,AMO-,AMO- PDO+ (Low Risk)
+1983-09-01,-0.46,0.47,Neutral,-0.224,AMO-,Mixed/Neutral
+1983-10-01,-0.81,0.68,La Niña,-0.203,AMO-,AMO- PDO+ (Low Risk)
+1983-11-01,-1.0,1.19,La Niña,-0.166,AMO-,AMO- PDO+ (Low Risk)
+1983-12-01,-0.91,1.72,La Niña,-0.011,AMO-,AMO- PDO+ (Low Risk)
+1984-01-01,-0.6,1.42,La Niña,-0.114,AMO-,AMO- PDO+ (Low Risk)
+1984-02-01,-0.42,1.23,Neutral,-0.096,AMO-,AMO- PDO+ (Low Risk)
+1984-03-01,-0.34,1.56,Neutral,-0.133,AMO-,AMO- PDO+ (Low Risk)
+1984-04-01,-0.43,1.0,Neutral,-0.165,AMO-,AMO- PDO+ (Low Risk)
+1984-05-01,-0.51,0.87,La Niña,-0.174,AMO-,AMO- PDO+ (Low Risk)
+1984-06-01,-0.45,-0.13,Neutral,-0.333,AMO-,Mixed/Neutral
+1984-07-01,-0.3,-0.35,Neutral,-0.274,AMO-,Mixed/Neutral
+1984-08-01,-0.16,0.01,Neutral,-0.234,AMO-,Mixed/Neutral
+1984-09-01,-0.24,0.18,Neutral,-0.217,AMO-,Mixed/Neutral
+1984-10-01,-0.56,0.43,La Niña,-0.352,AMO-,Mixed/Neutral
+1984-11-01,-0.92,0.54,La Niña,-0.432,AMO-,AMO- PDO+ (Low Risk)
+1984-12-01,-1.14,0.48,La Niña,-0.326,AMO-,Mixed/Neutral
+1985-01-01,-1.04,0.87,La Niña,-0.363,AMO-,AMO- PDO+ (Low Risk)
+1985-02-01,-0.85,0.48,La Niña,-0.338,AMO-,Mixed/Neutral
+1985-03-01,-0.77,-0.34,La Niña,-0.365,AMO-,Mixed/Neutral
+1985-04-01,-0.78,-0.52,La Niña,-0.409,AMO-,AMO- PDO- (Moderate)
+1985-05-01,-0.78,-0.87,La Niña,-0.346,AMO-,AMO- PDO- (Moderate)
+1985-06-01,-0.63,0.04,La Niña,-0.136,AMO-,Mixed/Neutral
+1985-07-01,-0.49,0.52,Neutral,-0.161,AMO-,AMO- PDO+ (Low Risk)
+1985-08-01,-0.46,0.19,Neutral,-0.29,AMO-,Mixed/Neutral
+1985-09-01,-0.4,0.13,Neutral,-0.256,AMO-,Mixed/Neutral
+1985-10-01,-0.35,0.14,Neutral,-0.254,AMO-,Mixed/Neutral
+1985-11-01,-0.27,-0.65,Neutral,-0.304,AMO-,AMO- PDO- (Moderate)
+1985-12-01,-0.36,0.33,Neutral,-0.345,AMO-,Mixed/Neutral
+1986-01-01,-0.49,1.04,Neutral,-0.352,AMO-,AMO- PDO+ (Low Risk)
+1986-02-01,-0.47,1.47,Neutral,-0.284,AMO-,AMO- PDO+ (Low Risk)
+1986-03-01,-0.31,1.68,Neutral,-0.301,AMO-,AMO- PDO+ (Low Risk)
+1986-04-01,-0.2,1.21,Neutral,-0.333,AMO-,AMO- PDO+ (Low Risk)
+1986-05-01,-0.12,0.85,Neutral,-0.237,AMO-,AMO- PDO+ (Low Risk)
+1986-06-01,-0.04,0.62,Neutral,-0.27,AMO-,AMO- PDO+ (Low Risk)
+1986-07-01,0.22,1.05,Neutral,-0.258,AMO-,AMO- PDO+ (Low Risk)
+1986-08-01,0.44,-0.19,Neutral,-0.281,AMO-,Mixed/Neutral
+1986-09-01,0.71,-0.03,El Niño,-0.229,AMO-,Mixed/Neutral
+1986-10-01,0.94,1.0,El Niño,-0.327,AMO-,AMO- PDO+ (Low Risk)
+1986-11-01,1.14,1.68,El Niño,-0.406,AMO-,AMO- PDO+ (Low Risk)
+1986-12-01,1.22,1.71,El Niño,-0.38,AMO-,AMO- PDO+ (Low Risk)
+1987-01-01,1.23,1.47,El Niño,-0.287,AMO-,AMO- PDO+ (Low Risk)
+1987-02-01,1.19,1.46,El Niño,-0.227,AMO-,AMO- PDO+ (Low Risk)
+1987-03-01,1.06,1.35,El Niño,-0.042,AMO-,AMO- PDO+ (Low Risk)
+1987-04-01,0.95,1.38,El Niño,0.02,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1987-05-01,0.97,0.82,El Niño,0.059,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1987-06-01,1.22,0.05,El Niño,0.194,AMO+,Mixed/Neutral
+1987-07-01,1.51,1.38,El Niño,0.27,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1987-08-01,1.7,1.74,El Niño,0.27,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1987-09-01,1.65,1.44,El Niño,0.185,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1987-10-01,1.48,0.68,El Niño,0.037,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1987-11-01,1.25,0.93,El Niño,-0.079,AMO-,AMO- PDO+ (Low Risk)
+1987-12-01,1.11,0.94,El Niño,0.034,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1988-01-01,0.81,0.23,El Niño,-0.051,AMO-,Mixed/Neutral
+1988-02-01,0.54,0.47,El Niño,-0.126,AMO-,Mixed/Neutral
+1988-03-01,0.14,0.49,Neutral,-0.021,AMO-,Mixed/Neutral
+1988-04-01,-0.31,0.34,Neutral,0.04,AMO+,Mixed/Neutral
+1988-05-01,-0.88,0.37,La Niña,0.126,AMO+,Mixed/Neutral
+1988-06-01,-1.3,0.21,La Niña,0.154,AMO+,Mixed/Neutral
+1988-07-01,-1.3,-0.15,La Niña,0.098,AMO+,Mixed/Neutral
+1988-08-01,-1.11,-0.88,La Niña,-0.02,AMO-,AMO- PDO- (Moderate)
+1988-09-01,-1.19,-0.98,La Niña,-0.107,AMO-,AMO- PDO- (Moderate)
+1988-10-01,-1.48,-0.36,La Niña,-0.183,AMO-,Mixed/Neutral
+1988-11-01,-1.8,-0.06,La Niña,-0.16,AMO-,Mixed/Neutral
+1988-12-01,-1.85,-0.14,La Niña,-0.177,AMO-,Mixed/Neutral
+1989-01-01,-1.69,-1.24,La Niña,-0.234,AMO-,AMO- PDO- (Moderate)
+1989-02-01,-1.43,-1.45,La Niña,-0.169,AMO-,AMO- PDO- (Moderate)
+1989-03-01,-1.08,-1.24,La Niña,-0.266,AMO-,AMO- PDO- (Moderate)
+1989-04-01,-0.83,-0.32,La Niña,-0.302,AMO-,Mixed/Neutral
+1989-05-01,-0.58,-0.09,La Niña,-0.16,AMO-,Mixed/Neutral
+1989-06-01,-0.4,0.11,Neutral,0.078,AMO+,Mixed/Neutral
+1989-07-01,-0.31,0.56,Neutral,0.164,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1989-08-01,-0.27,-0.44,Neutral,0.1,AMO+,Mixed/Neutral
+1989-09-01,-0.24,-0.57,Neutral,-0.108,AMO-,AMO- PDO- (Moderate)
+1989-10-01,-0.22,-0.51,Neutral,-0.136,AMO-,AMO- PDO- (Moderate)
+1989-11-01,-0.16,-0.76,Neutral,-0.163,AMO-,AMO- PDO- (Moderate)
+1989-12-01,-0.05,-0.1,Neutral,-0.166,AMO-,Mixed/Neutral
+1990-01-01,0.14,-0.42,Neutral,-0.312,AMO-,Mixed/Neutral
+1990-02-01,0.21,-1.28,Neutral,-0.175,AMO-,AMO- PDO- (Moderate)
+1990-03-01,0.28,-1.24,Neutral,-0.192,AMO-,AMO- PDO- (Moderate)
+1990-04-01,0.29,-0.15,Neutral,-0.131,AMO-,Mixed/Neutral
+1990-05-01,0.29,-0.32,Neutral,-0.072,AMO-,Mixed/Neutral
+1990-06-01,0.31,-0.25,Neutral,-0.07,AMO-,Mixed/Neutral
+1990-07-01,0.33,-0.31,Neutral,-0.035,AMO-,Mixed/Neutral
+1990-08-01,0.38,-0.43,Neutral,0.039,AMO+,Mixed/Neutral
+1990-09-01,0.39,-0.26,Neutral,0.133,AMO+,Mixed/Neutral
+1990-10-01,0.35,-1.16,Neutral,0.099,AMO+,AMO+ PDO- (SW Drought Risk)
+1990-11-01,0.4,-1.88,Neutral,-0.067,AMO-,AMO- PDO- (Moderate)
+1990-12-01,0.41,-2.22,Neutral,-0.05,AMO-,AMO- PDO- (Moderate)
+1991-01-01,0.41,-1.8,Neutral,-0.209,AMO-,AMO- PDO- (Moderate)
+1991-02-01,0.26,-1.09,Neutral,-0.131,AMO-,AMO- PDO- (Moderate)
+1991-03-01,0.22,-1.11,Neutral,-0.083,AMO-,AMO- PDO- (Moderate)
+1991-04-01,0.26,-1.63,Neutral,-0.147,AMO-,AMO- PDO- (Moderate)
+1991-05-01,0.45,-1.65,Neutral,-0.168,AMO-,AMO- PDO- (Moderate)
+1991-06-01,0.64,-2.25,El Niño,-0.144,AMO-,AMO- PDO- (Moderate)
+1991-07-01,0.73,-1.57,El Niño,-0.122,AMO-,AMO- PDO- (Moderate)
+1991-08-01,0.64,-0.58,El Niño,-0.123,AMO-,AMO- PDO- (Moderate)
+1991-09-01,0.62,0.37,El Niño,-0.052,AMO-,Mixed/Neutral
+1991-10-01,0.79,0.41,El Niño,-0.277,AMO-,Mixed/Neutral
+1991-11-01,1.21,0.56,El Niño,-0.276,AMO-,AMO- PDO+ (Low Risk)
+1991-12-01,1.53,-0.21,El Niño,-0.229,AMO-,Mixed/Neutral
+1992-01-01,1.71,0.08,El Niño,-0.205,AMO-,Mixed/Neutral
+1992-02-01,1.63,0.17,El Niño,-0.109,AMO-,Mixed/Neutral
+1992-03-01,1.48,0.12,El Niño,-0.108,AMO-,Mixed/Neutral
+1992-04-01,1.29,0.55,El Niño,-0.199,AMO-,AMO- PDO+ (Low Risk)
+1992-05-01,1.06,1.26,El Niño,-0.237,AMO-,AMO- PDO+ (Low Risk)
+1992-06-01,0.73,1.22,El Niño,-0.166,AMO-,AMO- PDO+ (Low Risk)
+1992-07-01,0.37,1.5,Neutral,-0.235,AMO-,AMO- PDO+ (Low Risk)
+1992-08-01,0.09,0.85,Neutral,-0.396,AMO-,AMO- PDO+ (Low Risk)
+1992-09-01,-0.13,0.45,Neutral,-0.385,AMO-,Mixed/Neutral
+1992-10-01,-0.25,1.28,Neutral,-0.316,AMO-,AMO- PDO+ (Low Risk)
+1992-11-01,-0.28,1.31,Neutral,-0.35,AMO-,AMO- PDO+ (Low Risk)
+1992-12-01,-0.13,0.33,Neutral,-0.3,AMO-,Mixed/Neutral
+1993-01-01,0.09,-0.28,Neutral,-0.256,AMO-,Mixed/Neutral
+1993-02-01,0.3,0.02,Neutral,-0.202,AMO-,Mixed/Neutral
+1993-03-01,0.5,0.24,El Niño,-0.26,AMO-,Mixed/Neutral
+1993-04-01,0.67,1.0,El Niño,-0.189,AMO-,AMO- PDO+ (Low Risk)
+1993-05-01,0.7,1.79,El Niño,-0.18,AMO-,AMO- PDO+ (Low Risk)
+1993-06-01,0.57,2.05,El Niño,-0.197,AMO-,AMO- PDO+ (Low Risk)
+1993-07-01,0.32,1.48,Neutral,-0.293,AMO-,AMO- PDO+ (Low Risk)
+1993-08-01,0.25,1.96,Neutral,-0.245,AMO-,AMO- PDO+ (Low Risk)
+1993-09-01,0.15,1.15,Neutral,-0.181,AMO-,AMO- PDO+ (Low Risk)
+1993-10-01,0.1,1.31,Neutral,-0.259,AMO-,AMO- PDO+ (Low Risk)
+1993-11-01,0.04,1.13,Neutral,-0.335,AMO-,AMO- PDO+ (Low Risk)
+1993-12-01,0.06,0.67,Neutral,-0.31,AMO-,AMO- PDO+ (Low Risk)
+1994-01-01,0.06,0.85,Neutral,-0.313,AMO-,AMO- PDO+ (Low Risk)
+1994-02-01,0.07,0.33,Neutral,-0.326,AMO-,Mixed/Neutral
+1994-03-01,0.17,0.27,Neutral,-0.296,AMO-,Mixed/Neutral
+1994-04-01,0.31,0.49,Neutral,-0.217,AMO-,Mixed/Neutral
+1994-05-01,0.42,0.55,Neutral,-0.224,AMO-,AMO- PDO+ (Low Risk)
+1994-06-01,0.41,0.1,Neutral,-0.239,AMO-,Mixed/Neutral
+1994-07-01,0.44,-0.91,Neutral,-0.248,AMO-,AMO- PDO- (Moderate)
+1994-08-01,0.43,-0.88,Neutral,-0.252,AMO-,AMO- PDO- (Moderate)
+1994-09-01,0.55,-1.51,El Niño,-0.169,AMO-,AMO- PDO- (Moderate)
+1994-10-01,0.74,-1.06,El Niño,-0.076,AMO-,AMO- PDO- (Moderate)
+1994-11-01,1.01,-1.93,El Niño,-0.037,AMO-,AMO- PDO- (Moderate)
+1994-12-01,1.09,-2.22,El Niño,-0.108,AMO-,AMO- PDO- (Moderate)
+1995-01-01,0.96,-0.86,El Niño,-0.08,AMO-,AMO- PDO- (Moderate)
+1995-02-01,0.72,0.02,El Niño,-0.057,AMO-,Mixed/Neutral
+1995-03-01,0.53,0.46,El Niño,-0.001,AMO-,Mixed/Neutral
+1995-04-01,0.3,0.49,Neutral,0.058,AMO+,Mixed/Neutral
+1995-05-01,0.14,0.89,Neutral,0.254,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1995-06-01,-0.03,1.03,Neutral,0.346,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1995-07-01,-0.24,1.0,Neutral,0.296,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1995-08-01,-0.54,-0.11,La Niña,0.165,AMO+,Mixed/Neutral
+1995-09-01,-0.81,1.22,La Niña,0.036,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1995-10-01,-0.97,0.64,La Niña,0.084,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1995-11-01,-1.0,0.05,La Niña,0.109,AMO+,Mixed/Neutral
+1995-12-01,-0.98,0.44,La Niña,0.024,AMO+,Mixed/Neutral
+1996-01-01,-0.9,1.01,La Niña,-0.028,AMO-,AMO- PDO+ (Low Risk)
+1996-02-01,-0.75,1.01,La Niña,-0.05,AMO-,AMO- PDO+ (Low Risk)
+1996-03-01,-0.59,0.85,La Niña,-0.075,AMO-,AMO- PDO+ (Low Risk)
+1996-04-01,-0.39,1.37,Neutral,-0.008,AMO-,AMO- PDO+ (Low Risk)
+1996-05-01,-0.31,2.13,Neutral,-0.083,AMO-,AMO- PDO+ (Low Risk)
+1996-06-01,-0.3,1.1,Neutral,-0.141,AMO-,AMO- PDO+ (Low Risk)
+1996-07-01,-0.27,0.57,Neutral,-0.123,AMO-,AMO- PDO+ (Low Risk)
+1996-08-01,-0.32,-0.66,Neutral,-0.026,AMO-,AMO- PDO- (Moderate)
+1996-09-01,-0.35,0.07,Neutral,-0.02,AMO-,Mixed/Neutral
+1996-10-01,-0.4,0.4,Neutral,-0.163,AMO-,Mixed/Neutral
+1996-11-01,-0.45,0.38,Neutral,-0.192,AMO-,Mixed/Neutral
+1996-12-01,-0.49,-0.03,Neutral,-0.173,AMO-,Mixed/Neutral
+1997-01-01,-0.5,0.44,La Niña,-0.109,AMO-,Mixed/Neutral
+1997-02-01,-0.36,0.29,Neutral,-0.054,AMO-,Mixed/Neutral
+1997-03-01,-0.1,0.39,Neutral,-0.013,AMO-,Mixed/Neutral
+1997-04-01,0.28,0.73,Neutral,-0.011,AMO-,AMO- PDO+ (Low Risk)
+1997-05-01,0.75,1.59,El Niño,0.021,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1997-06-01,1.22,2.55,El Niño,-0.01,AMO-,AMO- PDO+ (Low Risk)
+1997-07-01,1.6,1.49,El Niño,0.042,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1997-08-01,1.9,2.27,El Niño,-0.003,AMO-,AMO- PDO+ (Low Risk)
+1997-09-01,2.14,1.8,El Niño,0.091,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1997-10-01,2.33,1.78,El Niño,0.132,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1997-11-01,2.4,1.48,El Niño,0.033,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1997-12-01,2.39,0.99,El Niño,0.113,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1998-01-01,2.24,1.05,El Niño,0.112,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1998-02-01,1.93,1.52,El Niño,0.273,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1998-03-01,1.44,1.29,El Niño,0.303,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+1998-04-01,0.99,0.03,El Niño,0.273,AMO+,Mixed/Neutral
+1998-05-01,0.45,-0.83,Neutral,0.365,AMO+,AMO+ PDO- (SW Drought Risk)
+1998-06-01,-0.13,-0.78,Neutral,0.471,AMO+,AMO+ PDO- (SW Drought Risk)
+1998-07-01,-0.78,-1.16,La Niña,0.469,AMO+,AMO+ PDO- (SW Drought Risk)
+1998-08-01,-1.12,-0.87,La Niña,0.494,AMO+,AMO+ PDO- (SW Drought Risk)
+1998-09-01,-1.31,-1.7,La Niña,0.394,AMO+,AMO+ PDO- (SW Drought Risk)
+1998-10-01,-1.35,-2.23,La Niña,0.363,AMO+,AMO+ PDO- (SW Drought Risk)
+1998-11-01,-1.48,-0.97,La Niña,0.298,AMO+,AMO+ PDO- (SW Drought Risk)
+1998-12-01,-1.57,-1.09,La Niña,0.261,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-01-01,-1.55,-0.78,La Niña,0.032,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-02-01,-1.3,-1.06,La Niña,0.039,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-03-01,-1.07,-1.18,La Niña,0.05,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-04-01,-0.98,-1.85,La Niña,0.033,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-05-01,-1.02,-2.32,La Niña,0.144,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-06-01,-1.04,-2.34,La Niña,0.161,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-07-01,-1.1,-1.87,La Niña,0.179,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-08-01,-1.11,-1.84,La Niña,0.288,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-09-01,-1.16,-2.24,La Niña,0.166,AMO+,AMO+ PDO- (SW Drought Risk)
+1999-10-01,-1.26,-2.54,La Niña,-0.002,AMO-,AMO- PDO- (Moderate)
+1999-11-01,-1.46,-2.18,La Niña,-0.067,AMO-,AMO- PDO- (Moderate)
+1999-12-01,-1.65,-1.92,La Niña,-0.004,AMO-,AMO- PDO- (Moderate)
+2000-01-01,-1.66,-2.2,La Niña,-0.102,AMO-,AMO- PDO- (Moderate)
+2000-02-01,-1.41,-1.28,La Niña,-0.057,AMO-,AMO- PDO- (Moderate)
+2000-03-01,-1.07,-0.66,La Niña,0.085,AMO+,AMO+ PDO- (SW Drought Risk)
+2000-04-01,-0.81,-0.63,La Niña,0.023,AMO+,AMO+ PDO- (SW Drought Risk)
+2000-05-01,-0.71,-0.81,La Niña,0.086,AMO+,AMO+ PDO- (SW Drought Risk)
+2000-06-01,-0.64,-0.64,La Niña,-0.037,AMO-,AMO- PDO- (Moderate)
+2000-07-01,-0.55,-1.51,La Niña,0.053,AMO+,AMO+ PDO- (SW Drought Risk)
+2000-08-01,-0.51,-1.68,La Niña,0.084,AMO+,AMO+ PDO- (SW Drought Risk)
+2000-09-01,-0.55,-1.45,La Niña,0.083,AMO+,AMO+ PDO- (SW Drought Risk)
+2000-10-01,-0.63,-1.61,La Niña,-0.059,AMO-,AMO- PDO- (Moderate)
+2000-11-01,-0.75,-1.04,La Niña,-0.072,AMO-,AMO- PDO- (Moderate)
+2000-12-01,-0.74,0.0,La Niña,-0.146,AMO-,Mixed/Neutral
+2001-01-01,-0.68,0.48,La Niña,-0.146,AMO-,Mixed/Neutral
+2001-02-01,-0.52,-0.01,La Niña,-0.046,AMO-,Mixed/Neutral
+2001-03-01,-0.44,-0.41,Neutral,-0.005,AMO-,Mixed/Neutral
+2001-04-01,-0.34,-1.18,Neutral,-0.031,AMO-,AMO- PDO- (Moderate)
+2001-05-01,-0.25,-1.12,Neutral,-0.028,AMO-,AMO- PDO- (Moderate)
+2001-06-01,-0.12,-1.22,Neutral,0.179,AMO+,AMO+ PDO- (SW Drought Risk)
+2001-07-01,-0.08,-2.21,Neutral,0.116,AMO+,AMO+ PDO- (SW Drought Risk)
+2001-08-01,-0.13,-1.68,Neutral,0.158,AMO+,AMO+ PDO- (SW Drought Risk)
+2001-09-01,-0.19,-1.98,Neutral,0.267,AMO+,AMO+ PDO- (SW Drought Risk)
+2001-10-01,-0.29,-1.91,Neutral,0.232,AMO+,AMO+ PDO- (SW Drought Risk)
+2001-11-01,-0.35,-1.25,Neutral,0.137,AMO+,AMO+ PDO- (SW Drought Risk)
+2001-12-01,-0.31,-1.12,Neutral,0.194,AMO+,AMO+ PDO- (SW Drought Risk)
+2002-01-01,-0.15,-0.42,Neutral,0.162,AMO+,Mixed/Neutral
+2002-02-01,0.03,-1.51,Neutral,0.146,AMO+,AMO+ PDO- (SW Drought Risk)
+2002-03-01,0.09,-1.27,Neutral,0.125,AMO+,AMO+ PDO- (SW Drought Risk)
+2002-04-01,0.2,-1.23,Neutral,0.008,AMO+,AMO+ PDO- (SW Drought Risk)
+2002-05-01,0.43,-1.3,Neutral,-0.068,AMO-,AMO- PDO- (Moderate)
+2002-06-01,0.65,-1.18,El Niño,-0.136,AMO-,AMO- PDO- (Moderate)
+2002-07-01,0.79,-0.71,El Niño,-0.085,AMO-,AMO- PDO- (Moderate)
+2002-08-01,0.86,0.11,El Niño,0.087,AMO+,Mixed/Neutral
+2002-09-01,1.01,-0.21,El Niño,0.06,AMO+,Mixed/Neutral
+2002-10-01,1.21,-0.2,El Niño,0.092,AMO+,Mixed/Neutral
+2002-11-01,1.31,1.08,El Niño,0.0,AMO-,AMO- PDO+ (Low Risk)
+2002-12-01,1.14,1.57,El Niño,-0.015,AMO-,AMO- PDO+ (Low Risk)
+2003-01-01,0.92,1.45,El Niño,0.031,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2003-02-01,0.63,1.23,El Niño,-0.032,AMO-,AMO- PDO+ (Low Risk)
+2003-03-01,0.38,1.01,Neutral,0.093,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2003-04-01,-0.04,0.36,Neutral,0.06,AMO+,Mixed/Neutral
+2003-05-01,-0.26,0.21,Neutral,0.132,AMO+,Mixed/Neutral
+2003-06-01,-0.16,-0.42,Neutral,0.186,AMO+,Mixed/Neutral
+2003-07-01,0.08,0.37,Neutral,0.257,AMO+,Mixed/Neutral
+2003-08-01,0.21,0.63,Neutral,0.396,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2003-09-01,0.26,-0.17,Neutral,0.432,AMO+,Mixed/Neutral
+2003-10-01,0.29,0.74,Neutral,0.407,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2003-11-01,0.35,-0.23,Neutral,0.204,AMO+,Mixed/Neutral
+2003-12-01,0.35,-0.6,Neutral,0.205,AMO+,AMO+ PDO- (SW Drought Risk)
+2004-01-01,0.37,-0.55,Neutral,0.191,AMO+,AMO+ PDO- (SW Drought Risk)
+2004-02-01,0.31,-0.21,Neutral,0.19,AMO+,Mixed/Neutral
+2004-03-01,0.23,-0.15,Neutral,0.138,AMO+,Mixed/Neutral
+2004-04-01,0.17,-0.0,Neutral,0.089,AMO+,Mixed/Neutral
+2004-05-01,0.17,0.61,Neutral,-0.014,AMO-,AMO- PDO+ (Low Risk)
+2004-06-01,0.28,-0.11,Neutral,0.158,AMO+,Mixed/Neutral
+2004-07-01,0.47,0.04,Neutral,0.208,AMO+,Mixed/Neutral
+2004-08-01,0.64,0.24,El Niño,0.297,AMO+,Mixed/Neutral
+2004-09-01,0.7,0.02,El Niño,0.221,AMO+,Mixed/Neutral
+2004-10-01,0.67,-0.72,El Niño,0.222,AMO+,AMO+ PDO- (SW Drought Risk)
+2004-11-01,0.66,-1.22,El Niño,0.201,AMO+,AMO+ PDO- (SW Drought Risk)
+2004-12-01,0.69,-0.64,El Niño,0.168,AMO+,AMO+ PDO- (SW Drought Risk)
+2005-01-01,0.64,-0.15,El Niño,0.091,AMO+,Mixed/Neutral
+2005-02-01,0.58,-0.01,El Niño,0.106,AMO+,Mixed/Neutral
+2005-03-01,0.45,0.7,Neutral,0.264,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2005-04-01,0.43,0.28,Neutral,0.272,AMO+,Mixed/Neutral
+2005-05-01,0.29,1.36,Neutral,0.273,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2005-06-01,0.11,0.85,Neutral,0.307,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2005-07-01,-0.06,0.11,Neutral,0.427,AMO+,Mixed/Neutral
+2005-08-01,-0.14,-0.42,Neutral,0.42,AMO+,Mixed/Neutral
+2005-09-01,-0.11,-0.99,Neutral,0.399,AMO+,AMO+ PDO- (SW Drought Risk)
+2005-10-01,-0.29,-2.0,Neutral,0.218,AMO+,AMO+ PDO- (SW Drought Risk)
+2005-11-01,-0.57,-1.89,La Niña,0.12,AMO+,AMO+ PDO- (SW Drought Risk)
+2005-12-01,-0.84,-0.1,La Niña,0.196,AMO+,Mixed/Neutral
+2006-01-01,-0.85,0.54,La Niña,0.104,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2006-02-01,-0.77,0.38,La Niña,0.055,AMO+,Mixed/Neutral
+2006-03-01,-0.57,-0.74,La Niña,0.04,AMO+,AMO+ PDO- (SW Drought Risk)
+2006-04-01,-0.37,-0.54,Neutral,0.177,AMO+,AMO+ PDO- (SW Drought Risk)
+2006-05-01,-0.14,-0.37,Neutral,0.288,AMO+,Mixed/Neutral
+2006-06-01,-0.03,0.21,Neutral,0.313,AMO+,Mixed/Neutral
+2006-07-01,0.1,0.39,Neutral,0.354,AMO+,Mixed/Neutral
+2006-08-01,0.3,-0.85,Neutral,0.381,AMO+,AMO+ PDO- (SW Drought Risk)
+2006-09-01,0.54,-1.54,El Niño,0.344,AMO+,AMO+ PDO- (SW Drought Risk)
+2006-10-01,0.77,-0.46,El Niño,0.314,AMO+,Mixed/Neutral
+2006-11-01,0.94,-0.81,El Niño,0.269,AMO+,AMO+ PDO- (SW Drought Risk)
+2006-12-01,0.94,-0.42,El Niño,0.151,AMO+,Mixed/Neutral
+2007-01-01,0.66,-0.69,El Niño,0.151,AMO+,AMO+ PDO- (SW Drought Risk)
+2007-02-01,0.22,-0.71,Neutral,0.197,AMO+,AMO+ PDO- (SW Drought Risk)
+2007-03-01,-0.12,-1.1,Neutral,0.107,AMO+,AMO+ PDO- (SW Drought Risk)
+2007-04-01,-0.32,-0.46,Neutral,0.139,AMO+,Mixed/Neutral
+2007-05-01,-0.38,-0.29,Neutral,0.091,AMO+,Mixed/Neutral
+2007-06-01,-0.47,-0.07,Neutral,0.068,AMO+,Mixed/Neutral
+2007-07-01,-0.56,0.43,La Niña,0.109,AMO+,Mixed/Neutral
+2007-08-01,-0.81,0.09,La Niña,0.035,AMO+,Mixed/Neutral
+2007-09-01,-1.07,-0.97,La Niña,0.078,AMO+,AMO+ PDO- (SW Drought Risk)
+2007-10-01,-1.34,-2.33,La Niña,0.138,AMO+,AMO+ PDO- (SW Drought Risk)
+2007-11-01,-1.5,-1.46,La Niña,0.156,AMO+,AMO+ PDO- (SW Drought Risk)
+2007-12-01,-1.6,-0.87,La Niña,0.091,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-01-01,-1.64,-1.5,La Niña,0.01,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-02-01,-1.52,-1.46,La Niña,0.108,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-03-01,-1.29,-1.26,La Niña,0.138,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-04-01,-1.01,-1.79,La Niña,0.022,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-05-01,-0.84,-1.62,La Niña,0.152,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-06-01,-0.61,-1.85,La Niña,0.236,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-07-01,-0.37,-1.96,Neutral,0.186,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-08-01,-0.23,-1.85,Neutral,0.155,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-09-01,-0.24,-1.87,Neutral,0.178,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-10-01,-0.35,-1.9,Neutral,0.082,AMO+,AMO+ PDO- (SW Drought Risk)
+2008-11-01,-0.55,-1.59,La Niña,-0.019,AMO-,AMO- PDO- (Moderate)
+2008-12-01,-0.73,-1.31,La Niña,-0.002,AMO-,AMO- PDO- (Moderate)
+2009-01-01,-0.85,-1.81,La Niña,-0.079,AMO-,AMO- PDO- (Moderate)
+2009-02-01,-0.79,-1.78,La Niña,-0.185,AMO-,AMO- PDO- (Moderate)
+2009-03-01,-0.61,-2.06,La Niña,-0.18,AMO-,AMO- PDO- (Moderate)
+2009-04-01,-0.33,-2.23,Neutral,-0.151,AMO-,AMO- PDO- (Moderate)
+2009-05-01,0.01,-1.32,Neutral,-0.082,AMO-,AMO- PDO- (Moderate)
+2009-06-01,0.28,-0.73,Neutral,0.101,AMO+,AMO+ PDO- (SW Drought Risk)
+2009-07-01,0.45,-0.71,Neutral,0.208,AMO+,AMO+ PDO- (SW Drought Risk)
+2009-08-01,0.58,-0.49,El Niño,0.132,AMO+,Mixed/Neutral
+2009-09-01,0.71,0.33,El Niño,0.037,AMO+,Mixed/Neutral
+2009-10-01,1.01,-0.13,El Niño,0.144,AMO+,Mixed/Neutral
+2009-11-01,1.36,-0.94,El Niño,0.049,AMO+,AMO+ PDO- (SW Drought Risk)
+2009-12-01,1.56,-0.51,El Niño,0.062,AMO+,AMO+ PDO- (SW Drought Risk)
+2010-01-01,1.5,0.05,El Niño,0.019,AMO+,Mixed/Neutral
+2010-02-01,1.22,0.25,El Niño,0.157,AMO+,Mixed/Neutral
+2010-03-01,0.84,-0.16,El Niño,0.267,AMO+,Mixed/Neutral
+2010-04-01,0.35,-0.04,Neutral,0.405,AMO+,Mixed/Neutral
+2010-05-01,-0.17,-0.18,Neutral,0.439,AMO+,Mixed/Neutral
+2010-06-01,-0.66,-0.79,La Niña,0.427,AMO+,AMO+ PDO- (SW Drought Risk)
+2010-07-01,-1.05,-1.99,La Niña,0.429,AMO+,AMO+ PDO- (SW Drought Risk)
+2010-08-01,-1.35,-2.21,La Niña,0.505,AMO+,AMO+ PDO- (SW Drought Risk)
+2010-09-01,-1.56,-2.45,La Niña,0.428,AMO+,AMO+ PDO- (SW Drought Risk)
+2010-10-01,-1.64,-1.6,La Niña,0.303,AMO+,AMO+ PDO- (SW Drought Risk)
+2010-11-01,-1.64,-1.57,La Niña,0.215,AMO+,AMO+ PDO- (SW Drought Risk)
+2010-12-01,-1.59,-2.04,La Niña,0.187,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-01-01,-1.42,-1.8,La Niña,0.123,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-02-01,-1.19,-1.46,La Niña,0.087,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-03-01,-0.93,-1.28,La Niña,0.034,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-04-01,-0.73,-1.02,La Niña,0.071,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-05-01,-0.55,-0.66,La Niña,0.131,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-06-01,-0.44,-1.08,Neutral,0.157,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-07-01,-0.48,-2.3,Neutral,0.071,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-08-01,-0.62,-2.37,La Niña,0.126,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-09-01,-0.83,-2.5,La Niña,0.123,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-10-01,-1.01,-1.92,La Niña,0.042,AMO+,AMO+ PDO- (SW Drought Risk)
+2011-11-01,-1.09,-2.95,La Niña,-0.092,AMO-,AMO- PDO- (Moderate)
+2011-12-01,-1.04,-2.4,La Niña,-0.066,AMO-,AMO- PDO- (Moderate)
+2012-01-01,-0.86,-1.85,La Niña,-0.086,AMO-,AMO- PDO- (Moderate)
+2012-02-01,-0.72,-1.35,La Niña,-0.017,AMO-,AMO- PDO- (Moderate)
+2012-03-01,-0.59,-1.66,La Niña,0.005,AMO+,AMO+ PDO- (SW Drought Risk)
+2012-04-01,-0.47,-1.01,Neutral,0.059,AMO+,AMO+ PDO- (SW Drought Risk)
+2012-05-01,-0.26,-2.12,Neutral,0.143,AMO+,AMO+ PDO- (SW Drought Risk)
+2012-06-01,-0.01,-1.63,Neutral,0.279,AMO+,AMO+ PDO- (SW Drought Risk)
+2012-07-01,0.25,-2.4,Neutral,0.354,AMO+,AMO+ PDO- (SW Drought Risk)
+2012-08-01,0.37,-2.6,Neutral,0.41,AMO+,AMO+ PDO- (SW Drought Risk)
+2012-09-01,0.37,-2.99,Neutral,0.427,AMO+,AMO+ PDO- (SW Drought Risk)
+2012-10-01,0.27,-1.22,Neutral,0.308,AMO+,AMO+ PDO- (SW Drought Risk)
+2012-11-01,0.05,-0.66,Neutral,0.144,AMO+,AMO+ PDO- (SW Drought Risk)
+2012-12-01,-0.21,-1.31,Neutral,0.12,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-01-01,-0.43,-1.1,Neutral,0.107,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-02-01,-0.43,-1.42,Neutral,0.094,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-03-01,-0.34,-1.48,Neutral,0.137,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-04-01,-0.3,-0.72,Neutral,0.115,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-05-01,-0.36,-0.4,Neutral,0.08,AMO+,Mixed/Neutral
+2013-06-01,-0.41,-1.19,Neutral,0.025,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-07-01,-0.4,-1.34,Neutral,0.169,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-08-01,-0.32,-1.56,Neutral,0.173,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-09-01,-0.26,-1.0,Neutral,0.233,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-10-01,-0.18,-1.65,Neutral,0.325,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-11-01,-0.17,-1.09,Neutral,0.107,AMO+,AMO+ PDO- (SW Drought Risk)
+2013-12-01,-0.27,-1.04,Neutral,0.015,AMO+,AMO+ PDO- (SW Drought Risk)
+2014-01-01,-0.42,-0.57,Neutral,-0.083,AMO-,AMO- PDO- (Moderate)
+2014-02-01,-0.46,-0.42,Neutral,-0.064,AMO-,Mixed/Neutral
+2014-03-01,-0.27,0.3,Neutral,-0.103,AMO-,Mixed/Neutral
+2014-04-01,0.04,0.36,Neutral,-0.116,AMO-,Mixed/Neutral
+2014-05-01,0.21,1.27,Neutral,-0.023,AMO-,AMO- PDO+ (Low Risk)
+2014-06-01,0.16,-0.28,Neutral,0.04,AMO+,Mixed/Neutral
+2014-07-01,0.05,0.25,Neutral,0.2,AMO+,Mixed/Neutral
+2014-08-01,0.07,0.34,Neutral,0.313,AMO+,Mixed/Neutral
+2014-09-01,0.23,0.76,Neutral,0.288,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2014-10-01,0.49,1.43,Neutral,0.27,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2014-11-01,0.64,1.35,El Niño,0.043,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2014-12-01,0.66,1.86,El Niño,0.037,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2015-01-01,0.55,1.51,El Niño,-0.03,AMO-,AMO- PDO+ (Low Risk)
+2015-02-01,0.47,1.52,Neutral,-0.026,AMO-,AMO- PDO+ (Low Risk)
+2015-03-01,0.53,1.33,El Niño,-0.151,AMO-,AMO- PDO+ (Low Risk)
+2015-04-01,0.7,0.9,El Niño,-0.093,AMO-,AMO- PDO+ (Low Risk)
+2015-05-01,0.93,0.32,El Niño,0.023,AMO+,Mixed/Neutral
+2015-06-01,1.18,0.82,El Niño,0.007,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2015-07-01,1.52,1.41,El Niño,0.11,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2015-08-01,1.86,0.98,El Niño,0.156,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2015-09-01,2.16,0.97,El Niño,0.278,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2015-10-01,2.42,0.84,El Niño,0.302,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2015-11-01,2.57,0.17,El Niño,0.164,AMO+,Mixed/Neutral
+2015-12-01,2.64,0.29,El Niño,0.207,AMO+,Mixed/Neutral
+2016-01-01,2.48,0.75,El Niño,0.209,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2016-02-01,2.14,1.29,El Niño,0.133,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2016-03-01,1.58,1.56,El Niño,0.166,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2016-04-01,0.94,1.74,El Niño,0.155,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2016-05-01,0.39,1.6,Neutral,0.322,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2016-06-01,-0.07,0.87,Neutral,0.387,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2016-07-01,-0.36,0.57,Neutral,0.41,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2016-08-01,-0.54,-0.63,La Niña,0.434,AMO+,AMO+ PDO- (SW Drought Risk)
+2016-09-01,-0.63,-0.8,La Niña,0.435,AMO+,AMO+ PDO- (SW Drought Risk)
+2016-10-01,-0.69,-0.43,La Niña,0.358,AMO+,Mixed/Neutral
+2016-11-01,-0.67,0.96,La Niña,0.368,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2016-12-01,-0.56,0.61,La Niña,0.313,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2017-01-01,-0.34,-0.06,Neutral,0.203,AMO+,Mixed/Neutral
+2017-02-01,-0.16,-0.02,Neutral,0.204,AMO+,Mixed/Neutral
+2017-03-01,0.05,0.1,Neutral,0.145,AMO+,Mixed/Neutral
+2017-04-01,0.2,0.56,Neutral,0.26,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2017-05-01,0.3,0.45,Neutral,0.292,AMO+,Mixed/Neutral
+2017-06-01,0.31,0.33,Neutral,0.285,AMO+,Mixed/Neutral
+2017-07-01,0.14,-0.45,Neutral,0.28,AMO+,Mixed/Neutral
+2017-08-01,-0.11,-0.63,Neutral,0.287,AMO+,AMO+ PDO- (SW Drought Risk)
+2017-09-01,-0.38,-0.2,Neutral,0.328,AMO+,Mixed/Neutral
+2017-10-01,-0.65,-0.68,La Niña,0.411,AMO+,AMO+ PDO- (SW Drought Risk)
+2017-11-01,-0.84,-0.6,La Niña,0.329,AMO+,AMO+ PDO- (SW Drought Risk)
+2017-12-01,-0.97,-0.03,La Niña,0.341,AMO+,Mixed/Neutral
+2018-01-01,-0.92,0.38,La Niña,0.15,AMO+,Mixed/Neutral
+2018-02-01,-0.85,-0.09,La Niña,0.04,AMO+,Mixed/Neutral
+2018-03-01,-0.7,-0.72,La Niña,0.109,AMO+,AMO+ PDO- (SW Drought Risk)
+2018-04-01,-0.5,-0.82,La Niña,0.041,AMO+,AMO+ PDO- (SW Drought Risk)
+2018-05-01,-0.22,-0.45,Neutral,-0.023,AMO-,Mixed/Neutral
+2018-06-01,-0.01,-0.66,Neutral,-0.034,AMO-,AMO- PDO- (Moderate)
+2018-07-01,0.09,-0.01,Neutral,-0.005,AMO-,Mixed/Neutral
+2018-08-01,0.23,-0.24,Neutral,0.09,AMO+,Mixed/Neutral
+2018-09-01,0.49,-0.35,Neutral,0.139,AMO+,Mixed/Neutral
+2018-10-01,0.76,-0.58,El Niño,0.121,AMO+,AMO+ PDO- (SW Drought Risk)
+2018-11-01,0.9,-0.7,El Niño,-0.143,AMO-,AMO- PDO- (Moderate)
+2018-12-01,0.81,-0.21,El Niño,-0.083,AMO-,Mixed/Neutral
+2019-01-01,0.75,-0.34,El Niño,-0.037,AMO-,Mixed/Neutral
+2019-02-01,0.72,-0.72,El Niño,0.058,AMO+,AMO+ PDO- (SW Drought Risk)
+2019-03-01,0.71,-0.4,El Niño,0.099,AMO+,Mixed/Neutral
+2019-04-01,0.66,0.09,El Niño,0.101,AMO+,Mixed/Neutral
+2019-05-01,0.54,0.26,El Niño,0.065,AMO+,Mixed/Neutral
+2019-06-01,0.45,-0.07,Neutral,0.151,AMO+,Mixed/Neutral
+2019-07-01,0.28,0.52,Neutral,0.329,AMO+,AMO+ PDO+ (N Plains Drought Risk)
+2019-08-01,0.14,-0.0,Neutral,0.315,AMO+,Mixed/Neutral
+2019-09-01,0.19,0.12,Neutral,0.223,AMO+,Mixed/Neutral
+2019-10-01,0.35,-0.9,Neutral,0.136,AMO+,AMO+ PDO- (SW Drought Risk)
+2019-11-01,0.51,-0.51,El Niño,0.087,AMO+,AMO+ PDO- (SW Drought Risk)
+2019-12-01,0.55,-0.0,El Niño,0.142,AMO+,Mixed/Neutral
+2020-01-01,0.5,-1.41,El Niño,0.073,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-02-01,0.48,-1.48,Neutral,0.333,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-03-01,0.4,-1.75,Neutral,0.346,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-04-01,0.19,-1.32,Neutral,0.347,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-05-01,-0.08,-0.53,Neutral,0.243,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-06-01,-0.3,-0.75,Neutral,0.249,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-07-01,-0.41,-0.92,Neutral,0.341,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-08-01,-0.57,-1.33,La Niña,0.425,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-09-01,-0.89,-1.04,La Niña,0.296,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-10-01,-1.17,-0.62,La Niña,0.289,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-11-01,-1.27,-1.58,La Niña,0.113,AMO+,AMO+ PDO- (SW Drought Risk)
+2020-12-01,-1.19,-0.99,La Niña,0.163,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-01-01,-1.05,-0.61,La Niña,0.126,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-02-01,-0.93,-1.09,La Niña,0.139,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-03-01,-0.84,-1.67,La Niña,0.112,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-04-01,-0.66,-1.84,La Niña,0.054,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-05-01,-0.48,-2.04,Neutral,0.072,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-06-01,-0.38,-1.82,Neutral,0.139,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-07-01,-0.4,-2.0,Neutral,0.21,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-08-01,-0.49,-0.95,Neutral,0.245,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-09-01,-0.67,-1.96,La Niña,0.402,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-10-01,-0.81,-3.13,La Niña,0.475,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-11-01,-0.98,-2.75,La Niña,0.445,AMO+,AMO+ PDO- (SW Drought Risk)
+2021-12-01,-0.98,-2.71,La Niña,0.252,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-01-01,-0.97,-2.4,La Niña,0.176,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-02-01,-0.93,-1.91,La Niña,0.133,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-03-01,-0.99,-1.67,La Niña,0.009,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-04-01,-1.06,-2.09,La Niña,0.11,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-05-01,-0.99,-2.24,La Niña,0.197,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-06-01,-0.85,-1.32,La Niña,0.199,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-07-01,-0.81,-2.64,La Niña,0.136,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-08-01,-0.91,-2.38,La Niña,0.358,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-09-01,-1.01,-2.29,La Niña,0.662,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-10-01,-0.99,-1.81,La Niña,0.483,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-11-01,-0.92,-2.41,La Niña,0.282,AMO+,AMO+ PDO- (SW Drought Risk)
+2022-12-01,-0.83,-2.21,La Niña,0.218,AMO+,AMO+ PDO- (SW Drought Risk)
+2023-01-01,-0.68,-1.24,La Niña,0.192,AMO+,AMO+ PDO- (SW Drought Risk)
+2023-02-01,-0.43,-1.65,Neutral,,,Missing
+2023-03-01,-0.15,-2.45,Neutral,,,Missing
+2023-04-01,0.16,-3.07,Neutral,,,Missing
+2023-05-01,0.48,-2.42,Neutral,,,Missing
+2023-06-01,0.77,-2.53,El Niño,,,Missing
+2023-07-01,1.07,-2.52,El Niño,,,Missing
+2023-08-01,1.32,-2.47,El Niño,,,Missing
+2023-09-01,1.56,-2.99,El Niño,,,Missing
+2023-10-01,1.78,-2.23,El Niño,,,Missing
+2023-11-01,1.92,-1.79,El Niño,,,Missing
+2023-12-01,1.95,-1.66,El Niño,,,Missing
+2024-01-01,1.78,-1.57,El Niño,,,Missing
+2024-02-01,1.48,-1.33,El Niño,,,Missing
+2024-03-01,1.14,-1.52,El Niño,,,Missing
+2024-04-01,0.71,-2.11,El Niño,,,Missing
+2024-05-01,0.39,-2.98,Neutral,,,Missing
+2024-06-01,0.15,-3.15,Neutral,,,Missing
+2024-07-01,0.04,-3.0,Neutral,,,Missing
+2024-08-01,-0.11,-2.91,Neutral,,,Missing
+2024-09-01,-0.21,-3.56,Neutral,,,Missing
+2024-10-01,-0.26,-3.8,Neutral,,,Missing
+2024-11-01,-0.37,-3.13,Neutral,,,Missing
+2024-12-01,-0.52,-2.03,La Niña,,,Missing
