@@ -39,8 +39,8 @@ CHUNK = 400
 SQ2PI = float(np.sqrt(2 * np.pi))
 OUT = os.path.join(SOURCE, "esmi")
 PRODUCTS = {   # product -> (folder, [(output name, source variables, time scales)])
-    "era5": ("ERA5-Land", [("swvl1", ("swvl1",), (1, 3, 6, 9, 12)), ("swvl2", ("swvl2",), (1, 3, 6)),
-                           ("swvl3", ("swvl3",), (1, 3, 6))]),
+    "era5": ("ERA5-Land", [("swvl1", ("swvl1",), (1, 3, 6, 9, 12)), ("swvl2", ("swvl2",), (1, 3, 6, 9, 12)),
+                           ("swvl3", ("swvl3",), (1, 3, 6, 9, 12))]),
     "era5_0028": ("ERA5-Land_0to28cm_CONUS", [("sm0to28cm", ("swvl1", "swvl2"), (1, 3, 6))]),
     "gleam": ("GLEAM_v43a", [("SMs", ("SMs",), (1, 3, 6, 9, 12)), ("SMrz", ("SMrz",), (1, 3, 6))]),
     "cci": ("ESA-CCI_Combined_v092", [("sm", ("sm",), (1, 3, 6, 9, 12))]),

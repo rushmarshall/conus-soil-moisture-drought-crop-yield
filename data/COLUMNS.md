@@ -34,7 +34,7 @@ Every column of every CSV file under `data/`, file by file. Codes used throughou
 
 ## `tables/Table_S1a_layer_lag.csv`
 
-Table S1 part (a).
+Table S1 part (a). Its last rows, under a row headed `Evaluation date`, give the difference in weighted mean lag between two crops at the 0–7 cm layer with the evaluation date moved to maturity and to 15, 45 and 60 days before it, one date in each column after the first, with the Bonferroni-adjusted 95% state-bootstrap interval.
 
 | Column | Note |
 |---|---|
@@ -70,8 +70,8 @@ Table S1 part (c): the calibrated gain for synthetic yield anomalies of the corn
 | Column | Note |
 |---|---|
 | `Planted signal` | No planted signal, or a signal explaining 5% of the yield variance carried by one month (its lag before the evaluation month) or by the even mean of the months averaged |
-| `6 months, best of six` | Calibrated gain of the 6-month ESMI over the best of its six single months, with its 95% state-bootstrap interval; empty where the arm was not run at 6 months |
-| `3 months, best of three` | The same for the 3-month ESMI over the best of its three single months |
+| `6 months, most informative of six` | Calibrated gain of the 6-month ESMI over the most informative of its six single months, with its 95% state-bootstrap interval; empty where the arm was not run at 6 months |
+| `3 months, most informative of three` | The same for the 3-month ESMI over the most informative of its three single months |
 
 ## `tables/Table_S2_regions.csv`
 
@@ -84,8 +84,8 @@ Table S1 part (c): the calibrated gain for synthetic yield anomalies of the corn
 
 | Column | Note |
 |---|---|
-| `Crop` | Crop |
-| `9 months` | Cross-county mean of the blocked cross-validated R² of the 9-month ESMI (0–7 cm, evaluation month), with its 95% state-bootstrap interval |
+| `Crop` | Crop; a row naming a soil layer (0-7, 7-28, 28-100 or 0-28 cm, the last formed by equation 1 of the article) heads the five crops of that layer |
+| `9 months` | Cross-county mean of the blocked cross-validated R² of the 9-month ESMI of that layer (evaluation month), with its 95% state-bootstrap interval |
 | `12 months` | The same at 12 months |
 | `9 minus 6 months` | Mean of the county differences between 9 and 6 months, on the same bootstrap draws |
 | `12 minus 9 months` | Mean of the county differences between 12 and 9 months |

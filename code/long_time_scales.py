@@ -1,6 +1,6 @@
 
-"""The 0-7 cm ESMI at 9 and 12 months: the county index and evaluation months rebuilt and shown to reproduce the 1-, 3- and 6-month panel, planting months and the statistics extended to the longer time scales.
-Stages, in order: pins, stage, clip, regress, regress_planted, calendar, extend, manifest.
+"""The ESMI at 9 and 12 months: the 0-7 cm county index and evaluation months rebuilt and shown to reproduce the 1-, 3- and 6-month panel, planting months and the statistics extended to the longer time scales; then the 7-28, 28-100 and 0-28 cm layers at 9 and 12 months, the 0-28 cm layer built by equation 1 from the ERA5-Land soil water (deep_build) and every layer compared with its 1-, 3- and 6-month values of record (deep).
+Stages, in order: pins, stage, clip, regress, regress_planted, calendar, extend, deep_build, deep, manifest.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
@@ -574,10 +574,177 @@ if INHOUSE:
     def stage_clip():
         return stage_files([(BP.INDEX_DIR, grid_name(f"{m}_swvl1_m{w:02d}")) for m in IDX for w in NEW], "clip_inhouse.json")
 
+DEEP = {"swvl1": "l0_7", "swvl2": "l7_28", "l0028": "l0_28", "swvl3": "l28_100"}
+NAS_DEEP = os.path.join(NAS_LONG_SCALES, "deep_912")
+OWN0028 = "ESSMI_l0028_m{w:02d}_1950_2024_eq1_box.nc"
+C3_MAX_ABS, C3_MIN_R = 1e-4, 0.99999
+
+def _ei():
+    import esmi_index as EI
+    return EI
+
+def build_0028(windows):
+    import glob
+    from concurrent.futures import ProcessPoolExecutor
+    EI = _ei()
+    files = sorted(glob.glob(os.path.join(SOURCE, "era5_land_soil_water", "*.nc")))
+    ym, lat, lon, raw = EI.read_source(files, ["swvl1", "swvl2"])
+    assert ym[0] == (1950, 1) and len(ym) >= NT, (ym[0], len(ym))
+    R = np.array([int(np.argmin(np.abs(lat - a))) for a in BP.LAT]); C = np.array([int(np.argmin(np.abs(lon - b))) for b in BP.LON])
+    assert np.abs(lat[R] - BP.LAT).max() < 1e-3 and np.abs(lon[C] - BP.LON).max() < 1e-3
+    raw = [x[:NT][:, R][:, :, C] for x in raw]
+    X = EI.monthly(raw, EI.L0028_W).reshape(NT, NCELL); del raw
+    os.makedirs(SCR, exist_ok=True)
+    tmp = os.path.join(SCR, "theta0028.npy"); np.save(tmp, X); del X
+    yr = 1950 + np.arange(NT) // 12; calm = np.arange(NT) % 12; base = (yr >= EI.BASE_Y0) & (yr <= EI.BASE_Y1)
+    Z = {k: np.full((NT, NCELL), np.nan, np.float32) for k in windows}
+    jobs = [(tmp, c0, min(c0 + EI.CHUNK, NCELL), windows, calm, base) for c0 in range(0, NCELL, EI.CHUNK)]
+    with ProcessPoolExecutor(NW) as ex:
+        for c0, c1, res in ex.map(EI._chunk, jobs):
+            for k, z in res.items():
+                Z[k][:, c0:c1] = z
+    os.remove(tmp)
+    return Z
+
+def write_box(Z, path, note):
+    import netCDF4
+    with netCDF4.Dataset(path, "w") as d:
+        d.createDimension("time", NT); d.createDimension("lat", BP.NROW); d.createDimension("lon", BP.NCOL)
+        d.createVariable("time", "i4", ("time",))[:] = np.arange(NT)
+        d["time"].units = "months since 1950-01-01"
+        d.createVariable("lat", "f8", ("lat",))[:] = BP.LAT
+        d.createVariable("lon", "f8", ("lon",))[:] = BP.LON
+        v = d.createVariable("index", "f4", ("time", "lat", "lon"), zlib=True, fill_value=np.float32(np.nan))
+        v[:] = Z.reshape(NT, BP.NROW, BP.NCOL)
+        d.note = note; d.builder = "code/long_time_scales.py deep_build"
+        d.author = "the authors"
+
+def stage_deep_build():
+    Z = build_0028((3, 6, 9, 12))
+    panel, mach = county_machinery()
+    c3 = {}
+    for c in BS.CROPS:
+        mc = mach[c]; yrow = np.isfinite(mc["A"]["Yield"])
+        _, _, A = BS.crop_arrays(panel, c, [f"{INDEX}_l0028_m{w:02d}__eval" for w in (3, 6)])
+        for w in (3, 6):
+            V = county_series(Z[w], mc["W"], mc["evm"]).astype(np.float64); P = A[f"{INDEX}_l0028_m{w:02d}__eval"]
+            f = yrow & np.isfinite(V) & np.isfinite(P)
+            c3[f"{c}.m{w:02d}"] = dict(max_abs=float(np.abs(V[f] - P[f]).max()), r=float(np.corrcoef(V[f], P[f])[0, 1]),
+                                       finite_mismatch=int((np.isfinite(V[yrow]) != np.isfinite(P[yrow])).sum()), n=int(f.sum()))
+    ok = all(v["max_abs"] <= C3_MAX_ABS and v["r"] >= C3_MIN_R and v["finite_mismatch"] == 0 for v in c3.values())
+    files = {}
+    if ok:
+        os.makedirs(SCR, exist_ok=True)
+        for w in NEW:
+            name = OWN0028.format(w=w); local = os.path.join(SCR, name)
+            write_box(Z[w], local, f"ESMI of the 0-28 cm layer (equation 1, 7 x swvl1 + 21 x swvl2 over 28, then the {w}-month mean, "
+                                   "then the Sheather-Jones kernel on the logit per calendar month, 1991-2020; esmi_index.py) on the box")
+            _, h = nas_step(BP.to_nas, local, name, NAS_DEEP)
+            files[name] = dict(sha256=h, n_finite=int(np.isfinite(Z[w]).sum()), months_lost_1950=lost_1950(Z[w]))
+            os.remove(local); log(f"deep_build {name} {h[:12]}")
+    out = dict(C3=c3, C3_pass=ok, rule=dict(max_abs=C3_MAX_ABS, min_r=C3_MIN_R), files=files, nas=NAS_DEEP)
+    save(out, "deep_build.json")
+    log(f"deep_build: C3 {'pass' if ok else 'FAIL'}; files {list(files)}")
+    if not ok:
+        sys.exit("C3 failed: the equation-1 build does not reproduce the 0-28 cm file of record; no file written")
+    return out
+
+def stage_deep():
+    import pandas as pd
+    assert jload("deep_build.json")["C3_pass"], "C3 not passed"
+    stage_files([(NAS_DEEP, OWN0028.format(w=w)) for w in NEW], "deep_staged.json")
+    panel, mach = county_machinery()
+    led = json.load(open(LEDGER))
+    U, cnt = BS.state_draws([set(mach[c]["st"]) for c in BS.CROPS])
+    S = {}
+    for L in DEEP:
+        for w in NEW:
+            if L == "swvl1":
+                X = load_local(f"{INDEX}_swvl1_m{w:02d}")
+            elif L == "l0028":
+                X = load_local_file(OWN0028.format(w=w))
+            else:
+                X = nas_step(BP.load_esmi, os.path.join(BP.ESMI_DIR, BP.ESMI_FILES[L].format(w=w)), BP.ESMI_VAR.format(w=w))
+            for c in BS.CROPS:
+                S[(L, w, c)] = county_series(X, mach[c]["W"], mach[c]["evm"]).astype(np.float64)
+            del X; log(f"deep series {L} m{w:02d}")
+    C26 = {}
+    for L in ("swvl2", "swvl3"):
+        X = nas_step(BP.load_esmi, os.path.join(BP.ESMI_DIR, BP.ESMI_FILES[L].format(w=6)), BP.ESMI_VAR.format(w=6))
+        for c in BS.CROPS:
+            C26[(L, c)] = county_series(X, mach[c]["W"], mach[c]["evm"]).astype(np.float64)
+        del X
+    ctl, rows, pcrows, cvrows = {}, {}, [], []
+    pcols = [f"{INDEX}_{L}_m{w:02d}__eval" for L in DEEP for w in (1, 3, 6)]
+    for c in BS.CROPS:
+        mc = mach[c]; M = BS.mult(U, cnt, mc["st"]); Y = mc["A"]["yield_anomaly"]; Yld = mc["A"]["Yield"]
+        fips, _, A = BS.crop_arrays(panel, c, pcols); assert (fips == mc["fips"]).all()
+        yrow = np.isfinite(Yld)
+        for L in ("swvl2", "swvl3"):
+            ctl[f"C2a.{L}.m06.{c}"] = bool(np.array_equal(C26[(L, c)][yrow], A[f"{INDEX}_{L}_m06__eval"][yrow], equal_nan=True))
+        r2 = {}
+        for L, tag in DEEP.items():
+            for w in ALLW:
+                X = A[f"{INDEX}_{L}_m{w:02d}__eval"] if w <= 6 else S[(L, w, c)]
+                s, d = coupling_family(X, Y, M); q, e = cv_family(Yld, X, M)
+                r2[(L, w)] = e["r2b"]
+                b = f"{INDEX}.{c}.{tag}.{wlab(w)}.eval"
+                if w <= 6:
+                    for f_, g in (("cvr2_block", "cvr2_block"), ("cvr2_block.ci", "cvr2_block_ci")):
+                        ctl[f"C2b.cv.{b}.{f_}"] = bool(close(q[g], led[f"cv.{b}.{f_}"]["value"]))
+                    if f"coupling.{b}.mean_r" in led:
+                        ctl[f"C2b.coupling.{b}.mean_r"] = bool(close(s["mean_r"], led[f"coupling.{b}.mean_r"]["value"]))
+                    continue
+                if L == "swvl1":
+                    for f_, g in (("cvr2_block", "cvr2_block"), ("cvr2_block.ci", "cvr2_block_ci")):
+                        ctl[f"C1.tscale.cv.{b}.{f_}"] = bool(close(q[g], led[f"tscale.cv.{b}.{f_}"]["value"]))
+                    ctl[f"C1.tscale.coupling.{b}.mean_r"] = bool(close(s["mean_r"], led[f"tscale.coupling.{b}.mean_r"]["value"]))
+                    continue
+                rows[f"coupling.{b}"] = s; rows[f"cv.{b}"] = q
+                pcrows.append(pd.DataFrame(dict(crop=c, FIPS=mc["fips"], series=f"{INDEX}_{L}_{wlab(w)}", r=d["r"], n=d["n"], p=d["p"], bh_sig=d["sig"])))
+                cvrows.append(pd.DataFrame(dict(crop=c, FIPS=mc["fips"], series=f"{INDEX}_{L}_{wlab(w)}", cvr2_block=e["r2b"])))
+        for L, tag in DEEP.items():
+            for a, b_ in ((6, 3), (9, 6), (12, 9)):
+                dd = r2[(L, a)] - r2[(L, b_)]; f = np.isfinite(dd)
+                v = dict(mean=float(np.nanmean(dd)), ci=BS.ci(BS.boot_mean(dd, M)), share_decline=float(100 * (dd[f] < 0).mean()), n=int(f.sum()))
+                k = f"{c}.{tag}.{wlab(a)}_minus_{wlab(b_)}"
+                if (a, b_) == (6, 3):
+                    lk = f"cvdiff.{c}.{tag}.m6_minus_m3.eval.cvr2_block"
+                    ctl[f"C2b.{lk}"] = bool(close(v["mean"], led[lk + ".mean"]["value"]) and close(v["ci"], led[lk + ".ci"]["value"]))
+                    rows[f"cvdiff.{k}"] = v
+                elif L == "swvl1":
+                    lk = f"tscale.cvdiff.{c}.l0_7.{wlab(a)}_minus_{wlab(b_)}.eval.cvr2_block"
+                    ctl[f"C1.{lk}"] = bool(close(v["mean"], led[lk + ".mean"]["value"]) and close(v["ci"], led[lk + ".ci"]["value"]))
+                    rows[f"cvdiff.{k}"] = v
+                else:
+                    rows[f"cvdiff.{k}"] = v
+        if c == "corn":
+            X = A[f"{INDEX}_swvl3_m06__eval"].copy(); i = int(np.argmax(np.isfinite(X).sum(1))); X[i] = np.roll(X[i], 1)
+            q, _ = cv_family(Yld, X, M)
+            ctl["C4.plant_breaks"] = not close(q["cvr2_block"], led["cv.esmi.corn.l28_100.m06.eval.cvr2_block"]["value"])
+        log(f"deep stats {c}")
+    failed = [k for k, v in ctl.items() if not v]
+    out = dict(controls=ctl, n_controls=len(ctl), failed=failed, pass_=not failed, rows=rows if not failed else {})
+    if not failed:
+        pd.concat(pcrows, ignore_index=True).to_csv(os.path.join(OUT, "deep_coupling_per_county.csv.gz"), index=False, compression="gzip")
+        pd.concat(cvrows, ignore_index=True).to_csv(os.path.join(OUT, "deep_cv_per_county.csv.gz"), index=False, compression="gzip")
+    save(out, "deep_912.json")
+    log(json.dumps(dict(controls=len(ctl), failed=failed)))
+    if failed:
+        sys.exit(f"deep: {len(failed)} controls failed; no value kept")
+    return out
+
+def load_local_file(fn):
+    import netCDF4
+    with netCDF4.Dataset(os.path.join(DATA, fn)) as d:
+        assert np.abs(d["lat"][:] - BP.LAT).max() < 1e-6 and np.abs(d["lon"][:] - BP.LON).max() < 1e-6
+        return np.ma.filled(d["index"][:].astype(np.float32), np.nan).reshape(NT, NCELL)
+
 if __name__ == "__main__":
     st = sys.argv[1]
     t0 = time.time()
     fn = dict(pins=stage_pins, stage=stage_stage, clip=stage_clip, regress=stage_regress,
-              regress_planted=lambda: stage_regress(plant=True), calendar=stage_calendar, extend=stage_extend, manifest=stage_manifest)
+              regress_planted=lambda: stage_regress(plant=True), calendar=stage_calendar, extend=stage_extend, manifest=stage_manifest,
+              deep_build=stage_deep_build, deep=stage_deep)
     fn[st]()
     log(f"{st} done in {time.time() - t0:.0f} s")
