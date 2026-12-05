@@ -119,6 +119,9 @@ STEPS = {   # step -> (module, key builder)
     "multi_dataset_period_1991": ("multi_dataset_period_1991", lambda m: m.keys()),
     "figure_S11": ("figure_data.derive_s11e_pooled_esmi", lambda m: m.keys()),
     "figure_S18": ("figure_data.derive_s18_esmi", lambda m: m.keys()),
+    "evidence_phenology": ("evidence.phenology_calendar", lambda m: m.keys()),
+    "evidence_irrigation": ("evidence.irrigation_census", lambda m: m.keys()),
+    "evidence_heat": ("evidence.heat_demand", lambda m: m.keys()),
 }
 
 
