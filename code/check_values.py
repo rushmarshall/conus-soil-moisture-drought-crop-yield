@@ -117,6 +117,8 @@ STEPS = {   # step -> (module, key builder)
     "multi_dataset_strata": ("multi_dataset", _strata),
     "multi_dataset_aridity_region": ("multi_dataset_aridity_region", lambda m: m.keys()),
     "multi_dataset_period_1991": ("multi_dataset_period_1991", lambda m: m.keys()),
+    "figure_S11": ("figure_data.derive_s11e_pooled_esmi", lambda m: m.keys()),
+    "figure_S18": ("figure_data.derive_s18_esmi", lambda m: m.keys()),
 }
 
 
