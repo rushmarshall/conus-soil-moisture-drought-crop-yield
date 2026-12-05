@@ -1,6 +1,8 @@
 
 """Block-resampling helpers of the duration test (per-block comparator sums of squares, the cross-validated gain and its five-year block draws), imported by duration_robustness.py. Its stages plant, real and pcv run a leave-one-state-out test with five-year blocks whose values the article does not report.
-Usage: state_influence.py selftest | plant | real | pcv DATA_DIR [OUT_DIR]
+Stage paired refits the corn-minus-soybean lag contrast on the counties of both samples, with state-bootstrap and
+year-block intervals, after reproducing the published full-sample contrast; paired_numbers [--publish] writes its keys.
+Usage: state_influence.py selftest | plant | real | pcv | paired | paired_numbers DATA_DIR [OUT_DIR] [--publish]
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
@@ -355,6 +357,62 @@ def stage_pcv():
     B.dump(out, "further1_yearblock_pcv.json")
     B.log(json.dumps(B.jsonable(out)))
 
+PAIR = ("corn", "soybean")
+
+def stage_paired(plant=0.0):
+    L = B.ledger(); cs = B.county_set(); Uall = sorted(set(cs.FIPS // 1000)); U, cnt = B.draws(set(Uall))
+    m = block_draws(); t0 = time.time()
+    inp = {c: B.ridge_inputs(c) for c in PAIR}
+    both = np.intersect1d(inp["corn"][0], inp["soybean"][0])
+    res = {}
+    for arm, sel in (("all", None), ("paired", both)):
+        G, S = {}, {}
+        for c, (fips, A, Lg, _) in inp.items():
+            k = np.ones(len(fips), bool) if sel is None else np.isin(fips, sel)
+            G[c] = B.gram_blocks(A["Yield"][k], Lg[:, k]); S[c] = fips[k] // 1000
+        st = {}
+        for c in PAIR:
+            F0, l0 = B.ridge_features(G[c])
+            st[c] = B.lag_abs(B.ridge_fit(F0, l0, np.vstack([np.ones((1, len(S[c]))), B.mult(U, cnt, S[c])])))
+        d = st["corn"] - st["soybean"]
+        if arm == "all":
+            v = L["lag.corn_vs_soybean.l0_7.diff"]["value"]
+            gate = dict(contrast=B.close([d[0] + plant] + B.cib(d[1:]), [v["diff"]] + v["ci"], 1e-9),
+                        **{f"lag.{c}": B.close([st[c][0]] + B.ci95(st[c][1:]), [L[f"lag.{c}.l0_7.weighted_mean_lag"]["value"]]
+                                               + L[f"lag.{c}.l0_7.weighted_mean_lag.ci"]["value"], 1e-9) for c in PAIR})
+            B.log(f"control {json.dumps(gate)}")
+            if not all(g[0] for g in gate.values()):
+                return dict(gate=gate, pass_=False)
+        yb = replicate_lags(G, {c: np.ones((1, len(S[c]))) for c in PAIR}, m)
+        dy = yb["corn"][:, 0] - yb["soybean"][:, 0]
+        res[arm] = dict(n_counties={c: int(len(S[c])) for c in PAIR}, n_states={c: int(len(set(S[c]))) for c in PAIR},
+                        lag={c: dict(point=float(st[c][0]), ci95_state=B.ci95(st[c][1:]), ci95_yearblock=B.ci95(yb[c][:, 0])) for c in PAIR},
+                        diff=float(d[0]), ci_bonferroni_state=B.cib(d[1:]), ci95_state=B.ci95(d[1:]),
+                        ci_bonferroni_yearblock=B.cib(dy), ci95_yearblock=B.ci95(dy),
+                        share_draws_le0_state=float(np.mean(d[1:] <= 0)), share_draws_le0_yearblock=float(np.mean(dy[np.isfinite(dy)] <= 0)))
+        B.log(f"{arm}: {json.dumps(B.jsonable(res[arm]))} ({time.time() - t0:.0f}s)")
+    out = dict(item="corn minus soybean weighted mean lag on paired counties", gate={k: dict(pass_=g[0], max_abs_diff=g[1]) for k, g in gate.items()},
+               pass_=True, bonferroni_percentiles=list(B.BONF), state_draws=dict(n=B.N_BOOT, seed=B.SEED), year_blocks=dict(n=N_DRAW, seed=DRAW_SEED, blocks=NB),
+               paired_definition="counties in both the corn and the soybean samples, each crop at its own evaluation month", arms=res)
+    B.dump(out, "paired_lag.json")
+    return out
+
+def paired_keys():
+    d = json.load(open(out_path("paired_lag.json"))); assert d["pass_"]
+    src, ln = "results/paired_lag.json", "state_influence.py:stage_paired"
+    e = lambda v, df, n, u: dict(value=v, definition=df, n=n, source=src, line=ln, unit=u)
+    a, p = d["arms"]["all"], d["arms"]["paired"]
+    w = "weighted mean lag (months before the crop month) of the pooled ridge loadings of the six 1-month ESMI 0-7 cm values"
+    k = {"lag.corn_vs_soybean.l0_7.yearblock.ci": e(a["ci_bonferroni_yearblock"], "Bonferroni-adjusted (K = 10) interval of lag.corn_vs_soybean.l0_7.diff with the years resampled in the 15 five-year blocks of the fold design (2,000 draws, seed 20261116), every state present", None, "months"),
+         "lag.paired.corn_vs_soybean.l0_7.diff": e(dict(diff=p["diff"], ci=p["ci_bonferroni_state"]), "difference of " + w + ", corn minus soybean, refitted on the counties of both samples (each crop at its own evaluation month), with its Bonferroni-adjusted (K = 10) state-bootstrap interval (2,000 draws)", p["n_counties"]["corn"], "months"),
+         "lag.paired.corn_vs_soybean.l0_7.yearblock.ci": e(p["ci_bonferroni_yearblock"], "Bonferroni-adjusted (K = 10) year-block interval of lag.paired.corn_vs_soybean.l0_7.diff (15 five-year blocks, 2,000 draws, every state present)", p["n_counties"]["corn"], "months")}
+    for c in PAIR:
+        k[f"lag.paired.{c}.l0_7.weighted_mean_lag"] = e(p["lag"][c]["point"], w + f", {c}, on the counties of both the corn and the soybean samples", p["n_counties"][c], "months")
+        k[f"lag.paired.{c}.l0_7.weighted_mean_lag.ci"] = e(p["lag"][c]["ci95_state"], "95% joint state-bootstrap interval, every replicate refitted with its own penalty", p["n_counties"][c], "months")
+    k["lag.paired.n_counties"] = e(p["n_counties"]["corn"], "counties in both the corn and the soybean samples", None, "counties")
+    k["lag.paired.n_states"] = e(p["n_states"]["corn"], "states holding those counties", None, "states")
+    return k
+
 def selftest():
     rng = np.random.default_rng(1)
     Yd = rng.standard_normal((30, B.T)); Lg = rng.standard_normal((6, 30, B.T))
@@ -380,9 +438,16 @@ def selftest():
 
 if __name__ == "__main__":
     stage = sys.argv[1]
+    if stage == "paired_numbers":
+        k = paired_keys(); print(json.dumps({kk: v["value"] for kk, v in k.items()}, indent=0))
+        if "--publish" in sys.argv:
+            import publish_values
+            publish_values.append(k); print("appended", len(k))
+        sys.exit(0)
+    sys.argv = [a for a in sys.argv if a != "--publish"]
     if stage != "selftest":
         B.SCR = sys.argv[2]
         if len(sys.argv) > 3:
             OUT_DIR = B.OUT = sys.argv[3]
         B.check_inputs(INPUTS)
-    dict(plant=stage_plant, real=stage_real, pcv=stage_pcv, selftest=selftest)[stage]()
+    dict(plant=stage_plant, real=stage_real, pcv=stage_pcv, paired=stage_paired, selftest=selftest)[stage]()

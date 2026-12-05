@@ -34,6 +34,8 @@ PLANTS = {}
 def plant_job(key):
     t0 = time.time()
     Ys, X, Lg, ss = PLANTS[key]
+    ss = np.random.SeedSequence(ss.entropy, spawn_key=ss.spawn_key)
+
     o = H.calibrated(Ys, H.DATA["corn"]["A"]["yield_trend"], X, Lg, ss)
     return key, dict(d=o["d"], raw_gain_mean=o["raw_gain_mean"], perm_gain_mean=o["perm_gain_mean"], seconds=time.time() - t0)
 

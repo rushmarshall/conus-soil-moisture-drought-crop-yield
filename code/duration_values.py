@@ -1,13 +1,19 @@
 
 """Writes the values of the duration sensitivity tests (keys dur.*) into results/values.json, read only from the result files of duration_robustness.py (stage keys) and duration_robustness_extra.py (stage keys2).
 Stage keys3 writes the build-up controls of duration_buildup.py.
-Usage: duration_values.py keys|keys2|keys3 [--dry]
+Stage yearblock writes the year-block intervals and one-state-removed envelopes that keys and keys2 leave out while the
+year-block power check of state_influence.py is not passed: it first requires every key of keys and keys2 already in
+data/printed_values.csv to equal the rerun (1e-12), then reports each cell whose own reproduction gates pass.
+Stage buildup_share writes the build-up controls of duration_buildup.py --share 0.10 and 0.20 (keys dur.m6plant_s0p10.*,
+dur.m3plant_s0p20.* and so on), after requiring every keys3 key in data/printed_values.csv to equal the 0.05 rerun (1e-12).
+Usage: duration_values.py keys|keys2|keys3|yearblock|buildup_share [--dry] [--publish] (--publish appends to data/printed_values.csv)
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 from paths import ROOT, SOURCE, WORK, RESULTS, PIN  # noqa: E402,F401
 import values_ledger as VL  # noqa: E402,F401
 import os, sys, json, shutil
+import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import values_ledger as NL
@@ -33,21 +39,23 @@ VDEF = dict(d00="with the evaluation month moved to the month holding maturity (
             weighted="with the cross-county mean and its state-bootstrap interval weighted by crop_weight_km2",
             m3_best3="for the 3-month ESMI against the best of its three 1-month values (same estimator with three lags; validated by the three-lag planted controls dur.m3plant.* of round 2, every arm passing its rule (dur.m3plant.pass))")
 
-def keys3():
-    e = json.load(open(F3)); k = {}
+def keys3(tag=""):
+    f3, src3 = F3.replace(".json", tag + ".json"), SRC3.replace(".json", tag + ".json")
+    e = json.load(open(f3)); k = {}
     assert e["plant6_reproduced"], "six-lag plants not reproduced: no key"
+    sh = e.get("share", 0.05); assert abs(sh - (0.05 if not tag else int(tag[-2:]) / 100)) < 1e-12, (tag, sh)
     def put(key, value, definition, n, unit):
-        k[key] = dict(value=value, definition=definition, n=n, source=SRC3, line=LINE3, unit=unit)
-    base = ("round 3 planted control: corn counties, real 0-7 cm ESMI, synthetic yields = trend + sd x (sqrt(0.05) z + sqrt(0.95) e) "
+        k[key] = dict(value=value, definition=definition, n=n, source=src3, line=LINE3, unit=unit)
+    base = (f"round 3 planted control: corn counties, real 0-7 cm ESMI, synthetic yields = trend + sd x (sqrt({sh:.2f}) z + sqrt({1 - sh:.2f}) e) "
             "with the noise draws and permutation streams of the plants (single month: the spring arm's; build-up: the even arm's); ")
     test = {"6": "6-month ESMI against the best of its six 1-month values", "3": "3-month ESMI against the best of its three 1-month values"}
     for t, arms in e["plants"].items():
         for a, p in arms.items():
             lags = "no signal" if p["signal_lags"] is None else ("signal on lag %d" % p["signal_lags"][0] if len(p["signal_lags"]) == 1
                      else "signal on the even mean of lags %d to %d (a %d-month build-up)" % (p["signal_lags"][0], p["signal_lags"][-1], len(p["signal_lags"])))
-            pre = "dur.m%splant.%s" % ("6" if t == "6" else "3", a)
+            pre = "dur.m%splant%s.%s" % ("6" if t == "6" else "3", tag, a)
             what = f"{base}{test[t]}; {lags}"
-            if (t, a) in NEW3:
+            if (t, a) in NEW3 or tag:
                 put(pre + ".mean", p["mean"], what + "; cross-county mean permutation-calibrated gain (200 permutations)", p["n"], "R2")
                 put(pre + ".ci", p["ci"], f"95% corn-state bootstrap interval of {pre}.mean", p["n"], "R2")
             put(pre + ".selection_free.mean", p["selection_free_mean"], what + "; selection-free gain: cvR2 of the averaged index minus cvR2 of lag "
@@ -55,18 +63,18 @@ def keys3():
             put(pre + ".selection_free.ci", p["selection_free_ci"], f"95% corn-state bootstrap interval of {pre}.selection_free.mean", p["n_bias"], "R2")
             put(pre + ".bias.mean", p["bias_mean"], what + "; bias left after calibration: calibrated minus selection-free gain per county, cross-county mean", p["n_bias"], "R2")
             put(pre + ".bias.ci", p["bias_ci"], f"95% corn-state bootstrap interval of {pre}.bias.mean", p["n_bias"], "R2")
-    put("dur.m6plant.resolution_limit", e["resolution_limit_months"], "shortest build-up length k (2 to 5 months, the even mean of lags 0 to k-1) whose "
+    put(f"dur.m6plant{tag}.resolution_limit", e["resolution_limit_months"], "shortest build-up length k (2 to 5 months, the even mean of lags 0 to k-1) whose "
         "planted calibrated gain at the 6-month test is not read as a loss (interval not wholly below zero); shorter build-ups give the loss of a single-month signal", 2099, "months")
     return k
 
-def keys2():
+def keys2(report_held=False):
     e = json.load(open(F2)); k = {}
     def put(key, value, definition, n, unit):
         k[key] = dict(value=value, definition=definition, n=n, source=SRC2, line=LINE2, unit=unit)
     yb = "years resampled in the 15 five-year blocks of the fold design (2,000 draws, seed 20261116) with every state present, fold models and permutations kept, each draw's mean weighted by crop_weight_km2 over the counties with a finite replicate gain"
     for c in CROPS:
         s = e["cells"][f"{c}.weighted_yearblock"]
-        if not s["held"]:
+        if not s["held"] or report_held:
             put(f"dur.{c}.weighted.yearblock.ci", s["ci"], f"{c.replace('_', ' ')}: 95% interval of dur.{c}.weighted.mean ({GAIN.format(c=c)}, weighted by crop_weight_km2), {yb}", s["n"], "R2")
     g = GAIN.format(c="winter_wheat")
     s = e["cells"]["winter_wheat.d00.weighted"]
@@ -89,7 +97,7 @@ def keys2():
     put("dur.m3plant.pass", e["m3_validated"], "whether the six-lag plants were reproduced (results/statistics/bench_plants.json within 1e-9) and every three-lag arm passed its rule, i.e. whether the dur.<crop>.m3_best3 calibration is validated by its own planted controls", None, "boolean")
     return k
 
-def keys():
+def keys(report_held=False):
     d = json.load(open(F)); k = {}
     def put(key, value, definition, n, unit):
         k[key] = dict(value=value, definition=definition, n=n, source=SRC, line=LINE, unit=unit)
@@ -101,9 +109,12 @@ def keys():
                 continue
             put(f"dur.{c}.{v}.mean", s["mean"], f"{cn}: {g}, {VDEF[v]}", s["n"], "R2")
             put(f"dur.{c}.{v}.ci", s["ci"], f"{cn}: 95% joint state-bootstrap interval (2,000 draws{', weighted' if v == 'weighted' else ''}) of dur.{c}.{v}.mean", s["n"], "R2")
-        if c == "winter_wheat":
+        if c == "winter_wheat" and not report_held:
             continue
         yb, lo = C["yearblock"], C["loso"]
+        if report_held:
+            gt = d["gates"][c]; ok = all(gt[x]["pass_"] for x in ("record", "raw_gain", "perm_gain"))
+            yb, lo = dict(yb, held=not ok), dict(lo, held=not ok)
         if not yb["held"]:
             put(f"dur.{c}.yearblock.ci", yb["ci"], f"{cn}: 95% interval of {g} of the reference test, with the years resampled in the 15 five-year blocks of the fold design (2,000 draws, seed 20261116) and every state present, fold models kept", yb["n"], "R2")
         if not lo["held"]:
@@ -116,12 +127,41 @@ def keys():
             put(f"dur.{c}.loso.min_states_left", lo["min_states_left"], f"{cn}: fewest states left to the crop after one state's removal (minimum 10)", n, "states")
     return k
 
+def yearblock():
+    from paths import published_values
+    pub = published_values()
+    old = {**keys(), **keys2()}
+    def d(x, y):
+        if isinstance(x, (bool, str)) or x is None or isinstance(y, (bool, str)) or y is None:
+            return 0.0 if x == y else float("inf")
+        return float(np.max(np.abs(np.subtract(x, y)))) if np.shape(x) == np.shape(y) else float("inf")
+    dev = {kk: d(v["value"], pub[kk]["value"]) for kk, v in old.items() if kk in pub}
+    assert dev and max(dev.values()) <= 1e-12, ("rerun differs from the published values", max(dev.items(), key=lambda x: x[1]))
+    print(f"control: {len(dev)} published dur.* keys reproduced, max abs dev {max(dev.values()):.3g}")
+    new = {kk: v for kk, v in {**keys(True), **keys2(True)}.items() if kk not in pub}
+    return new
+
+def buildup_share():
+    from paths import published_values
+    pub = published_values(); old = keys3()
+    dev = {kk: (0.0 if v["value"] == pub[kk]["value"] else float(np.max(np.abs(np.subtract(v["value"], pub[kk]["value"])))))
+           for kk, v in old.items() if kk in pub}
+    assert dev and max(dev.values()) <= 1e-12, ("rerun differs from the published values", max(dev.items(), key=lambda x: x[1]))
+    print(f"control: {len(dev)} of {len(old)} keys3 keys published and reproduced, max abs dev {max(dev.values()):.3g}")
+    new = {**keys3("_s0p10"), **keys3("_s0p20")}
+    assert not set(new) & set(pub)
+    return new
+
 def main():
     dry = "--dry" in sys.argv
-    k = keys() if sys.argv[1] == "keys" else (keys2() if sys.argv[1] == "keys2" else keys3()); print(json.dumps({kk: v["value"] for kk, v in k.items()}, indent=0)); print(len(k), "keys")
+    st = sys.argv[1]
+    k = dict(keys=keys, keys2=keys2, keys3=keys3, yearblock=yearblock, buildup_share=buildup_share)[st](); print(json.dumps({kk: v["value"] for kk, v in k.items()}, indent=0)); print(len(k), "keys")
     assert all(kk.startswith("dur.") for kk in k)
     if dry:
         return
+    if "--publish" in sys.argv:
+        import publish_values
+        publish_values.append(k); print(json.dumps(dict(appended=len(k), table=publish_values.PUBLISHED))); return
     NL.add(k)
     print(json.dumps(dict(written=len(k), ledger=NL.LEDGER)))
 

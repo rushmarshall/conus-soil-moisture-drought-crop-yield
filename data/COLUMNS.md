@@ -15,7 +15,7 @@ Every column of every CSV file under `data/`, file by file. Codes used throughou
 
 | Column | Note |
 |---|---|
-| `key` | Name of the value; the part before the first dot is its namespace, which `RESULT_MAP.csv` uses |
+| `key` | Name of the value; the part before the first dot is its namespace, which `RESULT_MAP.csv` uses. The namespace `h332` holds values of the product comparison (`code/multi_dataset*.py`) beside the namespace `multi_dataset`: the winter wheat stratum cells under both names are equal, and the aridity-within-region and 1991-2014 values are under `h332` only |
 | `value` | The value as JSON: a number, a list (an interval is `[lower, upper]`), a string or an object |
 | `unit` | Unit of the value; empty when it has none |
 | `n` | Sample size behind the value (counties, cells, years or draws, as the definition says), as JSON |
@@ -34,25 +34,28 @@ Every column of every CSV file under `data/`, file by file. Codes used throughou
 
 ## `tables/Table_S1a_layer_lag.csv`
 
-Table S1 part (a). Its last rows, under a row headed `Evaluation date`, give the difference in weighted mean lag between two crops at the 0–7 cm layer with the evaluation date moved to maturity and to 15, 45 and 60 days before it, one date in each column after the first, with the Bonferroni-adjusted 95% state-bootstrap interval.
+Table S1 part (a), one row per printed row, the interval printed beneath a value placed beside it. The temporal center is the mean lag of the distributed-lag regression on the 1-month ESMI, weighted by the absolute loadings, in months before the evaluation month; the calibrated gain is the cross-validated R² of the 6-month ESMI minus that of the most informative of its six 1-month values, less the mean of that difference over 200 within-county permutations. The last rows give the difference in temporal center between two crops at the 0–7 cm layer with the evaluation date moved to maturity and to 15, 45 and 60 days before it.
 
 | Column | Note |
 |---|---|
-| `Crop` | Crop, or the difference between two crops |
-| `Weighted mean lag (months), 0-7 cm` | Weighted mean lag of the distributed-lag regression on the 1-month ESMI of the 0–7 cm layer, months before the evaluation month, with its 95% state-bootstrap interval (Bonferroni-adjusted for the crop differences) |
-| `Weighted mean lag (months), 28-100 cm` | The same on the 28–100 cm layer |
-| `Calibrated gain, 0-7 cm` | Cross-validated R² of the 6-month ESMI minus that of the single-month benchmark, 0–7 cm, with its interval |
-| `Calibrated gain, 28-100 cm` | The same on the 28–100 cm layer |
+| `Quantity` | `Temporal center, months`, `Calibrated gain`, or the temporal center at 0–7 cm with the evaluation date named |
+| `Row` | Crop, the difference between two crops, or the corn minus soybean contrast on the counties of both crops (`paired`) and with the years resampled |
+| `0-7 cm` | Value at the 0–7 cm layer; empty where only an interval is printed |
+| `0-7 cm, 95% interval` | Its 95% interval: state bootstrap (Bonferroni-adjusted, K = 10, for the differences between crops) or, on the rows with years resampled, year-block resampling |
+| `28-100 cm` | The same at the 28–100 cm layer |
+| `28-100 cm, 95% interval` | Its interval |
+| `0-28 cm` | The same at the 0–28 cm layer |
+| `0-28 cm, 95% interval` | Its interval |
 
 ## `tables/Table_S1b_duration_sensitivity.csv`
 
-Table S1 part (b): the calibrated gain of the 6-month ESMI of the 0–7 cm layer over the single-month benchmark, in cross-validated R², for the reference test and its seven sensitivity tests, one row per test as printed (the cells, keys and unrounded values are in `results/duration_test_cells.csv`).
+Table S1 part (b): the calibrated gain of the 6-month ESMI of the 0–7 cm layer over the most informative of its single months, in cross-validated R², for the reference test and its sensitivity tests, one row per printed test and interval (a test printed with two intervals takes two rows with the same values; the unrounded cells of the first tests are in `results/duration_test_cells.csv`).
 
 | Column | Note |
 |---|---|
 | `Test` | The reference test at the evaluation month, or the design changed in the sensitivity test |
-| `Interval` | Type of the 95% interval: `SB`, state bootstrap (2,000 draws of the states with replacement) |
-| `Corn` | Cross-county mean of the calibrated gain for corn; empty where the test was run for winter wheat only |
+| `Interval` | Type of the 95% interval: `SB`, state bootstrap (2,000 draws of the states with replacement); `wild cluster bootstrap`, wild cluster bootstrap with the states as clusters; `YB`, year-block resampling of the 15 five-year blocks with the folds refitted in each draw (crop-area weighted row: folds kept); `YB env.`, the envelope of the year-block intervals with one state removed at a time; empty for a row printed without an interval |
+| `Corn` | Cross-county mean of the calibrated gain for corn; empty where the test was not run for the crop, `n/a` where the stratum is below the reporting floor |
 | `Corn, 95% interval` | Its 95% interval, of the type in `Interval` |
 | `Soybean` | The same for soybean |
 | `Soybean, 95% interval` | Its interval |
@@ -65,13 +68,19 @@ Table S1 part (b): the calibrated gain of the 6-month ESMI of the 0–7 cm layer
 
 ## `tables/Table_S1c_planted_controls.csv`
 
-Table S1 part (c): the calibrated gain for synthetic yield anomalies of the corn counties built on the real index (unrounded values in `results/duration_test_planted_controls.csv`).
+Table S1 part (c): the calibrated gain for synthetic yield anomalies of the corn counties built on the real index, at the signal shares printed (unrounded values in `results/duration_test_planted_controls.csv` and `results/duration_test_buildup_controls.csv`).
 
 | Column | Note |
 |---|---|
-| `Planted signal` | No planted signal, or a signal explaining 5% of the yield variance carried by one month (its lag before the evaluation month) or by the even mean of the months averaged |
-| `6 months, most informative of six` | Calibrated gain of the 6-month ESMI over the most informative of its six single months, with its 95% state-bootstrap interval; empty where the arm was not run at 6 months |
-| `3 months, most informative of three` | The same for the 3-month ESMI over the most informative of its three single months |
+| `Planted signal` | No planted signal, a signal carried by one month (its lag before the evaluation month), a build-up over the months named ending at the evaluation month, or the even mean of the months averaged; the last row is the shortest build-up whose gain is not read as a loss |
+| `6 months, share 0.05` | Calibrated gain of the 6-month ESMI over the most informative of its six single months, with the signal explaining 5% of the yield variance; empty where the arm was not run |
+| `6 months, share 0.05, 95% interval` | Its 95% state-bootstrap interval |
+| `6 months, share 0.10` | The same with the signal explaining 10% |
+| `6 months, share 0.10, 95% interval` | Its interval |
+| `6 months, share 0.20` | The same with the signal explaining 20% |
+| `6 months, share 0.20, 95% interval` | Its interval |
+| `3 months, share 0.05` | Calibrated gain of the 3-month ESMI over the most informative of its three single months, share 5% |
+| `3 months, share 0.05, 95% interval` | Its interval |
 
 ## `tables/Table_S2_regions.csv`
 
@@ -79,6 +88,10 @@ Table S1 part (c): the calibrated gain for synthetic yield anomalies of the corn
 |---|---|
 | `Region` | Region over which county results are averaged |
 | `States` | States (and the District of Columbia) that form the region |
+| `Corn` | Sample counties of corn in the region; `-` where the region holds none |
+| `Soybean` | The same for soybean |
+| `Winter wheat` | The same for winter wheat |
+| `Sorghum` | The same for sorghum |
 
 ## `tables/Table_S3_long_time_scales.csv`
 

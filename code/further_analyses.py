@@ -70,7 +70,8 @@ def dump(obj, name):
     log(f"wrote {name}")
 
 def ledger():
-    return json.load(open(LEDGER))
+    from paths import published_values
+    return published_values()
 
 def close(a, b, tol):
     a, b = np.asarray(a, float), np.asarray(b, float)

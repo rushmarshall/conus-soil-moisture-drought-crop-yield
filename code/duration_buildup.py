@@ -1,6 +1,8 @@
 
 """Planted build-up signals for the duration test (Table S1 part (c)): synthetic yields on the corn counties, built on the real 0-7 cm index with 5% of their variance placed on the even mean of 2, 3, 4 or 5 months ending at the evaluation month (or one or two months before it), or on one month, under the estimator and permutation calibration of duration_robustness.py, at the 6-month and the 3-month test. Each arm also gets a selection-free gain (the averaged index against one lag held fixed) and the bias left after calibration. The noise, single-month and even arms of skill_benchmark.py are rebuilt from the same random states and must be reproduced before any new arm is read. Writes results/duration_robustness/duration_buildup.json.
-Usage: duration_buildup.py DATA_DIR
+With --share S (S other than 0.05) every arm carrying a signal places the share S of the variance on it, the noise arm
+is unchanged and must equal that of the 0.05 run, and the result goes to duration_buildup_s<S>.json.
+Usage: duration_buildup.py DATA_DIR [--share S]
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
@@ -12,7 +14,8 @@ import duration_robustness as H
 import duration_robustness_extra as E
 from duration_robustness import B, Y, np, mp
 
-SHARE = E.BENCH_SHARE
+SHARE = float(sys.argv[sys.argv.index("--share") + 1]) if "--share" in sys.argv else E.BENCH_SHARE
+TAG = "" if SHARE == E.BENCH_SHARE else "_s" + f"{SHARE:.2f}".replace(".", "p")
 
 ARMS = {
     ("6", "noise"): (6, None, "noise"), ("6", "spring"): (6, (4,), "spring"), ("6", "even"): (6, tuple(range(6)), "even"),
@@ -47,6 +50,8 @@ def fixed_lag_r2(Yld, X, Lg):
 def plant_job(key):
     t0 = time.time()
     Ys, X, Lg, ss = PLANTS[key]
+    ss = np.random.SeedSequence(ss.entropy, spawn_key=ss.spawn_key)
+
     o = H.calibrated(Ys, H.DATA["corn"]["A"]["yield_trend"], X, Lg, ss)
     r6, rj = fixed_lag_r2(Ys, X, Lg)
     return key, dict(d=o["d"], raw_gain_mean=o["raw_gain_mean"], perm_gain_mean=o["perm_gain_mean"], r6=r6, rj=rj,
@@ -101,17 +106,24 @@ def main():
             selection_free_mean=float(np.nanmean(sf)), selection_free_ci=B.ci95(B.bmean(sf, Mc)),
             bias_mean=float(np.mean(bias[fb])), bias_ci=B.ci95(B.bmean(bias, Mc)), n_bias=int(fb.sum()))
         plants[test][name]["bias_side"] = bias_side(plants[test][name]["bias_ci"])
-    for a in E.ARMS6:
-        s, r = plants["6"][a], p6[a]
-        gate[f"plant6_{a}"] = B.close([s["mean"]] + s["ci"] + [s["raw_gain_mean"], s["perm_gain_mean"], s["n"]],
-                                      [r["mean"]] + r["ci"] + [r["raw_gain_mean"], r["perm_gain_mean"], r["n"]], TOL)
+    if not TAG:
+        for a in E.ARMS6:
+            s, r = plants["6"][a], p6[a]
+            gate[f"plant6_{a}"] = B.close([s["mean"]] + s["ci"] + [s["raw_gain_mean"], s["perm_gain_mean"], s["n"]],
+                                          [r["mean"]] + r["ci"] + [r["raw_gain_mean"], r["perm_gain_mean"], r["n"]], TOL)
+    else:
+        ref = json.load(open(os.path.join(OUT, "duration_buildup.json")))
+        gate["ref_plant6_reproduced"] = (bool(ref["plant6_reproduced"]), None)
+        for t in ("6",):
+            s, r = plants[t]["noise"], ref["plants"][t]["noise"]
+            gate[f"noise{t}_equals_s0p05"] = B.close([s["mean"]] + s["ci"] + [s["bias_mean"]], [r["mean"]] + r["ci"] + [r["bias_mean"]], TOL)
     reproduced = all(gate[k][0] for k in gate)
     limit = next((k for k in (2, 3, 4, 5) if plants["6"][f"build{k}_lag0"]["side"] != "loss"), "above 5")
-    out = dict(item="round 3: build-up plants and the bias left after calibration", inputs_sha256=sha,
+    out = dict(item="round 3: build-up plants and the bias left after calibration", share=SHARE, inputs_sha256=sha,
                gates={k: dict(pass_=bool(v[0]), max_abs_diff=v[1]) for k, v in gate.items()}, plant6_reproduced=reproduced,
                resolution_limit_months=limit if reproduced else None, plants=plants,
                seconds=dict(jobs=t_jobs, total=time.time() - t_start, cores=H.FULL_CORES))
-    with open(os.path.join(OUT, "duration_buildup.json"), "w") as fh:
+    with open(os.path.join(OUT, f"duration_buildup{TAG}.json"), "w") as fh:
         json.dump(B.jsonable(out), fh, indent=1)
     B.log(json.dumps(dict(reproduced=reproduced, limit=limit,
                           arms={f"{t}/{n}": (round(p["mean"], 4), p["side"], round(p["bias_mean"], 4), p["bias_side"])

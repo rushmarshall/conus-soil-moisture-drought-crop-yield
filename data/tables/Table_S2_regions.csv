@@ -1,6 +1,6 @@
-Region,States
-Corn Belt,"Illinois, Indiana, Iowa, Michigan, Minnesota, Missouri, Ohio, Wisconsin"
-Great Plains,"Kansas, Nebraska, North Dakota, Oklahoma, South Dakota, Texas"
-Delta and Southeast,"Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, West Virginia"
-Eastern,"Connecticut, Delaware, District of Columbia, Maine, Maryland, Massachusetts, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Vermont"
-West,"Arizona, California, Colorado, Idaho, Montana, Nevada, New Mexico, Oregon, Utah, Washington, Wyoming"
+Region,States,Corn,Soybean,Winter wheat,Sorghum
+Corn Belt,"Illinois, Indiana, Iowa, Michigan, Minnesota, Missouri, Ohio, Wisconsin",694,644,476,63
+Great Plains,"Kansas, Nebraska, North Dakota, Oklahoma, South Dakota, Texas",423,252,456,382
+Delta and Southeast,"Alabama, Arkansas, Florida, Georgia, Kentucky, Louisiana, Mississippi, North Carolina, South Carolina, Tennessee, Virginia, West Virginia",743,563,510,16
+Eastern,"Connecticut, Delaware, District of Columbia, Maine, Maryland, Massachusetts, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Vermont",151,32,101,-
+West,"Arizona, California, Colorado, Idaho, Montana, Nevada, New Mexico, Oregon, Utah, Washington, Wyoming",88,-,229,29
