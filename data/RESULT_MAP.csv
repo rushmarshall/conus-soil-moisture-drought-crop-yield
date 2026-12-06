@@ -24,7 +24,7 @@ Figure S15,results/drought_areal_extent.csv,refyears,yes,aug_{kind}_m{w:02d}.npz
 Figure S16,results/region_by_county.csv,refyears,yes,counties_albers.parquet;counties_conus_cb2022_500k.parquet;county_panel_r2.parquet;states_albers.parquet
 Figure S17,,further;refyears;s8,yes,counties_conus_cb2022_500k.parquet;cropfrac_0p1_1950_2021.npz;nation_cb2022.parquet;s8_fields.npz;s8_fill_fields.npz;states_cb2022.parquet
 Figure S18,results/s18_values.json,s18e,yes,county_arrays.npz;county_panel_r2.parquet
-Table S1,tables/Table_S1a_layer_lag.csv;tables/Table_S1b_duration_sensitivity.csv;tables/Table_S1c_planted_controls.csv;results/duration_test_cells.csv;results/duration_test_planted_controls.csv;results/duration_test_buildup_controls.csv,accum;dur;further;lag,no,
+Table S1,tables/Table_S1a_layer_lag.csv;tables/Table_S1b_duration_sensitivity.csv;tables/Table_S1c_planted_controls.csv;tables/Table_S1d_month_by_month_skill.csv;results/duration_test_cells.csv;results/duration_test_planted_controls.csv;results/duration_test_buildup_controls.csv,accum;dur;further;lag;monthskill,no,
 Table S2,tables/Table_S2_regions.csv;results/region_by_county.csv,,no,
 Table S3,tables/Table_S3_long_time_scales.csv,tscale,no,
 Table S4,tables/Table_S4_key_quantities.csv,coupling;cv;fig3;fig7;lag;multi_dataset;sample,no,

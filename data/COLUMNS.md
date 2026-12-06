@@ -82,6 +82,16 @@ Table S1 part (c): the calibrated gain for synthetic yield anomalies of the corn
 | `3 months, share 0.05` | Calibrated gain of the 3-month ESMI over the most informative of its three single months, share 5% |
 | `3 months, share 0.05, 95% interval` | Its interval |
 
+## `tables/Table_S1d_month_by_month_skill.csv`
+
+Table S1 part (d): the cross-county mean of the blocked cross-validated R² of the 1-month ESMI of the 0–7 cm layer in each of the six months that the 6-month ESMI averages, one lag for all counties of a crop, without selection in the folds and without calibration, beside those of the 3- and 6-month ESMI on the same folds (`month_by_month_skill.py`; unrounded values under `monthskill.` in `printed_values.csv`).
+
+| Column | Note |
+|---|---|
+| `Index` | The month read, relative to the evaluation month, the 3- or 6-month ESMI, or that index minus the month of highest mean skill among those it averages |
+| `<crop>` | Cross-county mean, R² |
+| `<crop>, 95% interval` | Its 95% joint state-bootstrap interval |
+
 ## `tables/Table_S2_regions.csv`
 
 | Column | Note |
