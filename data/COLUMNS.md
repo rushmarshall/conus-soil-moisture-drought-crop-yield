@@ -68,7 +68,7 @@ Table S1 part (b): the calibrated gain of the 6-month ESMI of the 0–7 cm layer
 
 ## `tables/Table_S1c_planted_controls.csv`
 
-Table S1 part (c): the calibrated gain for synthetic yield anomalies of the corn counties built on the real index, at the signal shares printed (unrounded values in `results/duration_test_planted_controls.csv` and `results/duration_test_buildup_controls.csv`).
+Table S1 part (c): the calibrated gain for synthetic yield anomalies of the corn counties built on the real index, at the signal shares printed (unrounded values in `results/duration_test_planted_controls.csv` and `results/duration_test_buildup_controls.csv`, and for one month at lag 1 of the 6-month test under `dur.m6plant*.single_lag1` in `printed_values.csv`).
 
 | Column | Note |
 |---|---|
