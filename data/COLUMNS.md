@@ -2,6 +2,7 @@
 
 Every column of every CSV file under `data/`, file by file. Codes used throughout:
 
+- **names kept from the code**: `planted signal` and `planted controls` denote the manuscript's synthetic yields of known response duration, `build-up` a deficit accumulating over the stated months, and `loading` a ridge coefficient (README.md, Terms).
 - **crop**: `corn` (grain), `soybean`, `winter_wheat`, `cotton` (upland, lint) and `sorghum` (grain).
 - **FIPS**: five-digit county code of the 2022 Census boundaries, written without its leading zero; `State_FIPS` is its first two digits.
 - **layer**: `swvl1` 0–7 cm, `swvl2` 7–28 cm, `swvl3` 28–100 cm and `l0028` 0–28 cm of the ERA5-Land soil water.

@@ -4,6 +4,17 @@ Sebastian R.O. Marshall, Duc Tran and Venkataraman Lakshmi. Corresponding author
 
 The study asks whether the time scale of soil moisture drought most strongly correlated with the county yield anomalies of corn, soybean, winter wheat, upland cotton and sorghum in the contiguous United States, 1950 to 2021, reflects the duration of the deficit or the timing of each crop's critical period within the growing season. Soil moisture drought is measured by the empirical standardized soil moisture index (ESMI) of Carrão et al. (2016): the ERA5-Land soil water of each grid cell, averaged over a time scale of 1 to 12 months, is standardized against a Gaussian kernel estimate of its 1991–2020 distribution for the same calendar month, then averaged to counties over the land of each crop and read at the crop's evaluation month, one month before maturity. This repository holds the code that obtains the source datasets, computes the ESMI from their soil moisture, builds the county panel and recomputes every statistic of the article and its supporting information, together with the result tables of the published run, so that a reader can check a result without rerunning the analysis and compare a rerun with the published values.
 
+## Terms in the code and the manuscript
+
+Several file, column and step names in this repository predate the wording of the manuscript, and are kept so that every path and key still matches the values table. Each corresponds to the manuscript's term:
+
+| Name in the code and data | Term in the manuscript |
+|---|---|
+| planted signal, planted controls | synthetic yields of known response duration |
+| build-up, planted build-up | a deficit accumulating over a given number of months |
+| null selection cost | selection bias, the mean gain expected from selection alone, estimated by permutation |
+| loading (ridge regression) | ridge coefficient |
+
 ## Contents
 
 | Path | Holds |
