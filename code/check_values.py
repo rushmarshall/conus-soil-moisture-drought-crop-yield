@@ -84,6 +84,8 @@ STEPS = {   # step -> (module, key builder)
     "duration_m3_single_month": ("duration_m3_single_month", lambda m: m.keys()),
     "duration_mixture": ("duration_mixture", lambda m: m.keys()),
     "selection_free_gain": ("selection_free_gain", lambda m: m.keys()),
+    "month_by_month_skill": ("month_by_month_skill", lambda m: m.keys()),
+    "duration_single_lag1": ("duration_single_lag1", lambda m: m.keys()),
     "gain_strata": ("gain_strata", _gain_strata),
     "gain_covariates_temp": ("gain_covariates", lambda m: m.keys("temp")),
     "gain_covariates_spi": ("gain_covariates", lambda m: m.keys("spi")),

@@ -123,7 +123,7 @@ def keys(report_held=False):
             put(f"dur.{c}.loso.largest_shift_state", lo["largest_shift_state"], f"{cn}: State FIPS whose removal gives dur.{c}.loso.largest_shift", n, "State FIPS")
             put(f"dur.{c}.loso.ci_envelope", lo["ci"], f"{cn}: lowest lower bound and highest upper bound of the 40 year-block 95% intervals of the gain of the reference test with one state removed", n, "R2")
             put(f"dur.{c}.loso.states_bringing_zero", lo["states_bringing_zero"], f"{cn}: states whose removal brings the year-block interval of the gain of the reference test to zero, by the sign-aware rule of read_claim in state_influence.py; the not-read marker where the all-states year-block interval already includes zero", n, "State FIPS")
-            put(f"dur.{c}.loso.drops", lo["drops"], f"{cn}: whether one state's removal brings the year-block interval of the reference test's gain to zero (the same rule); false where unresolved with all states", n, "boolean")
+            put(f"dur.{c}.loso.drops", lo["drops"], f"{cn}: whether one state's removal brings the year-block interval of the reference test's gain to zero (the same rule); false where not significant with all states", n, "boolean")
             put(f"dur.{c}.loso.min_states_left", lo["min_states_left"], f"{cn}: fewest states left to the crop after one state's removal (minimum 10)", n, "states")
     return k
 

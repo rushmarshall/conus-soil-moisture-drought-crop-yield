@@ -35,7 +35,7 @@ def side(ci):
     return "gain" if ci[0] > 0 else ("loss" if ci[1] < 0 else "spans")
 
 def bias_side(ci):
-    return "toward a gain" if ci[0] > 0 else ("toward a loss" if ci[1] < 0 else "not resolved")
+    return "toward a gain" if ci[0] > 0 else ("toward a loss" if ci[1] < 0 else "not significant")
 
 def fixed_lag_r2(Yld, X, Lg):
     one = np.ones((1, Y.NB)); r6, rj = None, []

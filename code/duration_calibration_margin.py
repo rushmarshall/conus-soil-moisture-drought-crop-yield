@@ -99,7 +99,7 @@ def run(data_dir, with_new):
                 rows[a] = dict(cls=cls, bias_mean=L[kk]["value"], bias_ci=ci, bias_side=HB.bias_side(ci), key=kk)
         bias[str(sh)] = rows; unclassified[str(sh)] = unc
     by_class = {sh: {cl: {s: sorted(a for a, r in rows.items() if r["cls"] == cl and r["bias_side"] == s)
-                          for s in ("toward a loss", "not resolved", "toward a gain")} for cl in ("build-up", "single month")}
+                          for s in ("toward a loss", "not significant", "toward a gain")} for cl in ("build-up", "single month")}
                 for sh, rows in bias.items()}
     rng_b = {sh: [min(r["bias_mean"] for r in rows.values() if r["cls"] == "build-up"),
                   max(r["bias_mean"] for r in rows.values() if r["cls"] == "build-up")] for sh, rows in bias.items()}

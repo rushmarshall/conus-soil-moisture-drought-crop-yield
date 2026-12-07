@@ -13,7 +13,7 @@ the CR1 cluster-robust t statistic, test inversion, Webb six-point weights (9,99
 Rademacher weights, every one of the 2^G sign vectors enumerated when G <= 16 (no interval when G <= 5, where the smallest
 attainable p, 2 / 2^G, exceeds 5%); (3) delete-one-state jackknife, mean plus
 or minus t(G - 1, 0.975) times the jackknife standard error. Year-block rows resample 15 five-year blocks, not states, and
-are not part of this check. A row is read as unresolved when a few-cluster interval spans zero.
+are not part of this check. A row is read as not significant when a few-cluster interval spans zero.
 Controls: a planted null (each county's gain minus the weighted mean, so the estimate is exactly zero) must give p = 1 at
 zero; a planted shift of +0.1 must move each interval by 0.1 (within 1e-6) and resolve it above zero; a 1e-9 shift of every
 county must be refused by the reproduction gate.

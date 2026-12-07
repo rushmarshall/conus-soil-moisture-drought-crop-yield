@@ -20,7 +20,7 @@ NB = 15
 N_DRAW, DRAW_SEED = 2000, 20261116
 FIRST = os.path.join(B.OUT, "further1.json")
 OUT_DIR = B.OUT
-NOT_READ = "not read: unresolved with all states"
+NOT_READ = "not read: not significant with all states"
 PCV_SEED = 20262001
 INPUTS = ("county_panel_r2.parquet", "county_index_monthly_r2.parquet")
 

@@ -104,7 +104,7 @@ def keys(crop, d=None):
 
 def selftest():
     """Planted floor faults through keys(): 29 counties (10 states) and 4 states (100 counties) must publish null, 30 counties in
-    5 states must carry its value, a contrast with an unresolved stratum must be null, and a stored flag that contradicts the
+    5 states must carry its value, a contrast with a stratum below the floor must be null, and a stored flag that contradicts the
     floor must be refused."""
     st = lambda m, n, ns: dict(mean=m, ci=[m - 0.01, m + 0.01], n=n, n_states=ns)
     d = dict(control=dict(pass_=True), strata={"aridity.arid_semiarid": st(0.1, 29, 10), "aridity.dry_subhumid": st(0.2, 100, 4),

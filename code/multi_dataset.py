@@ -697,7 +697,7 @@ def reading(e2_ci, ref_ci, d, d_ci):
         return "holds, stronger" if d > 0 else "holds, weaker"
     if e2_ci[0] is not None and e2_ci[0] <= 0 <= e2_ci[1] and ref_ci[0] > 0:
         return "product-dependent"
-    return "not resolved between products"
+    return "not significant between products"
 
 def crop_stats(arr, S, t, c, U, cnt, shuffle=False, add_ref=None):
     fips = arr[("fips", c)]; st = fips // 1000
