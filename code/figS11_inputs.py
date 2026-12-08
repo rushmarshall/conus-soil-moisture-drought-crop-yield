@@ -1,5 +1,5 @@
 
-"""Input files and checks of the Figure S11 values.
+"""Input files and checks of the Figure S12 values.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))

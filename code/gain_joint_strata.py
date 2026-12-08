@@ -159,7 +159,7 @@ def selftest(keep=None):
     expect = {"humid.r_negative": 899, "humid.r_positive": 331, "arid_semiarid.r_negative": 24, "arid_semiarid.r_positive": 360,
               "dry_subhumid.r_negative": 23, "dry_subhumid.r_positive": 135}
     pl = plants(d, M, S, st, pub)
-    res = dict(reproduce=rep, counts=counts, counts_match_finding=counts == expect, plants=pl,
+    res = dict(reproduce=rep, counts=counts, counts_as_expected=counts == expect, plants=pl,
                pass_=bool(rep["pass_"] and counts == expect and pl["pass_"]))
     print(json.dumps(res))
     return res, (fips, st, d, M, S, r)

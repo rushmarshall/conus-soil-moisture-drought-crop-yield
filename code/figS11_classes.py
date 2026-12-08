@@ -1,5 +1,5 @@
 
-"""Values behind Figure S11: shares of cells by drought class.
+"""Values behind Figure S12: shares of cells by drought class.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
@@ -58,7 +58,7 @@ def entries(r1):
     ln = next(f"{REL}:{i}" for i, l in enumerate(open(__file__), 1) if l.startswith("def ds31"))
     return {f"aug2012.{k}.m{w:02d}.ds31.{g}": dict(
         value=s[g], definition=f"share of the cells of the baseline domain with a finite August 2012 value whose "
-                               f"{w}-month {IDX[k]} is {RNG[g]} (CH1_DESIGN_SYSTEM DS 3.1 inset group; unweighted cell share)",
+                               f"{w}-month {IDX[k]} is {RNG[g]} (inset group; unweighted cell share)",
         n=n, source=SRC, line=ln, unit="percent") for (k, w), (s, n) in r1.items() for g in G}
 
 def main(dry, plant):

@@ -2,11 +2,11 @@
 
 Every column of every CSV file under `data/`, file by file. Codes used throughout:
 
-- **names kept from the code**: `planted signal` and `planted controls` denote the manuscript's synthetic yields of known response duration, `build-up` a deficit accumulating over the stated months, and `loading` a ridge coefficient (README.md, Terms).
+- **names kept from the code**: `planted` denotes the synthetic yields of known response duration, `build-up` a deficit accumulating over the stated months, `time scale` the accumulation period, `raw gain` the uncalibrated gain, `permuted gain` the selection bias, `left-out` or `held-out` years the withheld years, `loading` a ridge coefficient and `weighted mean lag` the temporal center (README.md, Terms in the code and the manuscript).
 - **crop**: `corn` (grain), `soybean`, `winter_wheat`, `cotton` (upland, lint) and `sorghum` (grain).
 - **FIPS**: five-digit county code of the 2022 Census boundaries, written without its leading zero; `State_FIPS` is its first two digits.
 - **layer**: `swvl1` 0–7 cm, `swvl2` 7–28 cm, `swvl3` 28–100 cm and `l0028` 0–28 cm of the ERA5-Land soil water.
-- **time scale** (`ts`, or the `mWW` ending of a series): the mean of the WW months ending in the month read (`m01`, `m03`, `m06`, `m09`, `m12`).
+- **time scale** (`ts`, or the `mWW` ending of a series), the accumulation period: the mean of the WW months ending in the month read (`m01`, `m03`, `m06`, `m09`, `m12`).
 - **series**: `<index>_<layer>_<time scale>`, where the index is `esmi`, the empirical standardized soil moisture index (ESMI) of the ERA5-Land soil water, standardized per calendar month against its 1991–2020 values.
 - **month** (the month at which an index is read): `eval` the evaluation month (one month before maturity, rainfed calendar), `firr` the evaluation month of the irrigated calendar, `maturity` the maturity month, `aug` August, `annual` the mean of the twelve months of the calendar year.
 - Correlations are taken with the yield anomaly, the county yield minus its linear 1950–2021 trend, over at least 20 years in which both exist. `p` values are two-sided; `bh` marks Benjamini-Hochberg significance at q < 0.05 within a family of counties.
@@ -21,13 +21,13 @@ Every column of every CSV file under `data/`, file by file. Codes used throughou
 | `unit` | Unit of the value; empty when it has none |
 | `n` | Sample size behind the value (counties, cells, years or draws, as the definition says), as JSON |
 | `definition` | What the value is and how it was computed |
-| `source` | Result file of the step that wrote the value, under `results/` |
+| `source` | Result file of the step that wrote the value, under `results/`; the files of `further_analyses.py` and `excess_moisture.py`, named here under `results/further/`, are written to `results/` itself, and `data/results/` holds those of Figures S11 and S18 |
 
 ## `RESULT_MAP.csv`
 
 | Column | Note |
 |---|---|
-| `item` | Printed figure or table; `Text` for the values the text prints from result files outside `printed_values.csv` |
+| `item` | Printed figure or table; `Text` for the text: the result files outside `printed_values.csv` from which it prints values, and the namespaces that serve the text and no figure or table |
 | `files` | Files under `data/` that hold the values behind it, separated by `;` |
 | `value_namespaces` | Namespaces of the keys of `printed_values.csv` that it prints or draws |
 | `reads_gridded_or_panel_files` | `yes` when its values also come from gridded fields or county panel files that the code computes and `data/` does not hold |
@@ -35,7 +35,7 @@ Every column of every CSV file under `data/`, file by file. Codes used throughou
 
 ## `tables/Table_S1a_layer_lag.csv`
 
-Table S1 part (a), one row per printed row, the interval printed beneath a value placed beside it. The temporal center is the mean lag of the distributed-lag regression on the 1-month ESMI, weighted by the absolute loadings, in months before the evaluation month; the calibrated gain is the cross-validated R² of the 6-month ESMI minus that of the most informative of its six 1-month values, less the mean of that difference over 200 within-county permutations. The last rows give the difference in temporal center between two crops at the 0–7 cm layer with the evaluation date moved to maturity and to 15, 45 and 60 days before it.
+Table S1 part (a), one row per printed row, the interval printed beneath a value placed beside it. The temporal center is the mean lag of the distributed-lag regression on the 1-month ESMI, weighted by the absolute ridge coefficients (Equation 9 of the article), in months before the evaluation month; the calibrated gain is the cross-validated R² of the 6-month ESMI minus that of the most informative of its six 1-month values, less the mean of that difference over 200 within-county permutations (Equation 7). The last rows give the difference in temporal center between two crops at the 0–7 cm layer with the evaluation date moved to maturity and to 15, 45 and 60 days before it.
 
 | Column | Note |
 |---|---|
@@ -73,7 +73,7 @@ Table S1 part (c): the calibrated gain for synthetic yield anomalies of the corn
 
 | Column | Note |
 |---|---|
-| `Planted signal` | No planted signal, a signal carried by one month (its lag before the evaluation month), a build-up over the months named ending at the evaluation month, or the even mean of the months averaged; the last row is the shortest build-up whose gain is not read as a loss |
+| `Synthetic signal` | No signal, a signal carried by one month (its lag before the evaluation month), a deficit accumulating over the number of months named and ending at the evaluation month, or the even mean of the months averaged; the last row, the resolution limit, is the shortest accumulation whose interval is not wholly below zero |
 | `6 months, share 0.05` | Calibrated gain of the 6-month ESMI over the most informative of its six single months, with the signal explaining 5% of the yield variance; empty where the arm was not run |
 | `6 months, share 0.05, 95% interval` | Its 95% state-bootstrap interval |
 | `6 months, share 0.10` | The same with the signal explaining 10% |
@@ -109,7 +109,7 @@ Table S1 part (d): the cross-county mean of the blocked cross-validated R² of t
 | Column | Note |
 |---|---|
 | `Crop` | Crop; a row naming a soil layer (0-7, 7-28, 28-100 or 0-28 cm, the last formed by equation 1 of the article) heads the five crops of that layer |
-| `9 months` | Cross-county mean of the blocked cross-validated R² of the 9-month ESMI of that layer (evaluation month), with its 95% state-bootstrap interval |
+| `9 months` | Cross-county mean of the blocked cross-validated R² (Equation 6) of the 9-month ESMI of that layer (evaluation month), with its 95% state-bootstrap interval |
 | `12 months` | The same at 12 months |
 | `9 minus 6 months` | Mean of the county differences between 9 and 6 months, on the same bootstrap draws |
 | `12 minus 9 months` | Mean of the county differences between 12 and 9 months |
@@ -122,9 +122,9 @@ Table S1 part (d): the cross-county mean of the blocked cross-validated R² of t
 | `Counties (states)` | Sample counties of the crop, with the number of states in parentheses |
 | `Mean r` | Cross-county mean r of the 3-month ESMI (0–7 cm, evaluation month) with the yield anomaly, 1950–2021, with its 95% state-bootstrap interval |
 | `Cross-validated R2` | Cross-county mean blocked cross-validated R² of the same series, with its interval |
-| `Best time scale (share of counties, %)` | Modal time scale with the highest county cross-validated R² (`None` when no time scale exceeds zero), with its share of counties |
+| `Optimal accumulation period (share of counties, %)` | Modal accumulation period with the highest county cross-validated R² (`None` when no period exceeds zero), with its share of counties; the no-association reference that the table prints after the share is `best_time_scale.<crop>.all.<period>.reference.expected_share` in `printed_values.csv` |
 | `Counties at q < 0.05, % (positive r / negative r)` | Shares of counties with r significant at q < 0.05, positive and negative |
-| `Weighted mean lag, months (calendar center)` | Weighted mean lag of the 0–7 cm layer, with the calendar center in parentheses where it is defined (intervals in Table S1) |
+| `Temporal center, months (calendar center)` | Temporal center of the 0–7 cm layer, in months before the evaluation month, with the calendar center in parentheses where it is defined (intervals in Table S1) |
 | `Irrigated minus rainfed mean r` | Difference of the mean r between irrigated and rainfed counties, with its interval |
 | `Arid minus humid mean r, 1980 to 2014` | Difference of the mean r between arid and humid counties over 1980–2014, with its interval; a dash where a class has fewer than 30 counties or 5 states |
 | `August minus evaluation-month mean r` | Mean r in August minus that at the evaluation month, over the counties not evaluated in August, with its interval |

@@ -81,7 +81,7 @@ DEPS = [os.path.join(HERE, f) for f in ("duration_robustness.py", "duration_robu
 def pool_cached(fn, keys, name, extra=()):
     import pickle, hashlib
     h = hashlib.sha256(b"".join(open(f, "rb").read() for f in DEPS + list(extra))).hexdigest()[:10]
-    d = os.path.join(os.environ.get("_CACHE", WORK + "/scratch/planted_controls/cache"), f"{name}_{h}")
+    d = os.path.join(os.environ.get("CH1_PLANTED_CACHE", WORK + "/scratch/planted_controls/cache"), f"{name}_{h}")
     os.makedirs(d, exist_ok=True)
     path = lambda k: os.path.join(d, "_".join(map(str, k)) + ".pkl")
     P = {k: pickle.load(open(path(k), "rb")) for k in keys if os.path.exists(path(k))}

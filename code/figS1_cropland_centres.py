@@ -106,7 +106,7 @@ def numbers():
     import values_ledger as NL
     r = json.load(open(OUT))
     assert r["checks_pass"] and r["plant"] is None
-    src = "cropland/cropland_s1_r2.json"
+    src = "results/cropland/cropland_s1_r2.json"
     out = {}
     for n, s in r["shift"].items():
         k = n.lower().replace(" ", "_")

@@ -16,6 +16,9 @@ WORK = os.environ.get("CH1_WORK", os.path.join(ROOT, "work"))
 RESULTS = os.path.join(ROOT, "results")
 PUBLISHED = os.path.join(ROOT, "data", "printed_values.csv")
 LEDGER = os.path.join(RESULTS, "values.json")
+# the county acreage rows that acreage_screen.py selects from the NASS bulk file; gain_abandonment_screen.py and figS8_values.py read it
+ACREAGE_EXTRACT = os.path.join(os.environ.get("CH1_ACREAGE_OUT", os.path.join(WORK, "further", "further4_nass")),
+                               "nass_acreage_county_survey_1950_2021.tsv.gz")
 STRICT_PINS = os.environ.get("CH1_PINS", "") == "strict"
 
 
@@ -58,3 +61,7 @@ def _seed_ledger():
 
 
 _seed_ledger()
+for _d in ("panel", "statistics", "diagnostics", "duration_robustness", "further", "figure_values", "long_time_scales", "multi_dataset",
+           "crop_diversity", "cropland", "drought_years", "figure_derived", "figure_S5/data", "figure_S7/data", "figure_S8/data",
+           "figure_S10/data", "figure_S11/data", "figure_S12_S13/data", "figure_S16/data"):
+    os.makedirs(os.path.join(RESULTS, _d), exist_ok=True)   # the folders the steps write into

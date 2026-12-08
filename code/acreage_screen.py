@@ -1,10 +1,13 @@
 
 """County planted and harvested acreage from the NASS Quick Stats bulk crops file, and the acreage screen of the county sample.
+Reads the bulk file $CH1_SOURCE/nass/qs.crops.txt.gz that acquire.py nass places and county_panel_r2.parquet in DATA_DIR; writes the
+extract to paths.ACREAGE_EXTRACT, which gain_abandonment_screen.py and figS8_values.py read, and results/further/acreage_screen.json.
+Compares the s11.screen.* values of the values table, recomputed from that extract, with the published ones.
 Usage: acreage_screen.py DATA_DIR
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from paths import ROOT, SOURCE, WORK, RESULTS, PIN  # noqa: E402,F401
+from paths import ROOT, SOURCE, WORK, RESULTS, PIN, ACREAGE_EXTRACT  # noqa: E402,F401
 import values_ledger as VL  # noqa: E402,F401
 import os, sys, json, gzip, hashlib, shutil, subprocess, time
 import numpy as np
@@ -14,12 +17,10 @@ INDEX = "esmi"
 PAPERS = ROOT
 LEDGER_REL = "results/values.json"
 RES = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "results", "further")
-NAS_OUT = os.environ.get("CH1_ACREAGE_OUT", WORK + "/further/further4_nass")
-QS_NAS = SOURCE + "/nass/qs.crops.txt.gz"
+BULK = SOURCE + "/nass/qs.crops.txt.gz"
 DATA = sys.argv[1]
 SHA_QS = PIN("774d95eb6bb1197f7b708c75b1dac64ae6e04266f1d459b70d2dd401bfc34ac8")
 SHA_PANEL = PIN("91cbca01bb875257e16cf1390ff981e5aa7c8929d2def990f4f0395a37d2becd")
-EXTRACT_NAME = "nass_acreage_county_survey_1950_2021.tsv.gz"
 
 CROPS = ("corn", "soybean", "winter_wheat", "cotton", "sorghum")
 Y0, Y1 = 1950, 2021; T = Y1 - Y0 + 1
@@ -222,15 +223,15 @@ def parser_plant(head, tmp):
 
 def main():
     t0 = time.time()
-    qs, panel = os.path.join(DATA, "qs.crops.txt.gz"), os.path.join(DATA, "county_panel_r2.parquet")
+    qs, panel = BULK, os.path.join(DATA, "county_panel_r2.parquet")
     hashes = {"qs.crops.txt.gz": sha(qs), "county_panel_r2.parquet": sha(panel)}
     assert hashes["qs.crops.txt.gz"] == SHA_QS and hashes["county_panel_r2.parquet"] == SHA_PANEL, hashes
     log("inputs hashed equal to their records")
-    ext = os.path.join(DATA, EXTRACT_NAME)
+    ext = ACREAGE_EXTRACT; os.makedirs(os.path.dirname(ext), exist_ok=True)
     ex = extract(qs, ext); head = ex.pop("header")
     hashes["extract"] = sha(ext)
     log(f"extract written: {ex}")
-    plant = parser_plant(head, DATA); log(f"parser plant: {plant['pass']}")
+    plant = parser_plant(head, os.path.dirname(ext)); log(f"parser plant: {plant['pass']}")
     led = VL.load()
     led_work = VL.load()
     want = sorted(k for k in led if k.startswith("s11.screen."))
@@ -284,23 +285,17 @@ def main():
     controls_ok = plant["pass"] and c2["pass"] and r3["fires"] and nc1["fires"]
     n_rep = sum(v["reproduced"] for v in rows.values())
 
-    os.makedirs(NAS_OUT, exist_ok=True)
-    nas_ext = os.path.join(NAS_OUT, EXTRACT_NAME)
-    subprocess.check_call(["perl", "-e", "alarm 120; exec @ARGV", "cp", ext, nas_ext])
-    nas_ok = sha(nas_ext) == hashes["extract"]
-    assert nas_ok, "work folder copy of the extract differs"
-    os.remove(ext)
     res = dict(extraction=ex, parser_plant=plant, C2=c2, control_iii_unrelated_share=r3, control_comparator=nc1,
                controls_pass=controls_ok, keys=rows, n_keys=len(rows), n_reproduced=n_rep, not_reproduced=flagged,
                full_precision_within_1e8=full_ok, ledger_head_working_equal_on_these_keys=work_equal,
                all_reproduced=bool(n_rep == len(rows) and full_ok), passed=bool(controls_ok and n_rep == len(rows) and full_ok),
-               inputs_sha256=hashes, raw_file_nas=QS_NAS, extract_nas=nas_ext, extract_nas_read_back_equal=nas_ok,
+               inputs_sha256=hashes, bulk_file=BULK, extract=ext,
                seconds=round(time.time() - t0, 1))
     p = os.path.join(RES, "acreage_screen.json")
     json.dump(res, open(p, "w"), indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o))
-    json.dump(dict(script=sha(os.path.abspath(__file__)), results=sha(p), raw_file=dict(path=QS_NAS, sha256=SHA_QS),
+    json.dump(dict(script=sha(os.path.abspath(__file__)), results=sha(p), raw_file=dict(path=BULK, sha256=SHA_QS),
                    panel=dict(path="work/panel/county_panel_r2.parquet", sha256=SHA_PANEL),
-                   extract=dict(path=nas_ext, sha256=hashes["extract"])),
+                   extract=dict(path=ext, sha256=hashes["extract"])),
               open(os.path.join(RES, "further4_MANIFEST.json"), "w"), indent=1)
     log(f"controls {controls_ok}; keys {n_rep}/{len(rows)} reproduced; full-precision {full_ok}; passed {res['passed']}")
     return 0 if res["passed"] else 1

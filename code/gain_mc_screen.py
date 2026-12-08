@@ -7,11 +7,11 @@ planted signals at the shares 0.05, 0.10 and 0.20 and at 3 months. Their values 
 Every key the pattern names must exist (a missing key fails the run). For a bound at tail probability p (0.025, or 0.0025
 for the Bonferroni K = 10 intervals, read from the key's definition), the Monte Carlo standard error of the percentile at
 B = 2,000 draws is taken as sqrt(p (1 - p) / B) / phi(z_p) x sigma, with sigma = (upper - lower) / (2 z_p), the normal
-approximation the finding uses. A one-state-removed envelope takes sigma from the crop's year-block interval, since each
+approximation. A one-state-removed envelope takes sigma from the crop's year-block interval, since each
 of its bounds is a bound of one state's year-block interval. A row is flagged when either bound lies within two such
 standard errors of zero. This is a screen on the published values; gain_mc_bounds.py replaces it with the exact
 order-statistic check (zero between the order statistics of ranks Bp +/- 2 sqrt(Bp(1 - p))) on the rebuilt replicates.
-Selftest: the formula returns the finding's value for the temperature-removed winter wheat bound (about 0.00035 and 0.3
+Selftest: the formula returns the expected value for the temperature-removed winter wheat bound (about 0.00035 and 0.3
 standard errors), a planted interval [2.5 SE, ...] is not flagged and [1.5 SE, ...] is.
 Usage: gain_mc_screen.py selftest | run
 Writes results/statistics/gain_mc_screen.json.
@@ -103,7 +103,7 @@ def selftest():
     plant_far = mcse(2.5 * se, 2.5 * se + 0.0233, 0.025)
     far_ok = (2.5 * se) / plant_far > 2.0
     near_ok = (1.5 * se) / mcse(1.5 * se, 1.5 * se + 0.0233, 0.025) <= 2.0
-    res = dict(finding_value_se=se, finding_value_distance=0.0001 / se, reproduces_finding=bool(ok1), far_plant_not_flagged=bool(far_ok),
+    res = dict(expected_value_se=se, expected_value_distance=0.0001 / se, reproduces_expected=bool(ok1), far_plant_not_flagged=bool(far_ok),
                near_plant_flagged=bool(near_ok), pass_=bool(ok1 and far_ok and near_ok))
     print(json.dumps(res)); return res
 

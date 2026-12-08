@@ -3,8 +3,8 @@ beside the unscreened gain.
 
 The screen is that of acreage_screen.py (functions nass, ab_array, screen; imported, not edited):
 a county-year is removed when its abandoned share of planted area, (planted - harvested) / planted with silage harvest added
-for sorghum, is 0.25 or more; a county-year with no acreage record is kept. The abandoned shares are read from the NASS
-extract of Fig. S8 (09_Figures/supplementary/Fig_S8_sensitivities/data/ext/abandonment_nass_extract.tsv.gz), and the
+for sorghum, is 0.25 or more; a county-year with no acreage record is kept. The abandoned shares are read from the extract
+of the NASS bulk file that acreage_screen.py writes (paths.ACREAGE_EXTRACT; run that step first), and the
 published s11.screen.<crop>.screened_share and .mean_r must reproduce within 1e-12 before any gain is read. The gain is the
 reference test (skill_benchmark.repair_permutation: blocked five-year folds, 200 permutations, the seed stream of
 layer_lag.py rebuilt fresh for every run) on the yields with the screened county-years set missing and the yield trend of
@@ -21,7 +21,7 @@ import os as _os, sys as _sys
 for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS"):
     _os.environ.setdefault(_v, "1")
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from paths import ROOT, WORK, PUBLISHED, published_values
+from paths import WORK, PUBLISHED, ACREAGE_EXTRACT as NASS, published_values
 import hashlib, json, os, sys
 import multiprocessing as mp
 import numpy as np
@@ -34,7 +34,6 @@ CROPS = ("winter_wheat", "sorghum")
 WORKERS = 3
 TOL = 1e-12
 FN = "gain_abandonment_screen.json"
-NASS = os.path.join(os.path.dirname(ROOT), "09_Figures", "supplementary", "Fig_S8_sensitivities", "data", "ext", "abandonment_nass_extract.tsv.gz")
 SEEDS = dict(zip(B.CROPS, np.random.SeedSequence(R.BENCH_SEED + 1000).spawn(len(B.CROPS))))
 _JOBS = {}
 

@@ -1,5 +1,5 @@
 
-"""Inputs of the decadal figures: August fields of the 0-7 cm ESMI at 1, 3 and 6 months in the years of each decade, on the domain mask.
+"""Inputs of the decadal figures (Figures S13 and S14): August fields of the 0-7 cm ESMI at 1, 3 and 6 months in the years of each decade, on the domain mask.
 Usage: figS12_S13_data.py --years Y1 Y2 ... --tag TAG
 """
 import os as _os, sys as _sys

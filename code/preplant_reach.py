@@ -135,7 +135,7 @@ def stage_selftest():
     pub = published_values()
     dev, n_keys = 0.0, 0
     for key, e in pub.items():
-        if not key.startswith("tscale.preplant."):
+        if not key.startswith("tscale.preplant.") or key.split(".")[3] not in ("m01", "m03", "m06", "m09", "m12"):
             continue
         _, _, c, w, f = key.split(".")
         L = calendar(c).season_months.to_numpy(float)

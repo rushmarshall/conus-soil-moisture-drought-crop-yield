@@ -119,7 +119,7 @@ def main():
             gate[f"noise{t}_equals_s0p05"] = B.close([s["mean"]] + s["ci"] + [s["bias_mean"]], [r["mean"]] + r["ci"] + [r["bias_mean"]], TOL)
     reproduced = all(gate[k][0] for k in gate)
     limit = next((k for k in (2, 3, 4, 5) if plants["6"][f"build{k}_lag0"]["side"] != "loss"), "above 5")
-    out = dict(item="round 3: build-up plants and the bias left after calibration", share=SHARE, inputs_sha256=sha,
+    out = dict(item="build-up plants and the bias left after calibration", share=SHARE, inputs_sha256=sha,
                gates={k: dict(pass_=bool(v[0]), max_abs_diff=v[1]) for k, v in gate.items()}, plant6_reproduced=reproduced,
                resolution_limit_months=limit if reproduced else None, plants=plants,
                seconds=dict(jobs=t_jobs, total=time.time() - t_start, cores=H.FULL_CORES))

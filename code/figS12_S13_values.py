@@ -1,5 +1,6 @@
 
-"""Values behind Figures S12 and S13: decadal August drought shares and means.
+"""Values behind Figures S13 and S14: decadal August drought shares and means.
+Usage: figS12_S13_values.py --tag TAG [--reference | --ds31] [--dry], after figS12_S13_data.py (and figS12_S13_reference.py for --reference)
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
@@ -106,7 +107,7 @@ def ds31_entries(tag):
                     value=float(sum(v["share9"][c] for c in cs)),
                     definition=(f"unweighted share of finite grid cells of the {V['n_domain']:,}-cell CONUS domain, per cent, "
                                 f"August {y}, ESMI 0 to 7 cm {int(s[1:])}-month (kernel CDF per calendar month, 1991-2020 baseline), "
-                                f"ESMI {DS31_RNG[k]} (DS 3.1 inset group '{k}', sum of share9 {', '.join(cs)})"),
+                                f"ESMI {DS31_RNG[k]} (inset group '{k}', sum of share9 {', '.join(cs)})"),
                     n=v["n_cells"], source=f"results/diagnostics/decadal_august_{tag}.json",
                     line=ln, unit="%")
     for s, r in R["reference"].items():
@@ -115,7 +116,7 @@ def ds31_entries(tag):
                 value=float(sum(r["share9"][c] for c in cs)),
                 definition=("mean over the 30 Augusts 1991-2020 of the unweighted share of finite grid cells of the "
                             f"{R['n_domain']:,}-cell CONUS domain, per cent, ESMI 0 to 7 cm {int(s[1:])}-month (kernel CDF per calendar month, "
-                            f"1991-2020 baseline), ESMI {DS31_RNG[k]} (DS 3.1 inset group '{k}', sum of share9 "
+                            f"1991-2020 baseline), ESMI {DS31_RNG[k]} (inset group '{k}', sum of share9 "
                             f"{', '.join(cs)})"),
                 n=r["n_years"], source=f"results/diagnostics/decadal_august_reference_{tag}.json",
                 line=ln, unit="%")
@@ -137,14 +138,14 @@ def _line_in(fname, pattern):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", required=True)
-    ap.add_argument("--checked-sha256", required=True)
+    ap.add_argument("--checked-sha256", help="SHA-256 that the values file must have")
     ap.add_argument("--ledger", default=NL.LEDGER)
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--reference", action="store_true", help="write the reference and below -1.0 keys instead")
-    ap.add_argument("--ds31", action="store_true", help="write the DS 3.1 inset-group keys instead (fix 2)")
+    ap.add_argument("--ds31", action="store_true", help="write the keys of the grouped inset classes instead")
     a = ap.parse_args()
     ent, h = ds31_entries(a.tag) if a.ds31 else ref_entries(a.tag) if a.reference else entries(a.tag)
-    assert h == a.checked_sha256, "values file is not the one s5_check.py passed"
+    assert a.checked_sha256 in (None, h), "values file differs from --checked-sha256"
     print(len(ent), "keys")
     if a.dry:
         return

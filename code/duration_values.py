@@ -37,7 +37,7 @@ VDEF = dict(d00="with the evaluation month moved to the month holding maturity (
             d45="with the evaluation month moved to the month holding the day 45 days before maturity (15 days earlier; d45)",
             d60="with the evaluation month moved to the month holding the day 60 days before maturity (30 days earlier; d60)",
             weighted="with the cross-county mean and its state-bootstrap interval weighted by crop_weight_km2",
-            m3_best3="for the 3-month ESMI against the best of its three 1-month values (same estimator with three lags; validated by the three-lag planted controls dur.m3plant.* of round 2, every arm passing its rule (dur.m3plant.pass))")
+            m3_best3="for the 3-month ESMI against the best of its three 1-month values (same estimator with three lags; validated by the three-lag planted controls dur.m3plant.*, every arm passing its rule (dur.m3plant.pass))")
 
 def keys3(tag=""):
     f3, src3 = F3.replace(".json", tag + ".json"), SRC3.replace(".json", tag + ".json")
@@ -46,7 +46,7 @@ def keys3(tag=""):
     sh = e.get("share", 0.05); assert abs(sh - (0.05 if not tag else int(tag[-2:]) / 100)) < 1e-12, (tag, sh)
     def put(key, value, definition, n, unit):
         k[key] = dict(value=value, definition=definition, n=n, source=src3, line=LINE3, unit=unit)
-    base = (f"round 3 planted control: corn counties, real 0-7 cm ESMI, synthetic yields = trend + sd x (sqrt({sh:.2f}) z + sqrt({1 - sh:.2f}) e) "
+    base = (f"planted control: corn counties, real 0-7 cm ESMI, synthetic yields = trend + sd x (sqrt({sh:.2f}) z + sqrt({1 - sh:.2f}) e) "
             "with the noise draws and permutation streams of the plants (single month: the spring arm's; build-up: the even arm's); ")
     test = {"6": "6-month ESMI against the best of its six 1-month values", "3": "3-month ESMI against the best of its three 1-month values"}
     for t, arms in e["plants"].items():

@@ -13,11 +13,11 @@ C2 = ROOT
 CODE = os.path.join(ROOT, "code"); sys.path.insert(0, CODE)
 import values_ledger as NL
 LEDGER = NL.LEDGER
-CS = os.path.join(F, "data", "panel", "county_set.csv")
-CM = os.path.join(F, "data", "panel", "crop_month_by_county.csv")
-REG = os.path.join(F, "data", "diagnostics", "region_membership.csv")
-CA = os.path.join(F, "data", "panel", "crop_month_by_county_all.csv")
-CP = os.path.join(F, "data", "statistics", "coupling_per_county.csv.gz")
+CS = os.path.join(RESULTS, "panel", "county_set.csv")
+CM = os.path.join(RESULTS, "panel", "crop_month_by_county.csv")
+REG = os.path.join(RESULTS, "diagnostics", "region_membership.csv")
+CA = os.path.join(RESULTS, "panel", "crop_month_by_county_all.csv")
+CP = os.path.join(RESULTS, "statistics", "coupling_per_county.csv.gz")
 SHA = {CS: PIN("f6bae1831d3115ef64b9ed6a73d2e0377fb17ab6d0666243dbd25d8927cd231b"),
        REG: PIN("03c32da2eaaa166d3b30089edd8e3166490028115b9c551e9759ea269dfdcac8"),
        CA: PIN("efd4c5ac65ea569bd9e2a9f75010ab32167069e0cfd8019322052d43d3b18976"),

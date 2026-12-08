@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The duration test with vapor pressure deficit and extreme-heat degree days removed inside the folds, beside ERA5-Land
-temperature, 1979-2021.
+temperature, 1979-2021 (the values of Figure S19).
 
 Imported unchanged: gain_temp_infold.gain_fast (in-fold residualization, Frisch-Waugh inside each training fold),
 gain_temp_infold.inputs and run_pool (the published temperature arm, used for the check), gain_covariates.setup / SEEDS /
@@ -8,7 +8,7 @@ climate / esmi_L / summ, further_analyses.detrend / shift / crop_month / partial
 gain_few_clusters.few / clusters. New code: one permutation applied to the yield and to every covariate together
 (permute_multi, checked to equal gain_temp_infold.permute_pairs), and the gridMET county-month covariates of
 gridmet_county_month.py ($CH1_WORK/evidence/gridmet_county_month_vpd_hdd_1979_2021.parquet).
-Arms, each with the covariate removed from yield and ESMI inside each training fold: none, ERA5-Land mean 2 m temperature,
+Arms, each with the covariate removed from yield inside each training fold: none, ERA5-Land mean 2 m temperature,
 gridMET mean VPD, gridMET degree days above 29 C (corn, soybean) or 30 C (sorghum, cotton, winter wheat); the covariate is the
 detrended 6-month mean ending at the evaluation month (primary) or the 3-month mean.
 County set: at least 24 joint years in 1979-2021 (the period_split floor) with every covariate finite; counties whose degree days
@@ -225,9 +225,9 @@ CNAME = dict(corn="Corn", soybean="Soybean", sorghum="Sorghum", cotton="Cotton",
 GAIN = ("permutation-calibrated gain in blocked cross-validated R2 of the 6-month ESMI 0-7 cm over the best single 1-month "
         "value of the same six months chosen inside each training fold, cross-county mean (200 permutations, five-year blocked folds)")
 ARM = dict(none="no covariate removed",
-           temperature="ERA5-Land mean 2 m temperature removed from yield and ESMI inside each training fold",
-           vpd="gridMET mean vapor pressure deficit removed from yield and ESMI inside each training fold",
-           degree_days="gridMET extreme-heat degree days (single sine, above the crop threshold) removed from yield and ESMI "
+           temperature="ERA5-Land mean 2 m temperature removed from yield inside each training fold",
+           vpd="gridMET mean vapor pressure deficit removed from yield inside each training fold",
+           degree_days="gridMET extreme-heat degree days (single sine, above the crop threshold) removed from yield "
                        "inside each training fold")
 JSON_ARM = dict(none="same_years", temperature="t2m", vpd="vpd", degree_days="hdd")
 SAMPLE = dict(national=("national", "counties with 24 or more years in 1979-2021 and every covariate finite"),

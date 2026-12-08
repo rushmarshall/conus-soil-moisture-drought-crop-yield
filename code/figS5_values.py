@@ -17,8 +17,8 @@ import county_statistics as BS
 import county_panel as BP
 INDEX = BS.INDEX
 LEDGER = NL.LEDGER
-CSV = os.path.join(F, "data", "statistics", "coupling_per_county.csv.gz")
-REG = os.path.join(F, "data", "diagnostics", "region_membership.csv")
+CSV = os.path.join(RESULTS, "statistics", "coupling_per_county.csv.gz")
+REG = os.path.join(RESULTS, "diagnostics", "region_membership.csv")
 EXTRACT = os.path.join(F, "data", "panel", "panel_m03_eval_extract.parquet")
 PANEL_NAS = os.path.join(os.environ.get("CH1_PANEL_DIR", BP.PANEL_OUT), "county_panel_r2.parquet")
 CSV_SHA = PIN("b03216a56bc7f46d366cec32f507cf96c301e18d16055181f32afc2a77d70a1c")

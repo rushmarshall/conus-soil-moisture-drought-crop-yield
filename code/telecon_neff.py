@@ -1,7 +1,7 @@
 """Serial correlation in the national fits of Figure 6 (climate modes) and Figure S3 (ESMI), under three trend forms.
 Rules (fixed before any value below was computed):
  families  six families of 15 national fits each: the five crops against the crop-area-weighted 3-month ONI, PDO and AMO
-           (data/results/national_yield_climate_index_series.csv, the series of Figure 6 a to o) and against the
+           (data/results/national_yield_climate_index_series.csv, the series of Figure 6) and against the
            crop-area-weighted ESMI 0-7 cm at 1, 3 and 6 months (results/figure_values/fig7_national_series.csv, the series
            of Figure S3), each under three trend forms, as figS3_tint.py and fig6_county_shares.py build them:
              linear            yield_anomaly_pct (per cent of the linear 1950-2021 trend) on the index, n 72;

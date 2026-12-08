@@ -1,9 +1,11 @@
 
 """Values behind Figure S8: sensitivity of the county correlations to the analysis choices.
+Reads the results of county_panel.py and county_statistics.py, the county climate of county_climate.py and the acreage extract of
+acreage_screen.py.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from paths import ROOT, SOURCE, WORK, RESULTS, PIN  # noqa: E402,F401
+from paths import ROOT, SOURCE, WORK, RESULTS, PIN, ACREAGE_EXTRACT as NASS  # noqa: E402,F401
 import values_ledger as VL  # noqa: E402,F401
 import os
 os.environ.setdefault("PYTHONDONTWRITEBYTECODE", "1")
@@ -40,11 +42,10 @@ assert INDEX == bs.INDEX == BP.INDEX, (INDEX, bs.INDEX, BP.INDEX)
 NAS_B2 = os.environ.get("CH1_PANEL_DIR", NAS_B2); bs.DATA = NAS_B2
 RES = RESULTS
 DATA = os.path.join(FOLD, "data")
-T2M = os.path.join(DATA, "ext", "era5l_county_month_climate_1950_2024.parquet")
-NASS = os.path.join(DATA, "ext", "abandonment_nass_extract.tsv.gz")
-CMB = os.path.join(DATA, "panel", "crop_month_by_county.csv")
-PERC = os.path.join(DATA, "statistics", "coupling_per_county.csv.gz")
-COUPJ = os.path.join(DATA, "statistics", "coupling.json")
+T2M = os.path.join(WORK, "county_climate", "era5l_county_month_climate_1950_2024.parquet")
+CMB = os.path.join(RESULTS, "panel", "crop_month_by_county.csv")
+PERC = os.path.join(RESULTS, "statistics", "coupling_per_county.csv.gz")
+COUPJ = os.path.join(RESULTS, "statistics", "coupling.json")
 OUTV = os.path.join(DATA, "s11_values.json")
 OUTC = os.path.join(DATA, "s11_county.csv.gz")
 NASS_SERIES = {
@@ -87,7 +88,7 @@ def K(led, k):
 
 def weighting(panel, arrays):
     import scipy.sparse as sp, netCDF4
-    z = np.load(os.path.join(DATA, "panel", "county_cell_weights.npz"))
+    z = np.load(os.path.join(RESULTS, "panel", "county_cell_weights.npz"))
     A = sp.csr_matrix((z["data"], z["indices"], z["indptr"]), shape=tuple(z["shape"]))
     A = A.multiply(1 / np.asarray(A.sum(1))).tocsr()
     rowpos = {f: i for i, f in enumerate(z["fips"])}
@@ -285,7 +286,7 @@ def compute():
     coupj = json.load(open(COUPJ))
     V = dict(meta=dict(record=RECORD, month=MONTH, offsets=OFFSETS, aband_screen=ABAND_SCREEN, r_bounds=R_BOUNDS,
                        tri_frac=TRI_FRAC, nas_sha256=nas, inputs={os.path.relpath(p, FOLD): sha(p) for p in
-                       (CMB, PERC, COUPJ, T2M, NASS, os.path.join(DATA, "panel", "county_cell_weights.npz"))},
+                       (CMB, PERC, COUPJ, T2M, NASS, os.path.join(RESULTS, "panel", "county_cell_weights.npz"))},
                        ledger_sha256_at_read=sha(NL.LEDGER)),
              anchors={}, a={}, b={}, c={}, d={}, e={}, f={}, g={})
     rows = []

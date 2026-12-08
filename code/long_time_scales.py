@@ -531,8 +531,7 @@ def stage_extend():
 def stage_manifest():
     files = sorted(f for f in os.listdir(OUT) if f != "MANIFEST.json" and os.path.isfile(os.path.join(OUT, f)))
     man = {f: dict(sha256=sha(os.path.join(OUT, f)), bytes=os.path.getsize(os.path.join(OUT, f))) for f in files}
-    man["_code"] = {f: sha(os.path.join(HERE, f)) for f in ("long_time_scales.py", "check_timescales.py", "numbers_tscale.py")
-                    if os.path.exists(os.path.join(HERE, f))}
+    man["_code"] = {"long_time_scales.py": sha(os.path.join(HERE, "long_time_scales.py"))}
     man["_nas"] = NAS_LONG_SCALES
     with open(os.path.join(OUT, "MANIFEST.json"), "w") as f:
         json.dump(man, f, indent=1)

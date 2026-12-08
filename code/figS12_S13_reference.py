@@ -1,5 +1,6 @@
 
-"""Values behind Figures S12 and S13: the reference fields of each decade.
+"""Values behind Figures S13 and S14: the reference fields of each decade.
+Usage: figS12_S13_reference.py --tag TAG --stage m01|m03|m06 (each once, writes the August fields of 1991-2020), then --tag TAG
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
@@ -14,11 +15,11 @@ import figS12_S13_data as D
 
 PLATE = os.path.join(RESULTS, "figure_S12_S13")
 REF_YEARS = list(range(1991, 2021))
-CACHE = os.environ.get("S5_REF_CACHE")
+CACHE = os.environ.get("S5_REF_CACHE", os.path.join(WORK, "decadal_reference"))
 BELOW_M1 = D.CLASS9[:3]
 
 def stage(scale):
-    assert CACHE, "S5_REF_CACHE not set"
+    os.makedirs(CACHE, exist_ok=True)
     g, lat, lon = D.read_permonth(scale, REF_YEARS)
     np.savez(os.path.join(CACHE, f"ref_{scale}.npz"), **{str(y): g[y] for y in REF_YEARS})
 

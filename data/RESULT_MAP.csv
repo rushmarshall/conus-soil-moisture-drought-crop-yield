@@ -1,14 +1,14 @@
 item,files,value_namespaces,reads_gridded_or_panel_files,gridded_or_panel_files_not_in_data
 Figure 1,,,no,
-Figure 2,results/county_correlations.csv;results/county_correlations_9_12_months.csv;results/region_by_county.csv,coupling;coupling_irr;fig3;further;tscale,no,
+Figure 2,inputs/county_aridity_class.csv;results/county_correlations.csv;results/county_correlations_9_12_months.csv;results/region_by_county.csv,coupling;coupling_irr;fig3;further;tscale,no,
 Figure 3,results/county_correlations.csv;results/county_correlations_9_12_months.csv;results/county_cross_validated_r2.csv;results/evaluation_month_by_county.csv,coupling;cv;further;s4;tscale,no,
-Figure 4,results/county_correlations.csv;results/county_cross_validated_r2.csv;results/region_by_county.csv,accum;coupling;cv;cvdiff;fig5;further;sn4;tscale,yes,counties_conus_cb2022_500k.parquet
+Figure 4,results/county_correlations.csv;results/county_cross_validated_r2.csv;results/duration_test_buildup_controls.csv;results/region_by_county.csv,accum;coupling;cv;cvdiff;dur;fig5;further;sn4;tscale,yes,counties_conus_cb2022_500k.parquet
 Figure 5,results/correlation_summary.csv;results/county_correlations.csv;results/county_cross_validated_r2.csv;results/county_sample.csv;results/irrigated_share_by_county.csv;results/region_by_county.csv,coupling;coupling_irr;cv;fig3;lag;s10;sn4,yes,counties_albers_simpl1500m.parquet;counties_conus_cb2022_500k.parquet;states_albers_simpl1500m.parquet
-Figure 6,results/county_correlations.csv;results/county_sample.csv;results/national_yield_climate_index_series.csv,coupling;coupling_irr;cv;fig3;fig7;multi_dataset;refyears;s10;telecon;tscale,no,
-Figure 7,results/county_correlations.csv;results/county_correlations_multi_dataset.csv;results/county_cross_validated_r2.csv;results/region_by_county.csv,best_time_scale;coupling;cv;fig3;further;multi_dataset;refyears;region;s10;s11;s8,no,
+Figure 6,results/county_correlations.csv;results/county_sample.csv;results/national_yield_climate_index_series.csv,coupling;coupling_irr;cv;fig3;fig7;multi_dataset;natesmi;refyears;s10;telecon;tscale,no,
+Figure 7,inputs/county_aridity_class.csv;inputs/merged_climate_indices_ONI_PDO_AMO.csv;results/county_correlations.csv;results/county_correlations_multi_dataset.csv;results/county_cross_validated_r2.csv;results/region_by_county.csv,best_time_scale;coupling;cv;fig3;further;multi_dataset;refyears;region;s10;s11;s8,no,
 Figure S1,results/county_sample.csv,agri_s2;cropland,yes,CropDensity_{y}.nc4;CropType_{y}.nc4;counties_conus_cb2022_500k.parquet;states_albers_simpl1500m.parquet
 Figure S2,results/correlation_summary.csv;results/county_correlations.csv;results/county_sample.csv;results/region_by_county.csv,,yes,counties_albers_simpl1500m.parquet;counties_conus_cb2022_500k.parquet;county_panel_r2.parquet;states_albers_simpl1500m.parquet
-Figure S3,results/county_correlations.csv;results/county_sample.csv;results/national_yield_climate_index_series.csv,coupling;coupling_irr;cv;fig3;fig7;multi_dataset;refyears;s10;telecon;tscale,no,
+Figure S3,results/county_correlations.csv;results/county_sample.csv;results/national_yield_climate_index_series.csv,coupling;coupling_irr;cv;fig3;fig7;multi_dataset;natesmi;refyears;s10;telecon;tscale,no,
 Figure S4,results/county_correlations.csv,accum;cvdiff;lag;sample;signsplit;tscale,yes,county_index_monthly_r2.parquet;county_panel_r2.parquet
 Figure S5,results/county_correlations.csv;results/region_by_county.csv,coupling;lag;s4,yes,counties_conus_cb2022_500k.parquet;county_panel_r2.parquet;panel_m03_eval_extract.parquet
 Figure S6,results/county_cross_validated_r2.csv;results/evaluation_month_by_county.csv;results/region_by_county.csv,cv;cvdiff;further;region,yes,counties_albers_simpl1500m.parquet
@@ -17,15 +17,16 @@ Figure S8,results/correlation_summary.csv;results/county_correlations.csv;result
 Figure S9,results/county_correlations.csv;results/region_by_county.csv,coupling;fig3;further;tscale,yes,counties_conus_cb2022_500k.parquet;county_panel_r2.parquet
 Figure S10,results/county_correlations_multi_dataset.csv,coupling;multi_dataset,yes,counties_conus_cb2022_500k.parquet
 Figure S11,results/s11e_values.json,s11e,yes,raw_clip_swvl1_1950_2024.nc;ESSMI_swvl1_m{w:02d}_*_pooled_domain.nc;cropfrac_0p1_1950_2021.npz
-Figure S12,,aug2012;augref;refyears,yes,aug_{INDEX}_m{w:02d}.npy;aug_{kind}_m{w:02d}.npy;counties_conus_cb2022_500k.parquet;cropfrac_0p1_1950_2021.npz;s3_fields_2012.npz;s3_row4_fields.npz;s3_rowB_fields.npz
+Figure S12,,aug1953;aug1955;aug1966;aug2012;augref;refyears,yes,aug_{INDEX}_m{w:02d}.npy;aug_{kind}_m{w:02d}.npy;counties_conus_cb2022_500k.parquet;cropfrac_0p1_1950_2021.npz;s3_fields_2012.npz;s3_row4_fields.npz;s3_rowB_fields.npz
 Figure S13,,decadal,yes,july_m01.npz;june_nation.parquet;june_states.parquet;record_{s}_{y}.npy;ref_{scale}.npz;ref_{s}.npz;s5_grids_1990_2020.npz;s5_grids_{a.tag}.npz;s5_grids_{tag}.npz
 Figure S14,,decadal,yes,A_{scale}.npy;B_{scale}_{y}_{month:02d}.npy;B_{s}_{y}_{month:02d}.npy;july_m01.npz;june_nation.parquet;june_states.parquet;record_{s}_{y}.npy;ref_{scale}.npz;ref_{s}.npz;s5_grids_1990_2020.npz;s5_grids_{a.tag}.npz;s5_grids_{tag}.npz;s6_fields.npz
 Figure S15,results/drought_areal_extent.csv,refyears,yes,aug_{kind}_m{w:02d}.npz;cropfrac_0p1_1950_2021.npz
 Figure S16,results/region_by_county.csv,refyears,yes,counties_albers.parquet;counties_conus_cb2022_500k.parquet;county_panel_r2.parquet;states_albers.parquet
 Figure S17,,further;refyears;s8,yes,counties_conus_cb2022_500k.parquet;cropfrac_0p1_1950_2021.npz;nation_cb2022.parquet;s8_fields.npz;s8_fill_fields.npz;states_cb2022.parquet
 Figure S18,results/s18_values.json,s18e,yes,county_arrays.npz;county_panel_r2.parquet
+Figure S19,results/s19_values.json,heatdem,yes,county_index_monthly_r2.parquet;county_panel_r2.parquet;era5l_county_month_climate_1950_2024.parquet;gridmet_county_month_vpd_hdd_1979_2021.parquet
 Table S1,tables/Table_S1a_layer_lag.csv;tables/Table_S1b_duration_sensitivity.csv;tables/Table_S1c_planted_controls.csv;tables/Table_S1d_month_by_month_skill.csv;results/duration_test_cells.csv;results/duration_test_planted_controls.csv;results/duration_test_buildup_controls.csv,accum;dur;further;lag;monthskill,no,
 Table S2,tables/Table_S2_regions.csv;results/region_by_county.csv,,no,
 Table S3,tables/Table_S3_long_time_scales.csv,tscale,no,
-Table S4,tables/Table_S4_key_quantities.csv,coupling;cv;fig3;fig7;lag;multi_dataset;sample,no,
-Text,results/figure_derived_values.json;results/climate_index_correlations_quadratic_detrend.csv,,no,
+Table S4,tables/Table_S4_key_quantities.csv,best_time_scale;coupling;cv;fig3;fig7;lag;multi_dataset;sample,no,
+Text,results/figure_derived_values.json;results/climate_index_correlations_quadratic_detrend.csv,drought;fewcl;h332;irrcensus;leadpersist;phen;smooth,no,

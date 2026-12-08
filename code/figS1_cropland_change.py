@@ -93,7 +93,7 @@ def numbers():
     import values_ledger as NL
     r = json.load(open(OUT))
     assert r["checks_pass"] and r["plant"] is None
-    src = "cropland/cropland_s1_r3.json"
+    src = "results/cropland/cropland_s1_r3.json"
     Y = r["five_share"]["years"]
     out = {}
     for y in (1950, 2021):

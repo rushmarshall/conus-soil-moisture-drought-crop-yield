@@ -15,19 +15,19 @@ RES = os.path.normpath(os.path.join(HERE, "..", "results"))
 OUT = os.path.join(RES, "crop_diversity", "agri_s2.json")
 OUT_CSV = os.path.join(RES, "crop_diversity", "agri_s2_annual.csv")
 CROPAT = (SOURCE + "/cropat_us")
-COUNTIES = os.path.join(RES, "crop_diversity", "inputs", "counties_conus_cb2022_500k.parquet")
+COUNTIES = os.path.join(SOURCE, "census_counties", "cb_2022_us_county_500k.shp")
 CACHE = os.environ.get("S2_CACHE",
                        WORK + "/crop_diversity/cache")
 CLASSES = {1: "Corn", 2: "Soybean", 3: "Winter Wheat", 4: "Spring Wheat", 5: "Durum Wheat", 6: "Cotton",
            7: "Sorghum", 8: "Barley", 9: "Rice", 10: "Others"}
 YEARS = list(range(1950, 2022))
 PERIODS = [(1950, 1959), (1960, 1969), (1970, 1979), (1980, 1989), (1990, 1999), (2000, 2009), (2010, 2021)]
-TABLE_S1 = {
+TABLE_S2 = {
     "Corn Belt": {17, 18, 19, 26, 27, 29, 39, 55}, "Gt Plains": {20, 31, 38, 40, 46, 48},
     "Delta/SE": {1, 5, 12, 13, 21, 22, 28, 37, 45, 47, 51, 54},
     "Eastern": {9, 10, 11, 23, 24, 25, 33, 34, 36, 42, 44, 50},
     "West": {4, 6, 8, 16, 30, 32, 35, 41, 49, 53, 56}}
-JUNE = dict(cells_1950=4199469, d_cells_k=-308, d_cells_pct=-7.3, slope=-0.146, r2=0.18, int_end=98, spec_end=89,
+EXPECTED = dict(cells_1950=4199469, d_cells_k=-308, d_cells_pct=-7.3, slope=-0.146, r2=0.18, int_end=98, spec_end=89,
             vol={"Sorghum": 0.39, "Soybean": 0.38, "Cotton": 0.27, "Rice": 0.23, "Winter Wheat": 0.18, "Corn": 0.11})
 SHAPE = (2895, 4614)
 GT = (-2356095.0, 1000.0, 0.0, 3172605.0, 0.0, -1000.0)
@@ -52,9 +52,9 @@ def build_regions():
     ds = xr.open_dataset(f"{CROPAT}/CropDensity_NetCDF4/CropDensity_1950.nc4")
     wkt = ds["spatial_ref"].attrs["crs_wkt"]
     assert tuple(float(v) for v in ds["spatial_ref"].attrs["GeoTransform"].split()) == GT
-    g = gpd.read_parquet(COUNTIES)
-    st = g.dissolve("STATEFP").to_crs(wkt)
     code = {int(f): i + 1 for i, n in enumerate(names) for f in R[n]}
+    g = gpd.read_file(COUNTIES); g = g[g.STATEFP.astype(int).isin(code)]
+    st = g.dissolve("STATEFP").to_crs(wkt)
     shapes = [(geom, code[int(fp)]) for fp, geom in zip(st.index, st.geometry)]
     tr = Affine(GT[1], GT[2], GT[0], GT[4], GT[5], GT[3])
     reg = rasterize(shapes, out_shape=SHAPE, transform=tr, fill=0, dtype="uint8")
@@ -92,7 +92,7 @@ def assemble(plant=None):
     from scipy import stats
     names, R = region_names()
     chk = {}
-    chk["regions_equal_table_s1"] = R == TABLE_S1 and sum(len(v) for v in R.values()) == 49 and \
+    chk["regions_equal_table_s2"] = R == TABLE_S2 and sum(len(v) for v in R.values()) == 49 and \
         len(set().union(*R.values())) == 49
     Y = {y: dict(np.load(f"{CACHE}/y{y}.npz")) for y in YEARS}
     reg_raster = np.load(f"{CACHE}/region_raster.npy")
@@ -139,18 +139,18 @@ def assemble(plant=None):
     chk["identity_intensity_x_cells"] = bool(np.allclose(nat["intensity"] * nat["cells"], nat["area_mha"] * 1e4,
                                                          rtol=1e-9))
     chk["spec_plus_simpson_1"] = bool(np.allclose(nat["hhi"] + nat["simpson"], 1))
-    chk["june_cells_1950"] = int(nat["cells"][0]) == JUNE["cells_1950"]
+    chk["expected_cells_1950"] = int(nat["cells"][0]) == EXPECTED["cells_1950"]
     dk = (nat["cells"][-1] - nat["cells"][0]) / 1000
-    chk["june_d_cells"] = round(dk) == JUNE["d_cells_k"] and round(dk * 1000 / nat["cells"][0] * 100, 1) == JUNE["d_cells_pct"]
-    chk["june_slope_r2"] = round(lr.slope, 3) == JUNE["slope"] and round(lr.rvalue ** 2, 2) == JUNE["r2"]
-    chk["june_end_indices"] = round(nat["intensity_idx"][-1]) == JUNE["int_end"] and round(nat["spec_idx"][-1]) == JUNE["spec_end"]
-    chk["june_volatility"] = all(round(vol[k], 2) == v for k, v in JUNE["vol"].items())
+    chk["expected_d_cells"] = round(dk) == EXPECTED["d_cells_k"] and round(dk * 1000 / nat["cells"][0] * 100, 1) == EXPECTED["d_cells_pct"]
+    chk["expected_slope_r2"] = round(lr.slope, 3) == EXPECTED["slope"] and round(lr.rvalue ** 2, 2) == EXPECTED["r2"]
+    chk["expected_end_indices"] = round(nat["intensity_idx"][-1]) == EXPECTED["int_end"] and round(nat["spec_idx"][-1]) == EXPECTED["spec_end"]
+    chk["expected_volatility"] = all(round(vol[k], 2) == v for k, v in EXPECTED["vol"].items())
     corn = [reg_share[n]["Corn"] for n in names]
     chk["regional_corn_share_differs"] = bool(max(corn) - min(corn) > 10)
     chk = {k: bool(v) for k, v in chk.items()}
     res = dict(
         source=dict(cropat=CROPAT, density_1950_sha256=sha(f"{CROPAT}/CropDensity_NetCDF4/CropDensity_1950.nc4"),
-                    counties=COUNTIES, counties_sha256=sha(COUNTIES), notebook="NB2 json cell 0 (definitions)"),
+                    counties=COUNTIES, counties_sha256=sha(COUNTIES)),
         years=YEARS,
         national={k: [float(x) for x in v] for k, v in nat.items()},
         trend=dict(slope_mha_per_yr=float(lr.slope), intercept=float(lr.intercept), r2=float(lr.rvalue ** 2),

@@ -17,9 +17,9 @@ Bonferroni-adjusted (K = 10: percentiles 0.25 and 99.75) as published; the plain
            maturity date, its own ridge functions and draws, published as further.further3.soybean_vs_sorghum.d00.diff); for each bound, the
            exact Monte Carlo check: zero between the order statistics of ranks Bp +/- 2 sqrt(Bp(1 - p)).
 Gates within 1e-9 (the analysis rules' default): the contrast and both crops' centers and intervals at 2,000 draws; the
-10,000-draw state and B6 draws equal the 2,000-draw ones on their first 2,000 rows. Plant: a 1e-8 shift of the contrast
+10,000-draw state draws and those of further_analyses.py equal the 2,000-draw ones on their first 2,000 rows. Plant: a 1e-8 shift of the contrast
 must be refused by that gate.
-Usage: lag_contrast_resample.py selftest | r2_211 | mc | numbers [r2_211|mc] [--publish]      (CH1_WORK, B6_SCR set)
+Usage: lag_contrast_resample.py selftest | r2_211 | mc | numbers [r2_211|mc] [--publish]      (CH1_WORK set)
 Writes results/statistics/lag_contrast_resample.json.
 """
 import os as _os, sys as _sys

@@ -1,5 +1,5 @@
 
-"""Values behind Figure S16: drought classes of the 1- and 6-month index.
+"""Values behind Figure S17: drought classes of the 1- and 6-month index.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
@@ -11,7 +11,7 @@ sys.dont_write_bytecode = True
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DATA = os.path.join(HERE, "..", "data")
+DATA = os.path.join(RESULTS, "figure_S16", "data")
 R2 = ROOT
 DIAG_DIR = os.path.join(RESULTS, "diagnostics")
 PAPERS = ROOT
@@ -225,7 +225,7 @@ def main(work):
         return [float(100 * ww[x].sum() / ww.sum()) for x in (v < b[0], (v >= b[0]) & (v < b[1]), v >= b[1])]
 
     vals = dict(
-        note="Figure S16 values; see figS16_values.py docstring for every definition.",
+        note="Figure S17 values",
         index=INDEX, years=YEARS.tolist(), map_years=MAP_YEARS, epochs=EPOCHS, regions=names,
         aug_cropland_share={INDEX: sh[INDEX].tolist()},
         aug_cropland_mean={INDEX: dict(zip(CLASSES, sh[INDEX].mean(0).tolist()))},

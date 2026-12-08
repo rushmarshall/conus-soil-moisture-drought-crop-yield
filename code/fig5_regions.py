@@ -173,8 +173,8 @@ def entries(out):
                 E[kk + ".resolved_s5"] = dict(value=q["resolved_s5"], n=q["n"], n_states=q["n_states"], unit="flag",
                                               source=src, line=L,
                                               definition=(f"true where both classes hold {N_MIN} or more counties and {S_MIN} or "
-                                                          f"more states (the interval resamples states); supersedes the "
-                                                          f"county-only 'resolved' field of the .diff key; " + base))
+                                                          f"more states (the interval resamples states); the "
+                                                          f"'resolved' field of the .diff key applies the county floor alone; " + base))
         for m_, q in out["cv"][c].items():
             kk = f"sn4.cv_region.{INDEX}.{c}.l0_7.{m_}.eval.cvr2_block.irr_minus_rainfed"
             base = (f"{c}, ESMI 0-7 cm {m_}: within-region difference of mean blocked cross-validated R2, irrigated "

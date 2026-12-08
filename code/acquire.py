@@ -12,7 +12,7 @@ Usage: python code/acquire.py <step> [options]
   ggcmi             GGCMI Phase 3 crop calendars, rainfed and irrigated (ISIMIP repository)
   census            2022 county cartographic boundaries, 1:500,000 (US Census Bureau)
   mirca_os          prints the steps for the MIRCA-OS harvested-area grids (HydroShare)
-  rma               prints the steps for the RMA cause-of-loss files
+  rma               prints the steps for the RMA cause-of-loss and Summary of Business files
   climate_indices   NOAA ONI and PDO files (the merged monthly table the analysis reads is in data/inputs)
   stage_inputs      links the inputs of the statistics steps into work/scratch/inputs
 Each step writes under CH1_SOURCE (or CH1_WORK for the yield panel and the staged inputs); see paths.py.
@@ -243,7 +243,10 @@ def mirca_os():
 def rma():
     print("USDA Risk Management Agency, cause of loss historical data files",
           "(https://pubfs-rma.fpac.usda.gov/pub/Web_Data_Files/Summary_of_Business/cause_of_loss/): download",
-          "colsom_1989.zip to colsom_2021.zip into", os.path.join(SOURCE, "rma_cause_of_loss"), "without unpacking them.")
+          "colsom_1989.zip to colsom_2021.zip into", os.path.join(SOURCE, "rma_cause_of_loss"), "without unpacking them,",
+          "and the state, county, crop and coverage files of the Summary of Business, sobcov_1989.zip to sobcov_2021.zip",
+          "(https://pubfs-rma.fpac.usda.gov/pub/Web_Data_Files/Summary_of_Business/), into",
+          os.path.join(SOURCE, "rma_summary_of_business"), "likewise.")
 
 
 def climate_indices():

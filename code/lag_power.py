@@ -274,7 +274,7 @@ def _task(t):
         _, g, js = t; m = _S["m"]
         return t, {c: np.stack([np.concatenate([ridge_v(S) for S in yb_sums_multi(_S["ybc"][c][g], m[j])]) for j in js]) for c in PAIR}
     _, g, c, r0, r1 = t; X = _S["st"][c]
-    folds = pooled(X["GX"], X["GY"][:, :, r0:r1], X["GYY"][:, :, r0:r1], np.ones(Y.NB), X[""])
+    folds = pooled(X["GX"], X["GY"][:, :, r0:r1], X["GYY"][:, :, r0:r1], np.ones(Y.NB), X["H1"])
     return t, state_lags(folds, X["Wst"]).T
 
 def prepare(D, Ys, groups):
@@ -282,7 +282,7 @@ def prepare(D, Ys, groups):
     _S = dict(m=Y.block_draws(), st={}, ybc={})
     for c in PAIR:
         GX, GY, GYY = stack_reps(Ys[c], D[c]["Lg"])
-        _S["st"][c] = dict(GX=GX, GY=GY, GYY=GYY, H1=D[c][""], Wst=D[c]["Wst"])
+        _S["st"][c] = dict(GX=GX, GY=GY, GYY=GYY, H1=D[c]["H1"], Wst=D[c]["Wst"])
         _S["ybc"][c] = {g: [yb_layout(GX, GY[:, :, a:min(hi, a + YB_CHUNK)], GYY[:, :, a:min(hi, a + YB_CHUNK)]) for a in range(lo, hi, YB_CHUNK)]
                         for g, lo, hi in groups}
     return len(Ys[PAIR[0]])
@@ -351,7 +351,7 @@ def check_fast(D, n_syn=2):
         Xs = [yb_layout(GX, GY[:, :, :1], GYY[:, :, :1]), yb_layout(GX, GY[:, :, 1:], GYY[:, :, 1:])]
         f2 = np.stack([np.concatenate([ridge_v(S) for S in yb_sums_multi(Xs, m[j])]) for j in (2, 3)])
         r2 = np.stack([lags_from_folds(pooled(GX, GY, GYY, m[j], one)) for j in (2, 3)])
-        folds = pooled(GX, GY, GYY, np.ones(Y.NB), D[c][""])
+        folds = pooled(GX, GY, GYY, np.ones(Y.NB), D[c]["H1"])
         sl = state_lags(folds, D[c]["Wst"])[:, 1]
         Fs, ls = layout_features(folds, 1); sr = B.lag_abs(B.ridge_fit(Fs, ls, D[c]["Wst"]))
         F0, l0 = B.ridge_features(B.gram_blocks(ys[1], D[c]["Lg"]))
@@ -361,7 +361,7 @@ def check_fast(D, n_syn=2):
                      yearblock_multi_vs_pooled=B.close(f2 + PLANT_SHIFT * (np.arange(f2.size) == 0).reshape(f2.shape), r2, TOL)[0],
                      state_lags_vs_ridge_fit=B.close(sl + PLANT_SHIFT * (np.arange(sl.size) == 0), sr, TOL)[0])
         out[c] = dict(**{k: dict(pass_=v[0], max_abs_diff=v[1]) for k, v in ok.items()}, layout_equal=ls == l0,
-                      state_features_maxreldev=float(np.max(np.abs(Fs - D[c][""].T @ F0)) / np.max(np.abs(D[c][""].T @ F0))),
+                      state_features_maxreldev=float(np.max(np.abs(Fs - D[c]["H1"].T @ F0)) / np.max(np.abs(D[c]["H1"].T @ F0))),
                       plants_refused={k: not v for k, v in plant.items()}, seconds=time.time() - t0)
         out[c]["pass_"] = bool(all(v[0] for v in ok.values()) and out[c]["layout_equal"] and out[c]["state_features_maxreldev"] <= 1e-12
                                and all(out[c]["plants_refused"].values()))
@@ -375,7 +375,7 @@ def selftest():
     lag = {}
     for c in PAIR:
         G = B.gram_blocks(D[c]["A"]["Yield"], D[c]["Lg"]); GX, GY, GYY = split(G)
-        lag[c] = state_lags(pooled(GX, GY[:, :, None], GYY[:, :, None], np.ones(Y.NB), D[c][""]), D[c]["Wst"])[:, 0]
+        lag[c] = state_lags(pooled(GX, GY[:, :, None], GYY[:, :, None], np.ones(Y.NB), D[c]["H1"]), D[c]["Wst"])[:, 0]
     d = lag["corn"] - lag["soybean"]; v = L["lag.corn_vs_soybean.l0_7.diff"]["value"]
     g_state = B.close([d[0]] + B.cib(d[1:]), [v["diff"]] + v["ci"], TOL)
     p_state = B.close([d[0] + PLANT_SHIFT] + B.cib(d[1:]), [v["diff"]] + v["ci"], TOL)
@@ -443,6 +443,7 @@ def run():
         for js in ch(N_FIRST, n_max):
             tasks += [("yb", g, js) for g in pair]
     B.log(f"replicates {R}, groups {groups}, tasks {len(tasks)}, deadline {minutes} min")
+    os.makedirs(CKPT_DIR, exist_ok=True)
     ckpt = os.path.join(CKPT_DIR, "lag_power_draws")
     yb, st, info = execute(tasks, groups, R, n_max, t_start + 60 * minutes, ckpt)
     out = dict(item="power of the year-block and state intervals for the corn-minus-soybean temporal-centre contrast",

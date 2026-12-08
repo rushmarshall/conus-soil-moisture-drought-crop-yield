@@ -1,5 +1,5 @@
 
-"""Values behind Figure S11: drought-year fields at each time scale.
+"""Values behind Figure S12: drought-year fields at each time scale.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))

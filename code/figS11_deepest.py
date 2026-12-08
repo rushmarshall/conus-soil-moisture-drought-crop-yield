@@ -1,5 +1,5 @@
 
-"""Values behind Figure S11: the deepest time scale of each drought year.
+"""Values behind Figure S12: the deepest time scale of each drought year.
 """
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
@@ -49,7 +49,7 @@ def main():
     F = np.load(io.BytesIO(raw))
     assert [str(c) for c in F["crops"]] == list(CROPS)
     wc = F["frac"].mean(1).astype(np.float64).reshape(len(CROPS), *dom.shape)
-    out = dict(rules="years the reference years of refyears.years; maps for those other than 2012, in calendar order.\n deepest per cell, the time scale (1, 3, 6 months) with the lowest August ESMI, over domain cells finite at all three;\n cell share as in (g) (figS11_values.row3, unweighted).\n cropland per crop (corn, soybean, winter wheat, cotton, sorghum), the same deepest time scale weighted by the crop's\n mean 1950-2021 cell fraction; share of the crop's weight over cells finite at all three; all four years.\n drought the same, with a fourth class 3 for cells where no time scale is below -1.0,\n the paper's drought threshold, so that no colour or share names a time scale where there is no deficit;\n shares over the same cells and weights, the four classes summing to 100; fields for all four years.\n control PC: the 2012 cell shares from this script equal the ledger keys aug2012.esmi.deepest_share.* (1e-9).\n The independent recompute is s3_row4_check.py, whose planted year must fail.",
+    out = dict(rules="years the reference years of refyears.years; maps for those other than 2012, in calendar order.\n deepest per cell, the time scale (1, 3, 6 months) with the lowest August ESMI, over domain cells finite at all three;\n cell share as in (g) (figS11_values.row3, unweighted).\n cropland per crop (corn, soybean, winter wheat, cotton, sorghum), the same deepest time scale weighted by the crop's\n mean 1950-2021 cell fraction; share of the crop's weight over cells finite at all three; all four years.\n drought the same, with a fourth class 3 for cells where no time scale is below -1.0,\n the paper's drought threshold, so that no colour or share names a time scale where there is no deficit;\n shares over the same cells and weights, the four classes summing to 100; fields for all four years.\n control PC: the 2012 cell shares from this script equal the ledger keys aug2012.esmi.deepest_share.* (1e-9).",
                years=years, mapped=[y for y in years if y != 2012],
                cropfrac=dict(path=CROPFRAC, sha256=want), cell={}, cropland={},
                drought_threshold=D10, cell_drought={}, cropland_drought={})
