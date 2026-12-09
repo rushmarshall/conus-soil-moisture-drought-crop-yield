@@ -30,6 +30,8 @@ SHA-256 of the published run; otherwise they are recomputed.
 
 Usage: python code/figure_data/derive_s11e_pooled_esmi.py [--workers N]   writes results/figure_S11/s11e_values.json
        and s11e_maps.npz; keys() builds the s11e.* values of data/printed_values.csv from results/figure_S11.
+       python code/figure_data/derive_s11e_pooled_esmi.py --prepare-raw
+       builds the study-box soil-water file from the annual ERA5-Land files fetched by acquire.py.
 """
 import os, sys, json, hashlib, time, argparse
 os.environ.setdefault("PYTHONDONTWRITEBYTECODE", "1")
@@ -40,7 +42,7 @@ import numpy as np
 
 CODE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, CODE)
-from paths import ROOT, WORK, RESULTS, PIN  # noqa: E402
+from paths import ROOT, SOURCE, WORK, RESULTS, PIN  # noqa: E402
 
 OUT = os.path.join(RESULTS, "figure_S11")
 RAW = os.path.join(WORK, "index", "raw_clip_swvl1_1950_2024.nc")
@@ -101,6 +103,58 @@ def _pool_chunk(args):
     import esmi_index as E
     X, windows, calm, base = args
     return {k: E.esmi(E.trailing(X, k), calm, base) for k in windows}
+
+
+def prepare_raw():
+    """Stage the 1950–2024 surface soil water consumed by the pooled baseline."""
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+
+    import netCDF4
+    from county_panel import LAT, LON
+    from esmi_index import read_source
+
+    destination = Path(RAW)
+    if destination.exists():
+        raise FileExistsError(destination)
+    source = Path(SOURCE) / "era5_land_soil_water"
+    years = range(Y0, Y0 + NT // 12)
+    months = [(year, month) for year in years for month in range(1, 13)]
+    files = [source / f"era5_land_soil_water_{year}.nc" for year in years]
+    missing = [path.name for path in files if not path.is_file()]
+    if missing:
+        raise FileNotFoundError(f"Missing ERA5-Land inputs in {source}: {', '.join(missing)}")
+    box = dict(lat=(LAT[-1] - 1e-5, LAT[0] + 1e-5), lon=(LON[0] - 1e-5, LON[-1] + 1e-5))
+    dates, latitudes, longitudes, (water,) = read_source(files, ["swvl1"], box)
+    if water.shape != (NT, NLAT, NLON):
+        raise ValueError(f"Expected a {(NT, NLAT, NLON)} study-box cube, found {water.shape}")
+    if np.allclose(latitudes, LAT[::-1], rtol=0, atol=1e-5):
+        latitudes, water = latitudes[::-1], water[:, ::-1, :]
+    if (dates != months or not np.allclose(latitudes, LAT, rtol=0, atol=1e-5)
+            or not np.allclose(longitudes, LON, rtol=0, atol=1e-5)):
+        raise ValueError("ERA5-Land inputs must provide every study-box cell and month from 1950 to 2024")
+
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=destination.parent) as temporary:
+        path = Path(temporary) / destination.name
+        with netCDF4.Dataset(path, "w") as dataset:
+            for name, values, dtype, units in (
+                ("time", np.arange(NT), "i4", "months since 1950-01-01"),
+                ("lat", LAT, "f8", "degrees_north"),
+                ("lon", LON, "f8", "degrees_east"),
+            ):
+                dataset.createDimension(name, len(values))
+                coordinate = dataset.createVariable(name, dtype, (name,))
+                coordinate[:] = values
+                coordinate.units = units
+            moisture = dataset.createVariable("swvl1", "f4", ("time", "lat", "lon"),
+                                              zlib=True, complevel=1, fill_value=np.float32(np.nan))
+            moisture[:] = water
+            moisture.units = "m3 m-3"
+            dataset.source = "ERA5-Land monthly averaged reanalysis, 0–7 cm volumetric soil water"
+            dataset.author = "Sebastian R.O. Marshall"
+        os.link(path, destination)
+    print(f"Prepared {destination} (SHA-256 {sha(destination)})", flush=True)
 
 
 def pooled_index(dom, workers):
@@ -453,4 +507,9 @@ def keys(v=None):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--workers", type=int, default=14)
-    main(ap.parse_args())
+    ap.add_argument("--prepare-raw", action="store_true", help="prepare the study-box soil water from annual inputs")
+    args = ap.parse_args()
+    if args.prepare_raw:
+        prepare_raw()
+    else:
+        main(args)
