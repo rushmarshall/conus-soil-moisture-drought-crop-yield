@@ -1,0 +1,31 @@
+{
+ "crop": "corn",
+ "part": "p1979_2021",
+ "ch1_work": "/private/tmp/claude-501/-Users-sebastianmarshall-Desktop-Research-Papers/b4eedd67-95ab-492b-86b5-4bfc4526c3b7/scratchpad/ch1_work",
+ "min_years": {
+  "p1979_2021": 24
+ },
+ "n_counties_crop": 2099,
+ "gain": {
+  "p1979_2021": {
+   "mean": -0.049803283590538754,
+   "ci": [
+    -0.0700020783842701,
+    -0.02954702230161252
+   ],
+   "n": 1936,
+   "n_states": 40,
+   "no_floor": {
+    "mean": -0.24072842039793418,
+    "ci": [
+     -0.6768849916710802,
+     -0.029715528451837576
+    ],
+    "n": 2099,
+    "n_states": 40
+   },
+   "joint_years_median": 41.0
+  }
+ },
+ "lag": {}
+}

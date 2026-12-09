@@ -74,6 +74,10 @@ conda env create -f environment.yml
 conda activate ch1-soil-moisture-yield
 ```
 
+## Checking the archived results
+
+Run `python code/check_archived_values.py` after creating the environment. The command uses the archived result files in `data/check_inputs/` and the three corresponding JSON files in `data/results/` to check 5,582 registered values across 47 analysis steps. It also reports five calculated quantities without a row in the registered table. The check runs in a temporary directory and requires no data downloads. For a separate analysis run, `python code/figS5_layer_strength.py run` recomputes the Supplementary Figure S5 layer contrasts from the distributed county correlation and aridity tables. `python code/check_values.py --steps figS5_layer_strength --require-all` compares its 723 output values with the registered values. The steps below describe reconstruction from the provider datasets.
+
 Two environment variables set the folders (`code/paths.py`): `CH1_SOURCE` holds the source datasets and the ESMI files computed from them, and `CH1_WORK` the intermediate products. Results are written to `results/` beside the code. Each step compares its inputs with the SHA-256 checksums recorded in the published run and reports the comparison; with `CH1_PINS=strict` a differing input stops the step instead, a setting that suits a rerun from the files of the published run but not one from new downloads. Every step reads the ESMI files by coordinate over the study box.
 
 ## Data sources

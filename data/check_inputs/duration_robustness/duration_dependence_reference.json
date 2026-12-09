@@ -1,0 +1,175 @@
+{
+ "item": "SV-R2-210: dependence-preserving references for the gain calibration (real crops), stage main",
+ "inputs_sha256": {
+  "county_panel_r2.parquet": "91cbca01bb875257e16cf1390ff981e5aa7c8929d2def990f4f0395a37d2becd",
+  "county_index_monthly_r2.parquet": "ccacb7c4d3023654b9794b3164860fd8ab63dfa0b17efda51bdda9a432e3c8b4"
+ },
+ "gates": {
+  "corn.exch": {
+   "pass_": true,
+   "max_abs_diff": 4.5102810375396984e-17
+  },
+  "soybean.exch": {
+   "pass_": true,
+   "max_abs_diff": 1.3877787807814457e-17
+  },
+  "plant_identity_shift_refused": {
+   "pass_": true,
+   "max_abs_diff": 3.3306690738754696e-16
+  }
+ },
+ "unit_checks": {
+  "draw_perm": "pass",
+  "ar_synth_phi0.0": {
+   "variance": 0.9998862845644118,
+   "pooled_lag1": -0.0006426556933207181
+  },
+  "ar_synth_phi0.5": {
+   "variance": 0.9994739305817714,
+   "pooled_lag1": 0.49983488756043337
+  },
+  "ar_synth_phi-0.4": {
+   "variance": 1.0004986152069315,
+   "pooled_lag1": -0.400782484611657
+  }
+ },
+ "crops": {
+  "corn": {
+   "exch": {
+    "mean": -0.030604336117106747,
+    "ci": [
+     -0.04623048296121496,
+     -0.015981639137315626
+    ],
+    "n": 2099,
+    "side": "loss",
+    "yearblock_ci": [
+     -0.05325044068649078,
+     -0.0024211241510858415
+    ],
+    "yearblock_side": "loss",
+    "raw_gain_mean": 0.004159569066250278,
+    "null_cost_mean": 0.034763905183357036
+   },
+   "shift": {
+    "mean": -0.03113075939051034,
+    "ci": [
+     -0.04701089163070434,
+     -0.01658651024479509
+    ],
+    "n": 2099,
+    "side": "loss",
+    "yearblock_ci": [
+     -0.05553301911668388,
+     -0.003084036277540567
+    ],
+    "yearblock_side": "loss",
+    "raw_gain_mean": 0.004159569066250278,
+    "null_cost_mean": 0.03529032845676062,
+    "minus_exch": {
+     "mean": -0.0005264232734035937,
+     "ci": [
+      -0.001735005466920261,
+      0.0004887964842495334
+     ],
+     "n": 2099,
+     "side": "spans",
+     "yearblock_ci": [
+      -0.004370861990694618,
+      0.0008129190688406018
+     ]
+    },
+    "counties_d_zero": 0
+   }
+  },
+  "soybean": {
+   "exch": {
+    "mean": -0.044220016481835885,
+    "ci": [
+     -0.05966387697349034,
+     -0.02919104602267704
+    ],
+    "n": 1491,
+    "side": "loss",
+    "yearblock_ci": [
+     -0.07893115420851342,
+     -0.004624995444469579
+    ],
+    "yearblock_side": "loss",
+    "raw_gain_mean": -0.009202380034261432,
+    "null_cost_mean": 0.035017636447574454
+   },
+   "shift": {
+    "mean": -0.043839702577503116,
+    "ci": [
+     -0.058920731563987146,
+     -0.028706102191096476
+    ],
+    "n": 1491,
+    "side": "loss",
+    "yearblock_ci": [
+     -0.08005508213560555,
+     -0.003489225975914991
+    ],
+    "yearblock_side": "loss",
+    "raw_gain_mean": -0.009202380034261432,
+    "null_cost_mean": 0.034637322543241686,
+    "minus_exch": {
+     "mean": 0.0003803139043327726,
+     "ci": [
+      -0.0007497832855603662,
+      0.001441300808414376
+     ],
+     "n": 1491,
+     "side": "spans",
+     "yearblock_ci": [
+      -0.0027054720786576147,
+      0.0023062498134088826
+     ]
+    },
+    "counties_d_zero": 0
+   }
+  }
+ },
+ "finite_years": {
+  "corn": {
+   "min": 40,
+   "median": 66.0,
+   "n_lt_10": 0,
+   "n_le_5": 0,
+   "counties": 2099
+  },
+  "soybean": {
+   "min": 40,
+   "median": 68.0,
+   "n_lt_10": 0,
+   "n_le_5": 0,
+   "counties": 1491
+  }
+ },
+ "frozen": {
+  "dep_seed": 20262389,
+  "min_shift": 5,
+  "n_perm": 200,
+  "stage": "main",
+  "crops": [
+   "corn",
+   "soybean"
+  ],
+  "refs": [
+   "exch",
+   "shift"
+  ]
+ },
+ "seconds": {
+  "total": 7.5726189613342285,
+  "per_job": {
+   "corn/exch/200": 118.64775395393372,
+   "corn/shift/200": 134.06915998458862,
+   "soybean/exch/200": 84.3787899017334,
+   "soybean/shift/200": 85.62080192565918,
+   "corn/shift0/2": 4.154839992523193
+  },
+  "workers": 3
+ }
+}

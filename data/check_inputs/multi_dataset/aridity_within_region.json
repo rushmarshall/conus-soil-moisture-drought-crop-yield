@@ -1,0 +1,411 @@
+{
+ "crop": "winter_wheat",
+ "design": "SV-LP-003: aridity within producing region for the winter wheat county moisture-yield association.\n\nSebastian R.O. Marshall. Pinned interpreter /opt/anaconda3/envs/myenv/bin/python3, run with -B.\nThe aridity classes and the five producing regions split the winter wheat counties alike (the arid counties sit in the Great\nPlains and the West), so the stratum means of H332 (stats.json, h332_integrative.py) do not say whether r follows aridity or\nregion. Here the county r is regressed on the UNEP aridity index (mean annual P / PET, 1991-2020, gridMET;\n10_Reproducibility/data/inputs/county_aridity_class.csv, column aridity_index) with region fixed effects (one intercept per\nregion, h332_integrative.REGIONS, region of B4/region_membership.csv), and without them (one intercept) for comparison.\nPoint values: unweighted OLS across counties. Interval: 95% percentile interval over the 2,000 joint state-bootstrap draws of\nbuild_stats.state_draws (seed 20261116, states drawn from the union over the five crops' county sets, as stage_stats does);\neach draw refits by weighted least squares with the multiplicity of each county's state as its weight (a state drawn k times\nenters k times); a region with no county in a draw drops its intercept for that draw. Variance shares: R2 of plain OLS of r on\nthe region intercepts alone, on the aridity index alone (with one intercept), and on both.\nArms:\n  h332  1980-2014 common sample of H332 (ERA5-Land ESMI 0-7 cm, 3-month, evaluation month; per_county.csv.gz, 1,514 counties)\n  full  1950-2021 county r of record (10_Reproducibility/data/results/county_correlations.csv, esmi_swvl1_m03, eval; region of\n        region_by_county.csv)\nAridity spread rule (fixed before any slope was read): a region has too little aridity spread for a slope of its own when\nthe 5th to 95th percentile range of its counties' aridity index lies inside one aridity class (classes split at 0.50 and\n0.65, h332_integrative.ARID_BOUNDS). Each region's share of the within-region aridity sum of squares says how much of the\nfixed-effects slope it carries.\nGates (selftest, rerun by run): the published H332 means and intervals of arid_semiarid and gt_plains, the published 1950-2021\ncross-county mean r and interval and the gt_plains and west region means reproduce within 1e-9; a value moved by 1e-6 is\nrefused; the aridity file equals the index h332_integrative reads; the estimator equals np.polyfit (pooled) and the\nwithin-region demeaned slope (fixed effects) at unit weights. Plants: r built from region means only gives a fixed-effects\ninterval that spans zero (and a pooled interval that does not); r built from aridity alone (0.5 per unit index) gives back\n0.5 with an interval that excludes zero.\n",
+ "gates": {
+  "h332.arid_semiarid.mean": {
+   "pass_": true,
+   "got": 0.40621017281436445,
+   "published": 0.40621017281436445
+  },
+  "h332.arid_semiarid.ci": {
+   "pass_": true,
+   "got": [
+    0.2993773578199929,
+    0.4864689459080276
+   ],
+   "published": [
+    0.2993773578199929,
+    0.4864689459080276
+   ]
+  },
+  "h332.gt_plains.mean": {
+   "pass_": true,
+   "got": 0.2626278286546975,
+   "published": 0.2626278286546975
+  },
+  "h332.gt_plains.ci": {
+   "pass_": true,
+   "got": [
+    0.2167899570771466,
+    0.31892883918688153
+   ],
+   "published": [
+    0.21678995707714657,
+    0.3189288391868816
+   ]
+  },
+  "full.mean_r": {
+   "pass_": true,
+   "got": 0.010372413117023542,
+   "published": 0.0103724131170235
+  },
+  "full.mean_r_ci": {
+   "pass_": true,
+   "got": [
+    -0.07311077246527982,
+    0.09507305460941373
+   ],
+   "published": [
+    -0.0731107724652798,
+    0.0950730546094137
+   ]
+  },
+  "full.region.gt_plains.mean_r": {
+   "pass_": true,
+   "got": 0.21321666226191693,
+   "published": 0.21321666226191693
+  },
+  "full.region.west.mean_r": {
+   "pass_": true,
+   "got": 0.27267233551139436,
+   "published": 0.27267233551139436
+  },
+  "aridity_file_equals_h332": {
+   "pass_": true
+  },
+  "estimator_pooled_polyfit": {
+   "pass_": true
+  },
+  "estimator_fe_demeaned": {
+   "pass_": true
+  }
+ },
+ "moved_value_refused": {
+  "h332.arid_semiarid.mean": true,
+  "h332.gt_plains.mean": true,
+  "full.mean_r": true
+ },
+ "plants": {
+  "region_means_only": {
+   "slope": 5.551115123125783e-17,
+   "ci": [
+    -4.0245584642661925e-16,
+    4.163336342344337e-16
+   ],
+   "excludes_zero": false,
+   "slope_pooled": -0.5493514682040082,
+   "ci_pooled": [
+    -0.6618515858819247,
+    -0.4120895970939841
+   ],
+   "pooled_excludes_zero": true,
+   "max_abs_draw_minus_planted": null,
+   "refused": true,
+   "pass_": true
+  },
+  "aridity_only": {
+   "slope": 0.4999999999999999,
+   "ci": [
+    0.49999999999999944,
+    0.5000000000000007
+   ],
+   "excludes_zero": true,
+   "slope_pooled": 0.4999999999999996,
+   "ci_pooled": [
+    0.4999999999999996,
+    0.5000000000000003
+   ],
+   "pooled_excludes_zero": true,
+   "max_abs_draw_minus_planted": 1.5543122344752192e-15,
+   "pass_": true
+  }
+ },
+ "arms": {
+  "h332": {
+   "n": 1514,
+   "n_states": 37,
+   "slope": -0.5947146640509308,
+   "ci": [
+    -1.0050416944151124,
+    -0.35263403704799096
+   ],
+   "nan_draws": 0,
+   "draws_with_region_absent": 15,
+   "slope_pooled": -0.7515656324408024,
+   "ci_pooled": [
+    -0.9308856184165232,
+    -0.5613544062807616
+   ],
+   "nan_draws_pooled": 0,
+   "r2_region": 0.40219508788391145,
+   "r2_aridity": 0.4626839813080562,
+   "r2_both": 0.500702942084833,
+   "mean_r": 0.02857660036663372,
+   "regions": {
+    "corn_belt": {
+     "n": 409,
+     "n_states": 7,
+     "ai_min": 0.6654389587540247,
+     "ai_max": 1.1892022516370626,
+     "ai_sd": 0.07703547399529141,
+     "ai_p05_p95": [
+      0.8526538420322683,
+      1.0809098208619505
+     ],
+     "classes": {
+      "arid_semiarid": 0,
+      "dry_subhumid": 0,
+      "humid": 409
+     },
+     "enough_spread": false,
+     "ss_share": 0.05361159215634086,
+     "mean_r": -0.1866176683906491,
+     "slope": 0.11127098733361016,
+     "ci": [
+      -0.9917597978488586,
+      0.8105189328373787
+     ],
+     "nan_draws": 1
+    },
+    "delta_se": {
+     "n": 393,
+     "n_states": 11,
+     "ai_min": 0.8129234843004836,
+     "ai_max": 1.460500013853634,
+     "ai_sd": 0.11438064089098976,
+     "ai_p05_p95": [
+      0.8392230607893202,
+      1.1988982048352972
+     ],
+     "classes": {
+      "arid_semiarid": 0,
+      "dry_subhumid": 0,
+      "humid": 393
+     },
+     "enough_spread": false,
+     "ss_share": 0.11355549168214622,
+     "mean_r": -0.0793118424493754,
+     "slope": -0.4333276356625429,
+     "ci": [
+      -1.4904388636819768,
+      0.5069378621321841
+     ],
+     "nan_draws": 0
+    },
+    "eastern": {
+     "n": 68,
+     "n_states": 5,
+     "ai_min": 0.9541389402818664,
+     "ai_max": 1.46709710028935,
+     "ai_sd": 0.10157662906609627,
+     "ai_p05_p95": [
+      0.9728609026709937,
+      1.2990610167262346
+     ],
+     "classes": {
+      "arid_semiarid": 0,
+      "dry_subhumid": 0,
+      "humid": 68
+     },
+     "enough_spread": false,
+     "ss_share": 0.01530662416810097,
+     "mean_r": -0.2750482245727352,
+     "slope": 0.2852482504999613,
+     "ci": [
+      -1.0605855064907042,
+      1.189529690575109
+     ],
+     "nan_draws": 36
+    },
+    "gt_plains": {
+     "n": 446,
+     "n_states": 6,
+     "ai_min": 0.2169726413894638,
+     "ai_max": 1.0141737748979374,
+     "ai_sd": 0.16905470074712192,
+     "ai_p05_p95": [
+      0.27217053142248926,
+      0.8238466856285507
+     ],
+     "classes": {
+      "arid_semiarid": 221,
+      "dry_subhumid": 129,
+      "humid": 96
+     },
+     "enough_spread": true,
+     "ss_share": 0.2815992782509518,
+     "mean_r": 0.2626278286546975,
+     "slope": -1.2421344754283938,
+     "ci": [
+      -2.0092664430722835,
+      -0.8488131129250601
+     ],
+     "nan_draws": 4
+    },
+    "west": {
+     "n": 198,
+     "n_states": 8,
+     "ai_min": 0.0400769540352347,
+     "ai_max": 2.032083960112229,
+     "ai_sd": 0.35051870560809906,
+     "ai_p05_p95": [
+      0.21253458493386912,
+      1.2605352929524993
+     ],
+     "classes": {
+      "arid_semiarid": 147,
+      "dry_subhumid": 20,
+      "humid": 31
+     },
+     "enough_spread": true,
+     "ss_share": 0.5359270137424602,
+     "mean_r": 0.26430515707279983,
+     "slope": -0.3844840002940065,
+     "ci": [
+      -0.5038617323254801,
+      -0.19383630072774263
+     ],
+     "nan_draws": 0
+    }
+   }
+  },
+  "full": {
+   "n": 1772,
+   "n_states": 37,
+   "slope": -0.5402784121349415,
+   "ci": [
+    -0.9025022429739789,
+    -0.308388382677169
+   ],
+   "nan_draws": 0,
+   "draws_with_region_absent": 15,
+   "slope_pooled": -0.6632007566016339,
+   "ci_pooled": [
+    -0.815951428418999,
+    -0.509992018086972
+   ],
+   "nan_draws_pooled": 0,
+   "r2_region": 0.42434411875305933,
+   "r2_aridity": 0.4626346940885503,
+   "r2_both": 0.5295799313970027,
+   "mean_r": 0.010372413117023542,
+   "regions": {
+    "corn_belt": {
+     "n": 476,
+     "n_states": 7,
+     "ai_min": 0.6654389587540247,
+     "ai_max": 1.2064034656834233,
+     "ai_sd": 0.07840384676655708,
+     "ai_p05_p95": [
+      0.8507856730023057,
+      1.0947790336723404
+     ],
+     "classes": {
+      "arid_semiarid": 0,
+      "dry_subhumid": 0,
+      "humid": 476
+     },
+     "enough_spread": false,
+     "ss_share": 0.05604905427264499,
+     "mean_r": -0.19580239022433987,
+     "slope": 0.011334550731382254,
+     "ci": [
+      -0.6555075359427581,
+      0.6295995679454689
+     ],
+     "nan_draws": 0
+    },
+    "delta_se": {
+     "n": 510,
+     "n_states": 11,
+     "ai_min": 0.8129234843004836,
+     "ai_max": 1.4705259811948677,
+     "ai_sd": 0.11848333578213535,
+     "ai_p05_p95": [
+      0.8429090927049063,
+      1.2212766327367721
+     ],
+     "classes": {
+      "arid_semiarid": 0,
+      "dry_subhumid": 0,
+      "humid": 510
+     },
+     "enough_spread": false,
+     "ss_share": 0.13716151233709165,
+     "mean_r": -0.055099975796176766,
+     "slope": -0.4988296644429792,
+     "ci": [
+      -1.330246517435774,
+      -0.00677783846648048
+     ],
+     "nan_draws": 0
+    },
+    "eastern": {
+     "n": 101,
+     "n_states": 5,
+     "ai_min": 0.8893642217777906,
+     "ai_max": 1.46709710028935,
+     "ai_sd": 0.10194581241440225,
+     "ai_p05_p95": [
+      0.95455810640494,
+      1.2222750525883528
+     ],
+     "classes": {
+      "arid_semiarid": 0,
+      "dry_subhumid": 0,
+      "humid": 101
+     },
+     "enough_spread": false,
+     "ss_share": 0.019949807952797275,
+     "mean_r": -0.1978804096766515,
+     "slope": 0.0796138519720558,
+     "ci": [
+      -2.0814998583800555,
+      0.6013323645381289
+     ],
+     "nan_draws": 11
+    },
+    "gt_plains": {
+     "n": 456,
+     "n_states": 6,
+     "ai_min": 0.2169726413894638,
+     "ai_max": 1.0141737748979374,
+     "ai_sd": 0.16855752491266374,
+     "ai_p05_p95": [
+      0.27290152607753965,
+      0.8225840503973755
+     ],
+     "classes": {
+      "arid_semiarid": 222,
+      "dry_subhumid": 132,
+      "humid": 102
+     },
+     "enough_spread": true,
+     "ss_share": 0.24814619752055206,
+     "mean_r": 0.21321666226191693,
+     "slope": -1.2784307137182351,
+     "ci": [
+      -1.7320831635768992,
+      -0.9848791605888899
+     ],
+     "nan_draws": 4
+    },
+    "west": {
+     "n": 229,
+     "n_states": 8,
+     "ai_min": 0.0400769540352347,
+     "ai_max": 2.032083960112229,
+     "ai_sd": 0.3508354310903156,
+     "ai_p05_p95": [
+      0.21523178755164565,
+      1.2634207215751179
+     ],
+     "classes": {
+      "arid_semiarid": 162,
+      "dry_subhumid": 26,
+      "humid": 41
+     },
+     "enough_spread": true,
+     "ss_share": 0.5386934279169141,
+     "mean_r": 0.27267233551139436,
+     "slope": -0.2911563875421705,
+     "ci": [
+      -0.40329634188208613,
+      -0.05087307284882277
+     ],
+     "nan_draws": 0
+    }
+   }
+  }
+ }
+}

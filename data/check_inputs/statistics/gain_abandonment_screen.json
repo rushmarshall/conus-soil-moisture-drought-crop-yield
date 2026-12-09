@@ -1,0 +1,330 @@
+{
+ "item": "six-month gain under the abandonment screen",
+ "nass_extract": "/Users/sebastianmarshall/Desktop/Research/Papers/Chapter1_CONUS_Crop/SUBMISSION_R2/09_Figures/supplementary/Fig_S8_sensitivities/data/ext/abandonment_nass_extract.tsv.gz",
+ "nass_extract_sha256": "ce5e63e25f6170bda83fb451956886f1bcba699103c81bf3b4960b4b49abf34d",
+ "gain_strata_sha256": "8d05827504ff41858f6e0a2961549274bf7d423c25507a015b71b336b0b53230",
+ "screen": {
+  "threshold": 0.25,
+  "admissible": [
+   -0.05,
+   1.0
+  ]
+ },
+ "draws": {
+  "n": 2000,
+  "seed": 20261116
+ },
+ "selftest": {
+  "screen_gate": {
+   "winter_wheat": {
+    "max_abs_dev": 1.0408340855860843e-17,
+    "pass_": true
+   },
+   "sorghum": {
+    "max_abs_dev": 0.0,
+    "pass_": true
+   }
+  },
+  "record_gates": {
+   "winter_wheat": {
+    "record_max_abs_dev": 0.0,
+    "record_pass": true,
+    "screen_none_inputs_equal_record": true,
+    "screen_none_removed": 0,
+    "perturbed_1e9_every_county_refused": true
+   },
+   "sorghum": {
+    "record_max_abs_dev": 0.0,
+    "record_pass": true,
+    "screen_none_inputs_equal_record": true,
+    "screen_none_removed": 0,
+    "perturbed_1e9_every_county_refused": true
+   }
+  },
+  "pass_": true
+ },
+ "crops": {
+  "winter_wheat": {
+   "record": {
+    "mean": 0.020434892878525387,
+    "ci": [
+     0.007280537216395669,
+     0.03409660576415787
+    ],
+    "n": 1772
+   },
+   "screened": {
+    "mean": -0.0031097722945396663,
+    "ci": [
+     -0.04009462502603408,
+     0.02385090940970724
+    ],
+    "n": 1676
+   },
+   "screened_minus_record": {
+    "mean": -0.024572059608399886,
+    "ci": [
+     -0.058163822738525744,
+     -0.0026527647702099333
+    ],
+    "n": 1676
+   },
+   "record_on_screened_counties": {
+    "mean": 0.02146228731386022,
+    "ci": [
+     0.007875547626422456,
+     0.035236563981843806
+    ],
+    "n": 1676
+   },
+   "counties_lost": 96,
+   "county_years": 103481,
+   "county_years_screened": 21694,
+   "screened_share_of_yield_years": 20.964234980334552,
+   "screened_minus_record_median": -0.003200261667131943,
+   "screened_median": 0.01314919941049998,
+   "record_median": 0.017377916170882267,
+   "county_share_screened_quartiles": [
+    0.046153846153846156,
+    0.125,
+    0.31716995741385984
+   ],
+   "by_screened_share": {
+    "share_le_0p10": {
+     "mean": -0.0002434697332190777,
+     "ci": [
+      -0.006727240648605497,
+      0.006063985621389148
+     ],
+     "n": 784,
+     "n_states": 32
+    },
+    "share_gt_0p25": {
+     "mean": -0.07591182158642687,
+     "ci": [
+      -0.16249613623508724,
+      0.0014647188535408524
+     ],
+     "n": 450,
+     "n_states": 30
+    }
+   },
+   "aridity": {
+    "arid_semiarid": {
+     "record": {
+      "mean": 0.06252154307395201,
+      "ci": [
+       0.036833616266100155,
+       0.09229590933307433
+      ],
+      "n": 384,
+      "n_states": 14,
+      "resolved": true
+     },
+     "screened": {
+      "mean": -0.06305091534121662,
+      "ci": [
+       -0.2442537719219954,
+       0.04128265715807875
+      ],
+      "n": 324,
+      "n_states": 14,
+      "resolved": true
+     }
+    },
+    "dry_subhumid": {
+     "record": {
+      "mean": -0.015034605425316013,
+      "ci": [
+       -0.039601136364578286,
+       0.011077230038998806
+      ],
+      "n": 158,
+      "n_states": 12,
+      "resolved": true
+     },
+     "screened": {
+      "mean": -0.014771826148626816,
+      "ci": [
+       -0.10360060782191548,
+       0.027889716723846172
+      ],
+      "n": 150,
+      "n_states": 12,
+      "resolved": true
+     }
+    },
+    "humid": {
+     "record": {
+      "mean": 0.01185189048581248,
+      "ci": [
+       -0.002944813241834707,
+       0.026911259693553954
+      ],
+      "n": 1230,
+      "n_states": 33,
+      "resolved": true
+     },
+     "screened": {
+      "mean": 0.014502738874542202,
+      "ci": [
+       -0.0023901292480097034,
+       0.03147406009833125
+      ],
+      "n": 1202,
+      "n_states": 33,
+      "resolved": true
+     }
+    },
+    "arid_semiarid_minus_humid_screened": {
+     "diff": -0.07755365421575883,
+     "ci": [
+      -0.2612368955999547,
+      0.029681537190991
+     ]
+    }
+   }
+  },
+  "sorghum": {
+   "record": {
+    "mean": -0.0030102909538639324,
+    "ci": [
+     -0.019688111786421967,
+     0.013940245893456703
+    ],
+    "n": 490
+   },
+   "screened": {
+    "mean": 0.08416310134026858,
+    "ci": [
+     -0.029522704546232757,
+     0.33290308025962856
+    ],
+    "n": 453
+   },
+   "screened_minus_record": {
+    "mean": 0.0878177086895603,
+    "ci": [
+     -0.02774858983315523,
+     0.3427956151240764
+    ],
+    "n": 453
+   },
+   "record_on_screened_counties": {
+    "mean": -0.0036546073492917165,
+    "ci": [
+     -0.020923106771426205,
+     0.014456719342175833
+    ],
+    "n": 453
+   },
+   "counties_lost": 37,
+   "county_years": 26482,
+   "county_years_screened": 7675,
+   "screened_share_of_yield_years": 28.98195000377615,
+   "screened_minus_record_median": -0.001649779239235788,
+   "screened_median": -0.010713603460903227,
+   "record_median": -0.007037330411384702,
+   "county_share_screened_quartiles": [
+    0.0625,
+    0.18795289855072464,
+    0.5116279069767442
+   ],
+   "by_screened_share": {
+    "share_le_0p10": {
+     "mean": -0.00516642496133471,
+     "ci": [
+      -0.018291726181346984,
+      0.010797668366812273
+     ],
+     "n": 172,
+     "n_states": 7
+    },
+    "share_gt_0p25": {
+     "mean": 0.24483098496483785,
+     "ci": [
+      -0.07927150502166097,
+      0.6025395765569597
+     ],
+     "n": 171,
+     "n_states": 9
+    }
+   },
+   "aridity": {
+    "arid_semiarid": {
+     "record": {
+      "mean": 0.030966548792935422,
+      "ci": [
+       0.003332123907315444,
+       0.06467312451726809
+      ],
+      "n": 199,
+      "n_states": 7,
+      "resolved": true
+     },
+     "screened": {
+      "mean": 0.03227983332248443,
+      "ci": [
+       -0.0718001815075488,
+       0.19409953074622638
+      ],
+      "n": 178,
+      "n_states": 7,
+      "resolved": true
+     }
+    },
+    "dry_subhumid": {
+     "record": {
+      "mean": -0.015851202517750865,
+      "ci": [
+       -0.05108009635853143,
+       0.021004754154879443
+      ],
+      "n": 118,
+      "n_states": 5,
+      "resolved": true
+     },
+     "screened": {
+      "mean": 0.35681337870688806,
+      "ci": [
+       -0.06798768837266171,
+       1.8360468226954585
+      ],
+      "n": 107,
+      "n_states": 5,
+      "resolved": true
+     }
+    },
+    "humid": {
+     "record": {
+      "mean": -0.0333349357230802,
+      "ci": [
+       -0.04498948734323805,
+       -0.007703239406291067
+      ],
+      "n": 173,
+      "n_states": 8,
+      "resolved": true
+     },
+     "screened": {
+      "mean": -0.03451760086843799,
+      "ci": [
+       -0.054343022305521786,
+       0.007569299118558637
+      ],
+      "n": 168,
+      "n_states": 8,
+      "resolved": true
+     }
+    },
+    "arid_semiarid_minus_humid_screened": {
+     "diff": 0.06679743419092242,
+     "ci": [
+      -0.04640800444859225,
+      0.21914732694576106
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,2401 @@
+{
+ "selftest": {
+  "rows_reproduced": 101,
+  "rows": 101,
+  "all_reproduced": true,
+  "controls": {
+   "null_p_zero_is_1": true,
+   "shift_moves_intervals_by_0p1": true,
+   "shift_resolved_above_zero": true,
+   "perturbed_1e9_refused": true,
+   "pass_": true
+  },
+  "pass_": true
+ },
+ "rows_cache_gate": true,
+ "gain_strata_sha256": "8d05827504ff41858f6e0a2961549274bf7d423c25507a015b71b336b0b53230",
+ "wild": {
+  "webb_draws": 9999,
+  "seed": 20261204,
+  "rademacher": "all 2^G vectors when G <= 16",
+  "statistic": "WCR, CR1 t, test inversion at 5%"
+ },
+ "crops": {
+  "corn": {
+   "reference": {
+    "mean": -0.030604336117106747,
+    "ci_state_bootstrap": [
+     -0.04623048296121496,
+     -0.015981639137315626
+    ],
+    "n_counties": 2099,
+    "n_states": 40,
+    "kish_states": 27.049201564332243,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero"
+   },
+   "at_maturity": {
+    "n_counties": 2099,
+    "n_states": 40,
+    "kish_states": 27.049201564332243,
+    "weighted": false,
+    "counts_only": true
+   },
+   "d15": {
+    "n_counties": 2099,
+    "n_states": 40,
+    "kish_states": 27.049201564332243,
+    "weighted": false,
+    "counts_only": true
+   },
+   "d45": {
+    "n_counties": 2099,
+    "n_states": 40,
+    "kish_states": 27.049201564332243,
+    "weighted": false,
+    "counts_only": true
+   },
+   "d60": {
+    "n_counties": 2099,
+    "n_states": 40,
+    "kish_states": 27.049201564332243,
+    "weighted": false,
+    "counts_only": true
+   },
+   "weighted": {
+    "mean": -0.022659646639676817,
+    "ci_state_bootstrap": [
+     -0.04123131681800809,
+     -0.008102972644120802
+    ],
+    "n_counties": 2099,
+    "n_states": 40,
+    "kish_states": 12.675057363500569,
+    "weighted": true,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.04383715691702944,
+      -0.004370153799814499
+     ],
+     "p_zero": 0.010801080108010801
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.04429773318029226,
+      -0.004198696844018371
+     ],
+     "p_zero": 0.0107010701070107,
+     "enumerated": false
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.04149357329545589,
+      -0.0038257199838977463
+     ],
+     "se": 0.009311322095338609,
+     "df": 39
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "m3_best3": {
+    "n_counties": 2099,
+    "n_states": 40,
+    "kish_states": 27.049201564332243,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp6_removed": {
+    "n_counties": 2095,
+    "n_states": 40,
+    "kish_states": 27.060508160031567,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp6_kept_same_years": {
+    "n_counties": 2095,
+    "n_states": 40,
+    "kish_states": 27.060508160031567,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp6_removed_minus_kept": {
+    "n_counties": 2095,
+    "n_states": 40,
+    "kish_states": 27.060508160031567,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp3_removed": {
+    "n_counties": 2095,
+    "n_states": 40,
+    "kish_states": 27.060508160031567,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp3_kept_same_years": {
+    "n_counties": 2095,
+    "n_states": 40,
+    "kish_states": 27.060508160031567,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp3_removed_minus_kept": {
+    "n_counties": 2095,
+    "n_states": 40,
+    "kish_states": 27.060508160031567,
+    "weighted": false,
+    "counts_only": true
+   },
+   "spi6": {
+    "n_counties": 2095,
+    "n_states": 40,
+    "kish_states": 27.060508160031567,
+    "weighted": false,
+    "counts_only": true
+   },
+   "spi_minus_esmi": {
+    "n_counties": 2095,
+    "n_states": 40,
+    "kish_states": 27.060508160031567,
+    "weighted": false,
+    "counts_only": true
+   },
+   "county_set": {
+    "n_states": 40,
+    "kish_states_counties": 27.049201564332243,
+    "kish_states_area": 12.675057363500574
+   },
+   "stratum.aridity.arid_semiarid": {
+    "n_counties": 246,
+    "n_states": 15,
+    "kish_states": 9.141389728096676,
+    "resolved": true,
+    "mean": 0.0075185416745862065,
+    "ci_state_bootstrap": [
+     -0.024642057756215807,
+     0.03108290186844549
+    ],
+    "reading_state_bootstrap": "spans zero"
+   },
+   "stratum.aridity.dry_subhumid": {
+    "n_counties": 161,
+    "n_states": 11,
+    "kish_states": 5.549347034896168,
+    "resolved": true,
+    "mean": -0.009225722709943651,
+    "ci_state_bootstrap": [
+     -0.08601175870389625,
+     0.04198166091573022
+    ],
+    "reading_state_bootstrap": "spans zero"
+   },
+   "stratum.aridity.humid": {
+    "n_counties": 1692,
+    "n_states": 33,
+    "kish_states": 21.886000856216747,
+    "resolved": true,
+    "mean": -0.038181277426391456,
+    "ci_state_bootstrap": [
+     -0.05473030312587769,
+     -0.022726833209626828
+    ],
+    "reading_state_bootstrap": "below zero"
+   },
+   "stratum.sign.r_positive": {
+    "n_counties": 1997,
+    "n_states": 40,
+    "kish_states": 26.10995881863833,
+    "resolved": true,
+    "mean": -0.030702586809040245,
+    "ci_state_bootstrap": [
+     -0.04704237036612381,
+     -0.015874804396160375
+    ],
+    "reading_state_bootstrap": "below zero"
+   },
+   "stratum.sign.r_negative": {
+    "n_counties": 102,
+    "n_states": 23,
+    "kish_states": 15.210526315789474,
+    "resolved": true,
+    "mean": -0.02868074168778145,
+    "ci_state_bootstrap": [
+     -0.055999572621978536,
+     -0.005680595743206345
+    ],
+    "reading_state_bootstrap": "below zero"
+   }
+  },
+  "soybean": {
+   "reference": {
+    "mean": -0.044220016481835885,
+    "ci_state_bootstrap": [
+     -0.05966387697349034,
+     -0.02919104602267704
+    ],
+    "n_counties": 1491,
+    "n_states": 28,
+    "kish_states": 21.393675478525306,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero"
+   },
+   "at_maturity": {
+    "n_counties": 1491,
+    "n_states": 28,
+    "kish_states": 21.393675478525306,
+    "weighted": false,
+    "counts_only": true
+   },
+   "d15": {
+    "n_counties": 1491,
+    "n_states": 28,
+    "kish_states": 21.393675478525306,
+    "weighted": false,
+    "counts_only": true
+   },
+   "d45": {
+    "n_counties": 1491,
+    "n_states": 28,
+    "kish_states": 21.393675478525306,
+    "weighted": false,
+    "counts_only": true
+   },
+   "d60": {
+    "n_counties": 1491,
+    "n_states": 28,
+    "kish_states": 21.393675478525306,
+    "weighted": false,
+    "counts_only": true
+   },
+   "weighted": {
+    "mean": -0.03528691850824714,
+    "ci_state_bootstrap": [
+     -0.05852108757851135,
+     -0.015172913144688467
+    ],
+    "n_counties": 1491,
+    "n_states": 28,
+    "kish_states": 13.009712599009712,
+    "weighted": true,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.060734386375190186,
+      -0.011833228105235193
+     ],
+     "p_zero": 0.003000300030003
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.06086384835049034,
+      -0.011711050651681775
+     ],
+     "p_zero": 0.0037003700370037006,
+     "enumerated": false
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.058383301854310454,
+      -0.01219053516218381
+     ],
+     "se": 0.011256477160541952,
+     "df": 27
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "m3_best3": {
+    "n_counties": 1491,
+    "n_states": 28,
+    "kish_states": 21.393675478525306,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp6_removed": {
+    "n_counties": 1488,
+    "n_states": 28,
+    "kish_states": 21.385670407788744,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp6_kept_same_years": {
+    "n_counties": 1488,
+    "n_states": 28,
+    "kish_states": 21.385670407788744,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp6_removed_minus_kept": {
+    "n_counties": 1488,
+    "n_states": 28,
+    "kish_states": 21.385670407788744,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp3_removed": {
+    "n_counties": 1488,
+    "n_states": 28,
+    "kish_states": 21.385670407788744,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp3_kept_same_years": {
+    "n_counties": 1488,
+    "n_states": 28,
+    "kish_states": 21.385670407788744,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp3_removed_minus_kept": {
+    "n_counties": 1488,
+    "n_states": 28,
+    "kish_states": 21.385670407788744,
+    "weighted": false,
+    "counts_only": true
+   },
+   "spi6": {
+    "n_counties": 1488,
+    "n_states": 28,
+    "kish_states": 21.385670407788744,
+    "weighted": false,
+    "counts_only": true
+   },
+   "spi_minus_esmi": {
+    "n_counties": 1488,
+    "n_states": 28,
+    "kish_states": 21.385670407788744,
+    "weighted": false,
+    "counts_only": true
+   },
+   "county_set": {
+    "n_states": 28,
+    "kish_states_counties": 21.393675478525306,
+    "kish_states_area": 13.009712599009704
+   },
+   "stratum.aridity.arid_semiarid": {
+    "n_counties": 48,
+    "n_states": 4,
+    "kish_states": 1.8285714285714285,
+    "resolved": false
+   },
+   "stratum.aridity.dry_subhumid": {
+    "n_counties": 109,
+    "n_states": 6,
+    "kish_states": 3.9909304669129995,
+    "resolved": true,
+    "mean": -0.04067749787105728,
+    "ci_state_bootstrap": [
+     -0.0843229084315679,
+     0.0345879032031699
+    ],
+    "reading_state_bootstrap": "spans zero"
+   },
+   "stratum.aridity.humid": {
+    "n_counties": 1334,
+    "n_states": 28,
+    "kish_states": 19.668383474435775,
+    "resolved": true,
+    "mean": -0.0462916021613092,
+    "ci_state_bootstrap": [
+     -0.06551123524817064,
+     -0.030424189805190772
+    ],
+    "reading_state_bootstrap": "below zero"
+   },
+   "stratum.sign.r_positive": {
+    "n_counties": 1421,
+    "n_states": 28,
+    "kish_states": 21.301583450254764,
+    "resolved": true,
+    "mean": -0.04768358426891281,
+    "ci_state_bootstrap": [
+     -0.06360073105200185,
+     -0.03205780528076245
+    ],
+    "reading_state_bootstrap": "below zero"
+   },
+   "stratum.sign.r_negative": {
+    "n_counties": 70,
+    "n_states": 15,
+    "kish_states": 8.909090909090908,
+    "resolved": true,
+    "mean": 0.026090409595825665,
+    "ci_state_bootstrap": [
+     -0.007229261918563078,
+     0.05771473216134821
+    ],
+    "reading_state_bootstrap": "spans zero"
+   }
+  },
+  "winter_wheat": {
+   "reference": {
+    "mean": 0.020434892878525394,
+    "ci_state_bootstrap": [
+     0.007280537216395671,
+     0.0340966057641579
+    ],
+    "n_counties": 1772,
+    "n_states": 37,
+    "kish_states": 24.852656240106377,
+    "weighted": false,
+    "reading_state_bootstrap": "above zero"
+   },
+   "at_maturity": {
+    "mean": 0.005164911507184036,
+    "ci_state_bootstrap": [
+     -0.0072625600381204004,
+     0.018181962921027094
+    ],
+    "n_counties": 1772,
+    "n_states": 37,
+    "kish_states": 24.852656240106377,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero"
+   },
+   "d15": {
+    "n_counties": 1772,
+    "n_states": 37,
+    "kish_states": 24.852656240106377,
+    "weighted": false,
+    "counts_only": true
+   },
+   "d45": {
+    "n_counties": 1772,
+    "n_states": 37,
+    "kish_states": 24.852656240106377,
+    "weighted": false,
+    "counts_only": true
+   },
+   "d60": {
+    "n_counties": 1772,
+    "n_states": 37,
+    "kish_states": 24.852656240106377,
+    "weighted": false,
+    "counts_only": true
+   },
+   "weighted": {
+    "mean": 0.05495791829682854,
+    "ci_state_bootstrap": [
+     0.02956669008547542,
+     0.07671247583986371
+    ],
+    "n_counties": 1772,
+    "n_states": 37,
+    "kish_states": 9.305207124878985,
+    "weighted": true,
+    "reading_state_bootstrap": "above zero",
+    "wild_webb": {
+     "ci": [
+      0.025296613574191926,
+      0.08300560710923141
+     ],
+     "p_zero": 0.0006000600060006001
+    },
+    "wild_rademacher": {
+     "ci": [
+      0.024644048863443173,
+      0.08273903859449755
+     ],
+     "p_zero": 0.0,
+     "enumerated": false
+    },
+    "jackknife_t": {
+     "ci": [
+      0.025093052935282082,
+      0.08482278365837499
+     ],
+     "se": 0.01472558241733803,
+     "df": 36
+    },
+    "reading_few_cluster": {
+     "wild_webb": "above zero",
+     "wild_rademacher": "above zero",
+     "jackknife_t": "above zero"
+    }
+   },
+   "m3_best3": {
+    "n_counties": 1772,
+    "n_states": 37,
+    "kish_states": 24.852656240106377,
+    "weighted": false,
+    "counts_only": true
+   },
+   "at_maturity_weighted": {
+    "mean": 0.022972250832666248,
+    "ci_state_bootstrap": [
+     -0.0053523534323437994,
+     0.04844769000116068
+    ],
+    "n_counties": 1772,
+    "n_states": 37,
+    "kish_states": 9.305207124878985,
+    "weighted": true,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.016024877867794454,
+      0.05116066692026791
+     ],
+     "p_zero": 0.20162016201620162
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.015614904527449982,
+      0.05102472902424636
+     ],
+     "p_zero": 0.1933193319331933,
+     "enumerated": false
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.007931852803011372,
+      0.053876354468343865
+     ],
+     "se": 0.015238003574162495,
+     "df": 36
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "temp6_removed": {
+    "mean": 0.011332569031819515,
+    "ci_state_bootstrap": [
+     0.0001497347492877551,
+     0.023440813063581034
+    ],
+    "n_counties": 1770,
+    "n_states": 37,
+    "kish_states": 24.847326427993593,
+    "weighted": false,
+    "reading_state_bootstrap": "above zero"
+   },
+   "temp6_kept_same_years": {
+    "n_counties": 1770,
+    "n_states": 37,
+    "kish_states": 24.847326427993593,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp6_removed_minus_kept": {
+    "n_counties": 1770,
+    "n_states": 37,
+    "kish_states": 24.847326427993593,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp3_removed": {
+    "n_counties": 1770,
+    "n_states": 37,
+    "kish_states": 24.847326427993593,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp3_kept_same_years": {
+    "n_counties": 1770,
+    "n_states": 37,
+    "kish_states": 24.847326427993593,
+    "weighted": false,
+    "counts_only": true
+   },
+   "temp3_removed_minus_kept": {
+    "n_counties": 1770,
+    "n_states": 37,
+    "kish_states": 24.847326427993593,
+    "weighted": false,
+    "counts_only": true
+   },
+   "spi6": {
+    "n_counties": 1770,
+    "n_states": 37,
+    "kish_states": 24.847326427993593,
+    "weighted": false,
+    "counts_only": true
+   },
+   "spi_minus_esmi": {
+    "n_counties": 1770,
+    "n_states": 37,
+    "kish_states": 24.847326427993593,
+    "weighted": false,
+    "counts_only": true
+   },
+   "county_set": {
+    "n_states": 37,
+    "kish_states_counties": 24.852656240106377,
+    "kish_states_area": 9.305207124878986
+   },
+   "stratum.aridity.arid_semiarid": {
+    "n_counties": 384,
+    "n_states": 14,
+    "kish_states": 8.660636673323152,
+    "resolved": true,
+    "mean": 0.06252154307395201,
+    "ci_state_bootstrap": [
+     0.03683361626610016,
+     0.09229590933307434
+    ],
+    "reading_state_bootstrap": "above zero"
+   },
+   "stratum.aridity.dry_subhumid": {
+    "n_counties": 158,
+    "n_states": 12,
+    "kish_states": 6.524830109775222,
+    "resolved": true,
+    "mean": -0.015034605425315994,
+    "ci_state_bootstrap": [
+     -0.03960113636457828,
+     0.011077230038998815
+    ],
+    "reading_state_bootstrap": "spans zero"
+   },
+   "stratum.aridity.humid": {
+    "n_counties": 1230,
+    "n_states": 33,
+    "kish_states": 19.124971557151163,
+    "resolved": true,
+    "mean": 0.011851890485812479,
+    "ci_state_bootstrap": [
+     -0.002944813241834709,
+     0.02691125969355396
+    ],
+    "reading_state_bootstrap": "spans zero"
+   },
+   "stratum.sign.r_positive": {
+    "n_counties": 826,
+    "n_states": 31,
+    "kish_states": 16.190697674418605,
+    "resolved": true,
+    "mean": 0.02235250790069966,
+    "ci_state_bootstrap": [
+     0.004177497680126587,
+     0.04207059342104412
+    ],
+    "reading_state_bootstrap": "above zero"
+   },
+   "stratum.sign.r_negative": {
+    "n_counties": 946,
+    "n_states": 32,
+    "kish_states": 17.5301860920666,
+    "resolved": true,
+    "mean": 0.018760527119206213,
+    "ci_state_bootstrap": [
+     0.0011957113473760822,
+     0.0349008439847077
+    ],
+    "reading_state_bootstrap": "above zero"
+   }
+  },
+  "cotton": {
+   "reference": {
+    "mean": -0.04592239392524988,
+    "ci_state_bootstrap": [
+     -0.05625365716214255,
+     -0.03292746886889027
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.05867701976437399,
+      -0.031493208887135346
+     ],
+     "p_zero": 0.0006000600060006001
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.05867485807445359,
+      -0.03116896384763395
+     ],
+     "p_zero": 0.001220703125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.058942017453096754,
+      -0.03290277039740298
+     ],
+     "se": 0.006108342350851931,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "at_maturity": {
+    "mean": -0.05663144624239225,
+    "ci_state_bootstrap": [
+     -0.07161949253528223,
+     -0.03862782701364748
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.07739315609118025,
+      -0.03624895564226201
+     ],
+     "p_zero": 0.0016001600160016002
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.07840372211077065,
+      -0.036501349073121456
+     ],
+     "p_zero": 0.00042724609375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.07769094381205328,
+      -0.035571948672731224
+     ],
+     "se": 0.009880364099413967,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "d15": {
+    "mean": -0.05432049666786634,
+    "ci_state_bootstrap": [
+     -0.06992542605077122,
+     -0.035689334852860743
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.07799630818337225,
+      -0.03281853875255797
+     ],
+     "p_zero": 0.0011001100110011
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.07830435697635907,
+      -0.032719928619581715
+     ],
+     "p_zero": 0.0001220703125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.07655803027505732,
+      -0.03208296306067536
+     ],
+     "se": 0.010433056533529534,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "d45": {
+    "mean": -0.03800065002016456,
+    "ci_state_bootstrap": [
+     -0.05253641040411496,
+     -0.02079426466413651
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.056769298454791145,
+      -0.018083725094955608
+     ],
+     "p_zero": 0.0014001400140014
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.05724324327569033,
+      -0.018049549828527307
+     ],
+     "p_zero": 0.002197265625,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.05674877869586345,
+      -0.01925252134446566
+     ],
+     "se": 0.008795952367136673,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "d60": {
+    "mean": -0.03628876293546081,
+    "ci_state_bootstrap": [
+     -0.053806207068454744,
+     -0.01970026659075537
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.05870368548752557,
+      -0.01834572785721185
+     ],
+     "p_zero": 0.0024002400240024004
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.05971211680039086,
+      -0.017853616400481227
+     ],
+     "p_zero": 0.00286865234375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.05412561023964756,
+      -0.01845191563127404
+     ],
+     "se": 0.008368411694916441,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "weighted": {
+    "mean": -0.032041546029972806,
+    "ci_state_bootstrap": [
+     -0.04660766979686401,
+     -0.001101108394220379
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 4.260762722549832,
+    "weighted": true,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.05189602864359945,
+      0.004057910078674128
+     ],
+     "p_zero": 0.07330733073307331
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.05014140780017405,
+      0.0054075831213845245
+     ],
+     "p_zero": 0.07958984375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.05521413546230419,
+      -0.008868956597641395
+     ],
+     "se": 0.010871751330264611,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "m3_best3": {
+    "mean": -0.0257292215949144,
+    "ci_state_bootstrap": [
+     -0.03680917115857015,
+     -0.011174341392990407
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.04191950895696554,
+      -0.008131600865738067
+     ],
+     "p_zero": 0.0166016601660166
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.04193375890681132,
+      -0.008161414697679087
+     ],
+     "p_zero": 0.015960693359375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.04239671631145697,
+      -0.009061726878371819
+     ],
+     "se": 0.007819793225349486,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "temp6_removed": {
+    "mean": -0.04006917113135947,
+    "ci_state_bootstrap": [
+     -0.05524920794218966,
+     -0.026505755014558204
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.05709710856163837,
+      -0.022836731484898065
+     ],
+     "p_zero": 0.0006000600060006001
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.05736893822734561,
+      -0.022582302340580777
+     ],
+     "p_zero": 0.000396728515625,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.05638595185895327,
+      -0.02375239040376567
+     ],
+     "se": 0.007655250747823158,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "temp6_kept_same_years": {
+    "mean": -0.045922393925249855,
+    "ci_state_bootstrap": [
+     -0.056253657162142555,
+     -0.032927468868890274
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.05833770825206264,
+      -0.03181107035942503
+     ],
+     "p_zero": 0.0006000600060006001
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.058674858074453606,
+      -0.031168963847633957
+     ],
+     "p_zero": 0.001220703125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.058942017453096775,
+      -0.03290277039740296
+     ],
+     "se": 0.006108342350851943,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "temp6_removed_minus_kept": {
+    "mean": 0.005853222793890396,
+    "ci_state_bootstrap": [
+     -0.00456131109528124,
+     0.013149742988908981
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.006740376710183569,
+      0.015671298814819087
+     ],
+     "p_zero": 0.26992699269926995
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.006910044900720277,
+      0.015605944676090631
+     ],
+     "p_zero": 0.26513671875,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.004184577525913925,
+      0.015891023113694714
+     ],
+     "se": 0.004709377400330686,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "temp3_removed": {
+    "mean": -0.04858534794718772,
+    "ci_state_bootstrap": [
+     -0.06282221703518977,
+     -0.03473634744950849
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.06641505264937339,
+      -0.032391281535817926
+     ],
+     "p_zero": 0.00030003000300030005
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.067435924948822,
+      -0.032563103559190926
+     ],
+     "p_zero": 0.00079345703125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.06311688611914894,
+      -0.034053809775226485
+     ],
+     "se": 0.00681767870238038,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "temp3_kept_same_years": {
+    "mean": -0.045922393925249855,
+    "ci_state_bootstrap": [
+     -0.056253657162142555,
+     -0.032927468868890274
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.05818041099423431,
+      -0.03106973646043161
+     ],
+     "p_zero": 0.0011001100110011
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.058674858074453606,
+      -0.031168963847633957
+     ],
+     "p_zero": 0.001220703125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.058942017453096775,
+      -0.03290277039740296
+     ],
+     "se": 0.006108342350851943,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "temp3_removed_minus_kept": {
+    "mean": -0.002662954021937849,
+    "ci_state_bootstrap": [
+     -0.013244370607554854,
+     0.004739653042084692
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.016609924888113033,
+      0.00804778542491582
+     ],
+     "p_zero": 0.5995599559955995
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.01698586561564725,
+      0.008187390324313176
+     ],
+     "p_zero": 0.601104736328125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.013806851949927049,
+      0.008480943906051353
+     ],
+     "se": 0.005228318892747946,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "spi6": {
+    "mean": -0.047440518144567304,
+    "ci_state_bootstrap": [
+     -0.06589970790155918,
+     -0.02932233970451866
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.0657796403602397,
+      -0.028013010651047367
+     ],
+     "p_zero": 0.002000200020002
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.06623181540204595,
+      -0.02738582142032152
+     ],
+     "p_zero": 0.001800537109375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.06625727759042452,
+      -0.028623758698710068
+     ],
+     "se": 0.008828151473280798,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "spi_minus_esmi": {
+    "mean": -0.0015181242193174425,
+    "ci_state_bootstrap": [
+     -0.016915033028641998,
+     0.009094871989085996
+    ],
+    "n_counties": 465,
+    "n_states": 16,
+    "kish_states": 8.339118361679972,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.01745469054490282,
+      0.010310235683071677
+     ],
+     "p_zero": 0.8136813681368137
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.017745494776865323,
+      0.010602517113682382
+     ],
+     "p_zero": 0.81134033203125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.014599391243622426,
+      0.011563142804987542
+     ],
+     "se": 0.006137263277733131,
+     "df": 15
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "county_set": {
+    "n_states": 16,
+    "kish_states_counties": 8.339118361679972,
+    "kish_states_area": 4.260762722549832
+   },
+   "stratum.aridity.arid_semiarid": {
+    "n_counties": 103,
+    "n_states": 5,
+    "kish_states": 1.9908050290861325,
+    "resolved": true,
+    "mean": -0.017293596819502065,
+    "ci_state_bootstrap": [
+     -0.027111398882030898,
+     0.03137195615699241
+    ],
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.09805325894089018,
+      0.055769111846715846
+     ],
+     "p_zero": 0.5882588258825883
+    },
+    "wild_rademacher": {
+     "ci": null,
+     "p_zero": 0.625,
+     "enumerated": true,
+     "note": "not defined: with G = 5 the smallest attainable p is 0.062"
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.07315705193597337,
+      0.03856985829696924
+     ],
+     "se": 0.020120496894352104,
+     "df": 4
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "not defined",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "stratum.aridity.dry_subhumid": {
+    "n_counties": 23,
+    "n_states": 2,
+    "kish_states": 1.9097472924187726,
+    "resolved": false
+   },
+   "stratum.aridity.humid": {
+    "n_counties": 339,
+    "n_states": 12,
+    "kish_states": 7.147272840350768,
+    "resolved": true,
+    "mean": -0.04845369859002332,
+    "ci_state_bootstrap": [
+     -0.06577902320934143,
+     -0.037202475863282194
+    ],
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.06853676588288626,
+      -0.03544986098876568
+     ],
+     "p_zero": 0.0005000500050005
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.06923942589766305,
+      -0.03569596071777187
+     ],
+     "p_zero": 0.00146484375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.06299016463838761,
+      -0.03391723254165901
+     ],
+     "se": 0.00660452705994577,
+     "df": 11
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "stratum.sign.r_positive": {
+    "n_counties": 265,
+    "n_states": 13,
+    "kish_states": 6.10280698705136,
+    "resolved": true,
+    "mean": -0.055723058161982454,
+    "ci_state_bootstrap": [
+     -0.06957598616798376,
+     -0.03927299164581952
+    ],
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.0708109437453952,
+      -0.036933739350252945
+     ],
+     "p_zero": 0.0014001400140014
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.07093712093434826,
+      -0.03618878384159513
+     ],
+     "p_zero": 0.001708984375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.07312871695933233,
+      -0.03831739936463259
+     ],
+     "se": 0.007988597533643239,
+     "df": 12
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "stratum.sign.r_negative": {
+    "n_counties": 200,
+    "n_states": 15,
+    "kish_states": 9.601536245799329,
+    "resolved": true,
+    "mean": -0.03293651381157919,
+    "ci_state_bootstrap": [
+     -0.052623227476458936,
+     -0.008332710553376357
+    ],
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.05771109547426677,
+      -0.004740252892668483
+     ],
+     "p_zero": 0.025002500250025
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.05804979345747857,
+      -0.004411763326224212
+     ],
+     "p_zero": 0.02587890625,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.058373243655557794,
+      -0.007499783967600596
+     ],
+     "se": 0.011859794723303237,
+     "df": 14
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   }
+  },
+  "sorghum": {
+   "reference": {
+    "mean": -0.0030102909538639163,
+    "ci_state_bootstrap": [
+     -0.01968811178642193,
+     0.013940245893456714
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.025874271910888223,
+      0.020062684588963507
+     ],
+     "p_zero": 0.7061706170617061
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.0263336572810582,
+      0.020766345615102072
+     ],
+     "p_zero": 0.685546875,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.022361585097413036,
+      0.01634100318968521
+     ],
+     "se": 0.008684958806000091,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "at_maturity": {
+    "mean": -0.003112240076047361,
+    "ci_state_bootstrap": [
+     -0.022878176469570126,
+     0.01764551523914952
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.026980446124104947,
+      0.02035955197881501
+     ],
+     "p_zero": 0.7775777577757775
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.02727497886710279,
+      0.021801816512900987
+     ],
+     "p_zero": 0.7724609375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.02739111662776491,
+      0.021166636475670186
+     ],
+     "se": 0.010896482743916138,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "d15": {
+    "mean": 0.0030185887124974807,
+    "ci_state_bootstrap": [
+     -0.011986535872304365,
+     0.018834004808542304
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.01661220742172779,
+      0.021619235586017145
+     ],
+     "p_zero": 0.6787678767876788
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.01688978095988447,
+      0.022074028679245856
+     ],
+     "p_zero": 0.693359375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.013538284852610327,
+      0.019575462277605288
+     ],
+     "se": 0.007430808699533328,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "d45": {
+    "mean": -0.002098729819989901,
+    "ci_state_bootstrap": [
+     -0.018572971964715017,
+     0.015572835207946568
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.02429767942868031,
+      0.020827549177667187
+     ],
+     "p_zero": 0.7820782078207821
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.02526342192785807,
+      0.021555706555735965
+     ],
+     "p_zero": 0.7626953125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.021391745450529246,
+      0.017194285810549447
+     ],
+     "se": 0.008658803114240655,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "d60": {
+    "mean": -0.01604684287571437,
+    "ci_state_bootstrap": [
+     -0.03312254000499557,
+     0.010355102425018322
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.04016454268909181,
+      0.005948995893245478
+     ],
+     "p_zero": 0.1278127812781278
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.0412640756166166,
+      0.005304678157464075
+     ],
+     "p_zero": 0.1279296875,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.03673090441849529,
+      0.004637218667066539
+     ],
+     "se": 0.0092831115638696,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "weighted": {
+    "mean": 0.022633119558650355,
+    "ci_state_bootstrap": [
+     0.006595732152522833,
+     0.04337520813994691
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 3.8023346009775363,
+    "weighted": true,
+    "reading_state_bootstrap": "above zero",
+    "wild_webb": {
+     "ci": [
+      -0.0003516230257371687,
+      0.046543783354769
+     ],
+     "p_zero": 0.0518051805180518
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.00044413789509794264,
+      0.04583735329882993
+     ],
+     "p_zero": 0.0537109375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      0.00024114033028742668,
+      0.04502509878701329
+     ],
+     "se": 0.010049633670002929,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "above zero"
+    }
+   },
+   "m3_best3": {
+    "mean": 0.0049570145279447106,
+    "ci_state_bootstrap": [
+     -0.02529094206829915,
+     0.03054978239347227
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.03700074716230593,
+      0.03679635589498903
+     ],
+     "p_zero": 0.665066506650665
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.03861318135768815,
+      0.03573710589274881
+     ],
+     "p_zero": 0.609375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.034608765715553366,
+      0.0445227947714428
+     ],
+     "se": 0.0177573225332107,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "temp6_removed": {
+    "mean": -0.015527459289776618,
+    "ci_state_bootstrap": [
+     -0.025262538098166837,
+     -0.005704243811776009
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.026588806252130025,
+      -0.005098324275798155
+     ],
+     "p_zero": 0.014901490149014901
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.026932433237872075,
+      -0.0049500917369964224
+     ],
+     "p_zero": 0.017578125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.026613449141594116,
+      -0.004441469437959119
+     ],
+     "se": 0.004975448384617007,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "temp6_kept_same_years": {
+    "mean": -0.0030102909538639324,
+    "ci_state_bootstrap": [
+     -0.019688111786421967,
+     0.013940245893456703
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.026521176975753277,
+      0.020037728820192023
+     ],
+     "p_zero": 0.7218721872187218
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.026333657281058208,
+      0.02076634561510208
+     ],
+     "p_zero": 0.685546875,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.022361585097413074,
+      0.016341003189685205
+     ],
+     "se": 0.008684958806000098,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "temp6_removed_minus_kept": {
+    "mean": -0.012517168335912685,
+    "ci_state_bootstrap": [
+     -0.025508489244698854,
+     0.0010912440465642337
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.027490716853458032,
+      0.0057914789476321265
+     ],
+     "p_zero": 0.1843184318431843
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.028062397631244657,
+      0.006195726523441459
+     ],
+     "p_zero": 0.201171875,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.02845082676688999,
+      0.0034164900950646136
+     ],
+     "se": 0.007151106591392742,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "temp3_removed": {
+    "mean": 0.00031593532329472984,
+    "ci_state_bootstrap": [
+     -0.019478678057703272,
+     0.017946532145420403
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.024298825685349947,
+      0.021554399270795555
+     ],
+     "p_zero": 0.9725972597259726
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.02478551874521491,
+      0.020774825612079814
+     ],
+     "p_zero": 0.9716796875,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.023899722767803038,
+      0.024531593414392493
+     ],
+     "se": 0.010868109978653584,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "temp3_kept_same_years": {
+    "mean": -0.0030102909538639324,
+    "ci_state_bootstrap": [
+     -0.019688111786421967,
+     0.013940245893456703
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.02642291021105654,
+      0.02016605434855396
+     ],
+     "p_zero": 0.7092709270927092
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.026333657281058208,
+      0.02076634561510208
+     ],
+     "p_zero": 0.685546875,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.022361585097413074,
+      0.016341003189685205
+     ],
+     "se": 0.008684958806000098,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "temp3_removed_minus_kept": {
+    "mean": 0.0033262262771586617,
+    "ci_state_bootstrap": [
+     -0.014890476336367297,
+     0.02076672090018598
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.023156267370767016,
+      0.027043922960564612
+     ],
+     "p_zero": 0.746074607460746
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.023957225774854977,
+      0.026532256819824303
+     ],
+     "p_zero": 0.75,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.018915750214417507,
+      0.02556820276873483
+     ],
+     "se": 0.009982311682123653,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "spi6": {
+    "mean": -0.03555827433131671,
+    "ci_state_bootstrap": [
+     -0.05603781206118856,
+     -0.01745209776226497
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.05887659092953794,
+      -0.012938772529924134
+     ],
+     "p_zero": 0.011501150115011502
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.059811236420852884,
+      -0.013019197671427864
+     ],
+     "p_zero": 0.0126953125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.05716976179163265,
+      -0.01394678687100077
+     ],
+     "se": 0.00969934501211645,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "spi_minus_esmi": {
+    "mean": -0.03254798337745277,
+    "ci_state_bootstrap": [
+     -0.055504244248679814,
+     -0.010901236591685348
+    ],
+    "n_counties": 490,
+    "n_states": 11,
+    "kish_states": 6.464728056004308,
+    "weighted": false,
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.0596165228063118,
+      -0.005639255919702095
+     ],
+     "p_zero": 0.0221022102210221
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.05991977503782511,
+      -0.005154535771363348
+     ],
+     "p_zero": 0.0302734375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.05903214339070269,
+      -0.006063823364202848
+     ],
+     "se": 0.011886225128941412,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "below zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "county_set": {
+    "n_states": 11,
+    "kish_states_counties": 6.464728056004308,
+    "kish_states_area": 3.8023346009775363
+   },
+   "stratum.aridity.arid_semiarid": {
+    "n_counties": 199,
+    "n_states": 7,
+    "kish_states": 4.780997223228299,
+    "resolved": true,
+    "mean": 0.030966548792935446,
+    "ci_state_bootstrap": [
+     0.0033321239073154773,
+     0.06467312451726813
+    ],
+    "reading_state_bootstrap": "above zero",
+    "wild_webb": {
+     "ci": [
+      -0.011894428319952792,
+      0.07005551820398631
+     ],
+     "p_zero": 0.125012501250125
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.012253627845948148,
+      0.07200593970625463
+     ],
+     "p_zero": 0.140625,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.003386500820489847,
+      0.06531959840636074
+     ],
+     "se": 0.014039349066600227,
+     "df": 6
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "stratum.aridity.dry_subhumid": {
+    "n_counties": 118,
+    "n_states": 5,
+    "kish_states": 4.2529016493585825,
+    "resolved": true,
+    "mean": -0.015851202517750844,
+    "ci_state_bootstrap": [
+     -0.051080096358531425,
+     0.021004754154879457
+    ],
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.0698271492056863,
+      0.03975772198017341
+     ],
+     "p_zero": 0.3351335133513351
+    },
+    "wild_rademacher": {
+     "ci": null,
+     "p_zero": 0.3125,
+     "enumerated": true,
+     "note": "not defined: with G = 5 the smallest attainable p is 0.062"
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.05992659848825799,
+      0.02822419345275631
+     ],
+     "se": 0.01587475865739014,
+     "df": 4
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "not defined",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "stratum.aridity.humid": {
+    "n_counties": 173,
+    "n_states": 8,
+    "kish_states": 5.597344305217879,
+    "resolved": true,
+    "mean": -0.03333493572308019,
+    "ci_state_bootstrap": [
+     -0.04498948734323802,
+     -0.00770323940629105
+    ],
+    "reading_state_bootstrap": "below zero",
+    "wild_webb": {
+     "ci": [
+      -0.04693390706054672,
+      -0.0005570351429457394
+     ],
+     "p_zero": 0.0464046404640464
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.04700253394799958,
+      0.004096964035398831
+     ],
+     "p_zero": 0.0703125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.05302583435989468,
+      -0.0136440370862657
+     ],
+     "se": 0.008327284397743499,
+     "df": 7
+    },
+    "reading_few_cluster": {
+     "wild_webb": "below zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "below zero"
+    }
+   },
+   "stratum.sign.r_positive": {
+    "n_counties": 468,
+    "n_states": 11,
+    "kish_states": 6.288372093023256,
+    "resolved": true,
+    "mean": -0.0022486038045250265,
+    "ci_state_bootstrap": [
+     -0.019859974460912894,
+     0.015946967308266405
+    ],
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.026586023912752492,
+      0.021206279725503423
+     ],
+     "p_zero": 0.7753775377537754
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.026275642024542918,
+      0.021927326563674708
+     ],
+     "p_zero": 0.7529296875,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.02260453280585156,
+      0.01810732519680151
+     ],
+     "se": 0.009135844017611491,
+     "df": 10
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "stratum.sign.r_negative": {
+    "n_counties": 22,
+    "n_states": 5,
+    "kish_states": 3.0632911392405062,
+    "resolved": false
+   },
+   "reference.without_state_48": {
+    "mean": -0.0025978491477717303,
+    "ci_state_bootstrap": [
+     -0.02489923273387,
+     0.018413433169844833
+    ],
+    "n_counties": 384,
+    "n_states": 10,
+    "kish_states": 5.692402717726992,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.03142952964670569,
+      0.025786111934119338
+     ],
+     "p_zero": 0.7821782178217822
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.03239567207959208,
+      0.02961720080986127
+     ],
+     "p_zero": 0.744140625,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.02869408520494835,
+      0.023498386909404895
+     ],
+     "se": 0.011535996033492448,
+     "df": 9
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "weighted.without_state_48": {
+    "mean": 0.028798075691470592,
+    "ci_state_bootstrap": [
+     0.00042765652087647054,
+     0.050521657043767876
+    ],
+    "n_counties": 384,
+    "n_states": 10,
+    "kish_states": 3.0710651582659314,
+    "weighted": true,
+    "reading_state_bootstrap": "above zero",
+    "wild_webb": {
+     "ci": [
+      -0.0034461561925136566,
+      0.07286574991521053
+     ],
+     "p_zero": 0.08020802080208021
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.009031782432445526,
+      0.07666603931954719
+     ],
+     "p_zero": 0.107421875,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      0.0029897348110425673,
+      0.0546064165718986
+     ],
+     "se": 0.011408730261916928,
+     "df": 9
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "above zero"
+    }
+   },
+   "reference.without_state_20": {
+    "mean": -0.008708787244962187,
+    "ci_state_bootstrap": [
+     -0.02620349013393112,
+     0.011774960202463738
+    ],
+    "n_counties": 385,
+    "n_states": 10,
+    "kish_states": 5.675856787287,
+    "weighted": false,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.03146110163576875,
+      0.02550744784436288
+     ],
+     "p_zero": 0.30083008300830083
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.03253922475825469,
+      0.031734593406874026
+     ],
+     "p_zero": 0.283203125,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.027087356345874513,
+      0.009669781855950136
+     ],
+     "se": 0.00812435555015935,
+     "df": 9
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   },
+   "weighted.without_state_20": {
+    "mean": 0.015459164608092397,
+    "ci_state_bootstrap": [
+     -0.0010393565471040203,
+     0.052156857279796166
+    ],
+    "n_counties": 385,
+    "n_states": 10,
+    "kish_states": 2.941599977629904,
+    "weighted": true,
+    "reading_state_bootstrap": "spans zero",
+    "wild_webb": {
+     "ci": [
+      -0.003940854806912206,
+      0.06190156970827067
+     ],
+     "p_zero": 0.08430843084308431
+    },
+    "wild_rademacher": {
+     "ci": [
+      -0.006591585581979973,
+      0.07426074671422789
+     ],
+     "p_zero": 0.099609375,
+     "enumerated": true
+    },
+    "jackknife_t": {
+     "ci": [
+      -0.0018389784091936943,
+      0.0327573076253785
+     ],
+     "se": 0.007646746787428744,
+     "df": 9
+    },
+    "reading_few_cluster": {
+     "wild_webb": "spans zero",
+     "wild_rademacher": "spans zero",
+     "jackknife_t": "spans zero"
+    }
+   }
+  }
+ }
+}

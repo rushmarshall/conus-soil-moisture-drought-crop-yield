@@ -1,0 +1,66 @@
+{
+ "pass_": true,
+ "cache_sha256": "43730d64f34f439054a8b5819aca6a5bad1e597b13b86ae42bb3ae5232656435",
+ "tol": 1e-09,
+ "reproduce": {
+  "corn": {
+   "pass_": true,
+   "max_dev": 0.0,
+   "n": 1802,
+   "n_states": 40
+  },
+  "soybean": {
+   "pass_": true,
+   "max_dev": 0.0,
+   "n": 1357,
+   "n_states": 28
+  },
+  "winter_wheat": {
+   "pass_": true,
+   "max_dev": 0.0,
+   "n": 1514,
+   "n_states": 37
+  },
+  "cotton": {
+   "pass_": true,
+   "max_dev": 0.0,
+   "n": 361,
+   "n_states": 16
+  },
+  "sorghum": {
+   "pass_": true,
+   "max_dev": 0.0,
+   "n": 450,
+   "n_states": 11
+  }
+ },
+ "moved_value_refused": {
+  "corn": true,
+  "soybean": true,
+  "winter_wheat": true,
+  "cotton": true,
+  "sorghum": true
+ },
+ "period": {
+  "restricted_ok": true,
+  "plant_refused": true,
+  "cut_1990_refused": true,
+  "first_year": {
+   "corn|m01": 1991,
+   "corn|m03": 1991,
+   "corn|m06": 1991,
+   "soybean|m01": 1991,
+   "soybean|m03": 1991,
+   "soybean|m06": 1991,
+   "winter_wheat|m01": 1991,
+   "winter_wheat|m03": 1991,
+   "winter_wheat|m06": 1991,
+   "cotton|m01": 1991,
+   "cotton|m03": 1991,
+   "cotton|m06": 1991,
+   "sorghum|m01": 1991,
+   "sorghum|m03": 1991,
+   "sorghum|m06": 1991
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "crop": "soybean",
+ "control": {
+  "key": "accum.soybean.l0_7.gain_m6_vs_benchmark",
+  "max_abs_dev": 0.0,
+  "tol": 1e-12,
+  "pass_": true,
+  "all_counties_stratum_equals_record": true
+ },
+ "strata": {
+  "aridity.arid_semiarid": {
+   "mean": 0.005308332848217005,
+   "ci": [
+    -0.0051271597801152355,
+    0.12338451635048983
+   ],
+   "n": 48,
+   "n_states": 4,
+   "resolved": false
+  },
+  "aridity.dry_subhumid": {
+   "mean": -0.040677497871057317,
+   "ci": [
+    -0.08432290843156791,
+    0.034587903203169845
+   ],
+   "n": 109,
+   "n_states": 6,
+   "resolved": true
+  },
+  "aridity.humid": {
+   "mean": -0.04629160216130921,
+   "ci": [
+    -0.06551123524817055,
+    -0.030424189805190772
+   ],
+   "n": 1334,
+   "n_states": 28,
+   "resolved": true
+  },
+  "sign.r_positive": {
+   "mean": -0.04768358426891282,
+   "ci": [
+    -0.06360073105200185,
+    -0.03205780528076242
+   ],
+   "n": 1421,
+   "n_states": 28,
+   "resolved": true
+  },
+  "sign.r_negative": {
+   "mean": 0.026090409595825682,
+   "ci": [
+    -0.007229261918563056,
+    0.05771473216134824
+   ],
+   "n": 70,
+   "n_states": 15,
+   "resolved": true
+  }
+ },
+ "contrasts": {
+  "arid_semiarid_minus_humid": {
+   "diff": 0.05159993500952621,
+   "ci": [
+    0.03514283095765047,
+    0.15883908743657177
+   ]
+  },
+  "r_positive_minus_r_negative": {
+   "diff": -0.0737739938647385,
+   "ci": [
+    -0.10582877235232672,
+    -0.037451453153031104
+   ]
+  }
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "crop": "winter_wheat",
+ "selftest": {
+  "reproduce": {
+   "n_keys": 19,
+   "max_abs_dev": 0.0,
+   "worst_key": "accum.winter_wheat.l0_7.gain_m6_vs_benchmark.mean",
+   "tol": 1e-12,
+   "pass_": true
+  },
+  "counts": {
+   "arid_semiarid.r_positive": 360,
+   "arid_semiarid.r_negative": 24,
+   "dry_subhumid.r_positive": 135,
+   "dry_subhumid.r_negative": 23,
+   "humid.r_positive": 331,
+   "humid.r_negative": 899
+  },
+  "counts_match_finding": true,
+  "plants": {
+   "perturbed_1e9_refused": true,
+   "arid_r_negative_floor_null": true,
+   "planted_contrast_recovered": true,
+   "pass_": true
+  },
+  "pass_": true
+ },
+ "gain_strata_sha256": "8d05827504ff41858f6e0a2961549274bf7d423c25507a015b71b336b0b53230",
+ "floor": {
+  "min_n": 30,
+  "min_states": 5
+ },
+ "draws": {
+  "n": 2000,
+  "seed": 20261116,
+  "kind": "joint state bootstrap, union of the five crops' states"
+ },
+ "permutations": {
+  "n": 200,
+  "seed_stream": "SeedSequence(20262179).spawn(5)[2]"
+ },
+ "joint": {
+  "arid_semiarid.r_positive": {
+   "mean": 0.06719267162608081,
+   "ci": [
+    0.04292203395367186,
+    0.09624711351087976
+   ],
+   "n": 360,
+   "n_states": 14,
+   "resolved": true
+  },
+  "arid_semiarid.r_negative": {
+   "mean": -0.00754538520797985,
+   "ci": [
+    -0.07364410747365271,
+    0.022467512759371065
+   ],
+   "n": 24,
+   "n_states": 4,
+   "resolved": false
+  },
+  "dry_subhumid.r_positive": {
+   "mean": -0.014426539218717298,
+   "ci": [
+    -0.04161266445334989,
+    0.014568808061118656
+   ],
+   "n": 135,
+   "n_states": 11,
+   "resolved": true
+  },
+  "dry_subhumid.r_negative": {
+   "mean": -0.018603689681438898,
+   "ci": [
+    -0.04554549984286902,
+    -0.0023174564414033426
+   ],
+   "n": 23,
+   "n_states": 6,
+   "resolved": false
+  },
+  "humid.r_positive": {
+   "mean": -0.011415732522309176,
+   "ci": [
+    -0.02639923937352709,
+    0.0006929787052915704
+   ],
+   "n": 331,
+   "n_states": 27,
+   "resolved": true
+  },
+  "humid.r_negative": {
+   "mean": 0.020418723873674847,
+   "ci": [
+    0.0023624293383879918,
+    0.03699042540439131
+   ],
+   "n": 899,
+   "n_states": 31,
+   "resolved": true
+  }
+ },
+ "contrasts": {
+  "humid.r_positive_minus_humid.r_negative": {
+   "diff": -0.03183445639598402,
+   "ci": [
+    -0.05386293666123474,
+    -0.009480373664579957
+   ],
+   "resolved": true
+  },
+  "arid_semiarid.r_positive_minus_humid.r_positive": {
+   "diff": 0.07860840414838999,
+   "ci": [
+    0.051398945385475375,
+    0.11049593382034445
+   ],
+   "resolved": true
+  }
+ },
+ "r2_standardized": {
+  "arid_semiarid_minus_humid.r2_standardized": {
+   "diff": 0.022708539255682017,
+   "ci": [
+    -0.006395582551169438,
+    0.07226901912497928
+   ],
+   "mean_A": 0.06252154307395198,
+   "mean_B_standardized": 0.039813003818269965,
+   "draws_dropped_empty_bin": 0,
+   "bins": [
+    {
+     "bin": 0,
+     "n_A": 32,
+     "n_B": 286,
+     "n_states_A": 6,
+     "n_states_B": 29
+    },
+    {
+     "bin": 1,
+     "n_A": 25,
+     "n_B": 289,
+     "n_states_A": 6,
+     "n_states_B": 32
+    },
+    {
+     "bin": 2,
+     "n_A": 35,
+     "n_B": 291,
+     "n_states_A": 12,
+     "n_states_B": 31
+    },
+    {
+     "bin": 3,
+     "n_A": 68,
+     "n_B": 260,
+     "n_states_A": 12,
+     "n_states_B": 28
+    },
+    {
+     "bin": 4,
+     "n_A": 224,
+     "n_B": 104,
+     "n_states_A": 13,
+     "n_states_B": 20
+    }
+   ],
+   "mean_r2_A": 0.17459310309319231,
+   "mean_r2_B": 0.05451378748472415,
+   "floor_every_bin": false
+  },
+  "humid.r_positive_minus_humid.r_negative.r2_standardized": {
+   "diff": -0.016725412375401604,
+   "ci": [
+    -0.03662024877161986,
+    0.002553287211268023
+   ],
+   "mean_A": -0.011415732522309176,
+   "mean_B_standardized": 0.005309679853092427,
+   "draws_dropped_empty_bin": 0,
+   "bins": [
+    {
+     "bin": 0,
+     "n_A": 134,
+     "n_B": 152,
+     "n_states_A": 24,
+     "n_states_B": 25
+    },
+    {
+     "bin": 1,
+     "n_A": 98,
+     "n_B": 191,
+     "n_states_A": 16,
+     "n_states_B": 30
+    },
+    {
+     "bin": 2,
+     "n_A": 61,
+     "n_B": 230,
+     "n_states_A": 14,
+     "n_states_B": 28
+    },
+    {
+     "bin": 3,
+     "n_A": 30,
+     "n_B": 230,
+     "n_states_A": 10,
+     "n_states_B": 25
+    },
+    {
+     "bin": 4,
+     "n_A": 8,
+     "n_B": 96,
+     "n_states_A": 5,
+     "n_states_B": 15
+    }
+   ],
+   "mean_r2_A": 0.029986380949748242,
+   "mean_r2_B": 0.06354445663163964,
+   "floor_every_bin": false
+  },
+  "r_positive_minus_r_negative.r2_standardized": {
+   "diff": -0.005619560341792285,
+   "ci": [
+    -0.02582380578558859,
+    0.02423540900200777
+   ],
+   "mean_A": 0.02235250790069964,
+   "mean_B_standardized": 0.027972068242491925,
+   "draws_dropped_empty_bin": 0,
+   "bins": [
+    {
+     "bin": 0,
+     "n_A": 178,
+     "n_B": 177,
+     "n_states_A": 27,
+     "n_states_B": 27
+    },
+    {
+     "bin": 1,
+     "n_A": 146,
+     "n_B": 208,
+     "n_states_A": 22,
+     "n_states_B": 30
+    },
+    {
+     "bin": 2,
+     "n_A": 120,
+     "n_B": 234,
+     "n_states_A": 20,
+     "n_states_B": 28
+    },
+    {
+     "bin": 3,
+     "n_A": 123,
+     "n_B": 231,
+     "n_states_A": 19,
+     "n_states_B": 25
+    },
+    {
+     "bin": 4,
+     "n_A": 259,
+     "n_B": 96,
+     "n_states_A": 16,
+     "n_states_B": 15
+    }
+   ],
+   "mean_r2_A": 0.10521329585072813,
+   "mean_r2_B": 0.061084307428002166,
+   "floor_every_bin": true
+  }
+ },
+ "r2_bins": {
+  "edges": [
+   1.1614469963530461e-07,
+   0.008660227146731439,
+   0.03454805544024591,
+   0.07236107060957993,
+   0.14232690648471047,
+   0.49326914794572874
+  ],
+  "n_per_bin": [
+   355,
+   354,
+   354,
+   354,
+   355
+  ],
+  "rule": "quintiles of in-sample r2 over all winter wheat counties with a finite gain and r"
+ },
+ "mean_r2_by_aridity": {
+  "arid_semiarid": 0.17459310309319231,
+  "dry_subhumid": 0.06706472788351218,
+  "humid": 0.05451378748472415
+ }
+}

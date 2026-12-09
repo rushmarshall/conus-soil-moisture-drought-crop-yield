@@ -1,0 +1,283 @@
+{
+ "item": "weighted year-block cells and the planted controls at three lags",
+ "inputs_sha256": {
+  "county_panel_r2.parquet": "91cbca01bb875257e16cf1390ff981e5aa7c8929d2def990f4f0395a37d2becd",
+  "county_index_monthly_r2.parquet": "ccacb7c4d3023654b9794b3164860fd8ab63dfa0b17efda51bdda9a432e3c8b4"
+ },
+ "ledger_keys": 11874,
+ "gates": {
+  "plant6_noise": {
+   "pass_": true,
+   "max_abs_diff": 1.691355389077387e-17
+  },
+  "plant6_spring": {
+   "pass_": true,
+   "max_abs_diff": 3.122502256758253e-17
+  },
+  "plant6_even": {
+   "pass_": true,
+   "max_abs_diff": 2.6020852139652106e-17
+  },
+  "corn.record": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "corn.uniform_yearblock": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "soybean.record": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "soybean.uniform_yearblock": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "winter_wheat.record": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "winter_wheat.uniform_yearblock": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "winter_wheat.d00": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "cotton.record": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "cotton.uniform_yearblock": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "sorghum.record": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "sorghum.uniform_yearblock": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  }
+ },
+ "plant6_reproduced": true,
+ "m3_validated": true,
+ "plants": {
+  "6": {
+   "noise": {
+    "mean": 0.00014708707140393472,
+    "ci": [
+     -0.002633523247966769,
+     0.0028643858817594074
+    ],
+    "n": 2099,
+    "raw_gain_mean": 0.03485677330086389,
+    "perm_gain_mean": 0.034709686229459955,
+    "pass_": true
+   },
+   "spring": {
+    "mean": -0.033400615941944024,
+    "ci": [
+     -0.037932068152250024,
+     -0.02837197914483312
+    ],
+    "n": 2099,
+    "raw_gain_mean": 0.0012369776208651657,
+    "perm_gain_mean": 0.03463759356280919,
+    "pass_": true
+   },
+   "even": {
+    "mean": 0.010266092094220561,
+    "ci": [
+     0.006164448541620726,
+     0.014319169919739678
+    ],
+    "n": 2099,
+    "raw_gain_mean": 0.044917617813719585,
+    "perm_gain_mean": 0.03465152571949902,
+    "pass_": true
+   },
+   "pass_": true
+  },
+  "3": {
+   "spring_lag0": {
+    "mean": -0.016404945074057566,
+    "ci": [
+     -0.020082648349055775,
+     -0.013015590117012059
+    ],
+    "n": 2099,
+    "raw_gain_mean": 0.0019286888580939794,
+    "perm_gain_mean": 0.01833363393215154,
+    "pass_": true
+   },
+   "noise": {
+    "mean": 0.0009603011133506847,
+    "ci": [
+     -0.0009550186726493602,
+     0.0026577775666590257
+    ],
+    "n": 2099,
+    "raw_gain_mean": 0.019151534253334133,
+    "perm_gain_mean": 0.018191233139983446,
+    "pass_": true
+   },
+   "even": {
+    "mean": 0.006657187134712682,
+    "ci": [
+     0.00395715339143624,
+     0.009279047133930116
+    ],
+    "n": 2099,
+    "raw_gain_mean": 0.02479631092281993,
+    "perm_gain_mean": 0.018139123788107246,
+    "pass_": true
+   },
+   "spring_lag1": {
+    "mean": -0.013748655900983564,
+    "ci": [
+     -0.016057829013469884,
+     -0.01144401869513393
+    ],
+    "n": 2099,
+    "raw_gain_mean": 0.0046189017651697235,
+    "perm_gain_mean": 0.01836755766615329,
+    "pass_": true
+   },
+   "spring_lag2": {
+    "mean": -0.022321596337193158,
+    "ci": [
+     -0.025390761057206557,
+     -0.019485376334435225
+    ],
+    "n": 2099,
+    "raw_gain_mean": -0.004038487549486441,
+    "perm_gain_mean": 0.018283108787706722,
+    "pass_": true
+   },
+   "pass_": true
+  }
+ },
+ "cells": {
+  "corn.weighted_yearblock": {
+   "mean": -0.022659646639676817,
+   "ci": [
+    -0.05211611715803156,
+    0.011753540907925655
+   ],
+   "n": 2099,
+   "held": false,
+   "interval": "year-block 95%, weighted by crop_weight_km2, all states",
+   "side": "spans",
+   "changes_finding_1": false
+  },
+  "soybean.weighted_yearblock": {
+   "mean": -0.03528691850824714,
+   "ci": [
+    -0.07721346668289297,
+    0.01008410923578774
+   ],
+   "n": 1491,
+   "held": false,
+   "interval": "year-block 95%, weighted by crop_weight_km2, all states",
+   "side": "spans",
+   "changes_finding_1": false
+  },
+  "winter_wheat.weighted_yearblock": {
+   "mean": 0.05495791829682854,
+   "ci": [
+    0.028967927992489647,
+    0.07925326637933071
+   ],
+   "n": 1772,
+   "held": false,
+   "interval": "year-block 95%, weighted by crop_weight_km2, all states",
+   "side": "above",
+   "changes_finding_1": false
+  },
+  "winter_wheat.d00.weighted": {
+   "mean": 0.022972250832666248,
+   "ci": [
+    -0.0053523534323437994,
+    0.04844769000116068
+   ],
+   "n": 1772,
+   "held": false,
+   "interval": "state bootstrap 95%, weighted by crop_weight_km2",
+   "side": "spans",
+   "changes_finding_1": true
+  },
+  "winter_wheat.d00.weighted_yearblock": {
+   "mean": 0.022972250832666248,
+   "ci": [
+    -0.005031087324345293,
+    0.04857261920950173
+   ],
+   "n": 1772,
+   "held": false,
+   "interval": "year-block 95%, weighted by crop_weight_km2, all states",
+   "side": "spans",
+   "changes_finding_1": true
+  },
+  "winter_wheat.d00.yearblock": {
+   "mean": 0.005164911507184036,
+   "ci": [
+    -0.009751983412600534,
+    0.027925708512995383
+   ],
+   "n": 1772,
+   "held": false,
+   "interval": "year-block 95%, unweighted, all states",
+   "side": "spans",
+   "changes_finding_1": true
+  },
+  "cotton.weighted_yearblock": {
+   "mean": -0.032041546029972806,
+   "ci": [
+    -0.05543251242242486,
+    -0.008152311817642118
+   ],
+   "n": 465,
+   "held": false,
+   "interval": "year-block 95%, weighted by crop_weight_km2, all states",
+   "side": "below",
+   "changes_finding_1": false
+  },
+  "sorghum.weighted_yearblock": {
+   "mean": 0.022633119558650355,
+   "ci": [
+    -0.0167125671541899,
+    0.06752083273436484
+   ],
+   "n": 490,
+   "held": false,
+   "interval": "year-block 95%, weighted by crop_weight_km2, all states",
+   "side": "spans",
+   "changes_finding_1": false
+  }
+ },
+ "seconds": {
+  "jobs": 36.75026321411133,
+  "total": 54.36178994178772,
+  "cores": 28,
+  "per_job": {
+   "('3', 'spring_lag0')": 19.13413119316101,
+   "('3', 'noise')": 19.686869144439697,
+   "('3', 'even')": 19.81515884399414,
+   "('3', 'spring_lag1')": 20.035473823547363,
+   "('3', 'spring_lag2')": 20.960259914398193,
+   "('6', 'noise')": 26.224545001983643,
+   "('6', 'spring')": 27.39395308494568,
+   "('6', 'even')": 27.956601858139038,
+   "('cotton', 'record')": 9.355714082717896,
+   "('sorghum', 'record')": 10.016036987304688,
+   "('soybean', 'record')": 26.24018692970276,
+   "('winter_wheat', 'd00')": 29.935606002807617,
+   "('winter_wheat', 'record')": 31.391808032989502,
+   "('corn', 'record')": 36.59016704559326
+  }
+ }
+}

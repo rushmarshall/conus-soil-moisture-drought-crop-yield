@@ -1,0 +1,406 @@
+{
+ "n_counties": 1535,
+ "n_states": 37,
+ "pooled": {
+  "prevented_planting": {
+   "indemnity": 1555288383.9299998,
+   "indemnity_share": 0.5055893352974574,
+   "row_share": 0.2838044517274341
+  },
+  "unharvested": {
+   "indemnity": 525930799.34999996,
+   "indemnity_share": 0.1709682950141514,
+   "row_share": 0.22687423187218353
+  },
+  "harvested": {
+   "indemnity": 959696531.5699999,
+   "indemnity_share": 0.3119757959341835,
+   "row_share": 0.4484432609586235
+  },
+  "replant": {
+   "indemnity": 3793462.12,
+   "indemnity_share": 0.0012331693668800692,
+   "row_share": 0.007080431517137785
+  },
+  "other_listed": {
+   "indemnity": 15813826.079999998,
+   "indemnity_share": 0.005140719816921521,
+   "row_share": 0.01840775638399563
+  },
+  "undecoded": {
+   "indemnity": 15666060.580000002,
+   "indemnity_share": 0.005092684570405941,
+   "row_share": 0.015389867540625426
+  },
+  "indemnity_total": 3076189063.63,
+  "rows_total": 146460
+ },
+ "by_aridity": {
+  "arid_semiarid": {
+   "n": 352,
+   "n_states": 14,
+   "prevented_planting": {
+    "indemnity": 473493961.46999997,
+    "indemnity_share": 0.5360438321422755,
+    "row_share": 0.25435265458193024
+   },
+   "unharvested": {
+    "indemnity": 152925008.33999997,
+    "indemnity_share": 0.17312682773496538,
+    "row_share": 0.27649208282582216
+   },
+   "harvested": {
+    "indemnity": 250476108.87999997,
+    "indemnity_share": 0.28356470027047637,
+    "row_share": 0.41355592175969047
+   },
+   "replant": {
+    "indemnity": 3068358.54,
+    "indemnity_share": 0.0034736972464479644,
+    "row_share": 0.027262305653077308
+   },
+   "other_listed": {
+    "indemnity": 1259180.28,
+    "indemnity_share": 0.0014255215009578305,
+    "row_share": 0.015404456545102816
+   },
+   "undecoded": {
+    "indemnity": 2089404.9,
+    "indemnity_share": 0.002365421104876774,
+    "row_share": 0.012932578634377015
+   },
+   "indemnity_total": 883312022.4100001,
+   "rows_total": 27914
+  },
+  "dry_subhumid": {
+   "n": 154,
+   "n_states": 11,
+   "prevented_planting": {
+    "indemnity": 206186348.42000002,
+    "indemnity_share": 0.37449429043627824,
+    "row_share": 0.3226949018425713
+   },
+   "unharvested": {
+    "indemnity": 124132647.75,
+    "indemnity_share": 0.22546093955948587,
+    "row_share": 0.20965371717095596
+   },
+   "harvested": {
+    "indemnity": 210033654.41,
+    "indemnity_share": 0.3814821154686194,
+    "row_share": 0.4135423339236595
+   },
+   "replant": {
+    "indemnity": 402686.88,
+    "indemnity_share": 0.0007313963244861016,
+    "row_share": 0.006556388710953691
+   },
+   "other_listed": {
+    "indemnity": 4792975.68,
+    "indemnity_share": 0.008705435835662868,
+    "row_share": 0.027582049059874148
+   },
+   "undecoded": {
+    "indemnity": 5024429.05,
+    "indemnity_share": 0.009125822375467496,
+    "row_share": 0.01997060929198538
+   },
+   "indemnity_total": 550572742.19,
+   "rows_total": 26539
+  },
+  "humid": {
+   "n": 1029,
+   "n_states": 33,
+   "prevented_planting": {
+    "indemnity": 875608074.04,
+    "indemnity_share": 0.5331582426942214,
+    "row_share": 0.28152205810427466
+   },
+   "unharvested": {
+    "indemnity": 248873143.26,
+    "indemnity_share": 0.15153899518316602,
+    "row_share": 0.21678785309813384
+   },
+   "harvested": {
+    "indemnity": 499186768.28,
+    "indemnity_share": 0.3039551005102017,
+    "row_share": 0.46909474279130936
+   },
+   "replant": {
+    "indemnity": 322416.7,
+    "indemnity_share": 0.00019631970773652005,
+    "row_share": 0.0011086113013140304
+   },
+   "other_listed": {
+    "indemnity": 9761670.120000001,
+    "indemnity_share": 0.005943886358798166,
+    "row_share": 0.016672644472703165
+   },
+   "undecoded": {
+    "indemnity": 8552226.629999999,
+    "indemnity_share": 0.005207455545876139,
+    "row_share": 0.014814090232264937
+   },
+   "indemnity_total": 1642304299.03,
+   "rows_total": 92007
+  }
+ },
+ "by_stage_code": {
+  "": {
+   "stage_class": "undecoded",
+   "indemnity_share": 1.3159139169499655e-06,
+   "rows": 1,
+   "years": [
+    2011,
+    2011
+   ]
+  },
+  "01": {
+   "stage_class": "other_listed",
+   "indemnity_share": 0.002336980094947988,
+   "rows": 798,
+   "years": [
+    1989,
+    1994
+   ]
+  },
+  "04": {
+   "stage_class": "other_listed",
+   "indemnity_share": 0.0026626703172575833,
+   "rows": 1117,
+   "years": [
+    1989,
+    1994
+   ]
+  },
+  "07": {
+   "stage_class": "other_listed",
+   "indemnity_share": 7.595111846743822e-07,
+   "rows": 1,
+   "years": [
+    1989,
+    1989
+   ]
+  },
+  "08": {
+   "stage_class": "other_listed",
+   "indemnity_share": -7.413052165620348e-06,
+   "rows": 83,
+   "years": [
+    1990,
+    1994
+   ]
+  },
+  "0H": {
+   "stage_class": "undecoded",
+   "indemnity_share": 0.005087544444206629,
+   "rows": 2241,
+   "years": [
+    1989,
+    1993
+   ]
+  },
+  "0P": {
+   "stage_class": "undecoded",
+   "indemnity_share": 3.228020058130721e-07,
+   "rows": 6,
+   "years": [
+    1989,
+    1993
+   ]
+  },
+  "0R": {
+   "stage_class": "undecoded",
+   "indemnity_share": 3.5014102765484382e-06,
+   "rows": 6,
+   "years": [
+    1989,
+    1992
+   ]
+  },
+  "DC": {
+   "stage_class": "other_listed",
+   "indemnity_share": -4.3397852745261955e-07,
+   "rows": 4,
+   "years": [
+    2009,
+    2009
+   ]
+  },
+  "FL": {
+   "stage_class": "other_listed",
+   "indemnity_share": 8.202818317747923e-06,
+   "rows": 3,
+   "years": [
+    2015,
+    2018
+   ]
+  },
+  "H": {
+   "stage_class": "harvested",
+   "indemnity_share": 0.3119757959341835,
+   "rows": 65679,
+   "years": [
+    1990,
+    2021
+   ]
+  },
+  "H3": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 1.3012854272605513e-06,
+   "rows": 21,
+   "years": [
+    1996,
+    1998
+   ]
+  },
+  "NP": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 1.9016321425631346e-05,
+   "rows": 25,
+   "years": [
+    1994,
+    1994
+   ]
+  },
+  "NR": {
+   "stage_class": "replant",
+   "indemnity_share": 0.0,
+   "rows": 39,
+   "years": [
+    1993,
+    1996
+   ]
+  },
+  "P": {
+   "stage_class": "other_listed",
+   "indemnity_share": 0.00014092495000565485,
+   "rows": 680,
+   "years": [
+    1991,
+    2021
+   ]
+  },
+  "P1": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 0.009093747514006729,
+   "rows": 2582,
+   "years": [
+    1995,
+    1998
+   ]
+  },
+  "P2": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 0.293776018114307,
+   "rows": 28426,
+   "years": [
+    1995,
+    2021
+   ]
+  },
+  "P3": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 1.7695401314432114e-05,
+   "rows": 53,
+   "years": [
+    1995,
+    1995
+   ]
+  },
+  "P4": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 0.006147826615599299,
+   "rows": 879,
+   "years": [
+    1995,
+    1995
+   ]
+  },
+  "PF": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 0.049711773498585375,
+   "rows": 2430,
+   "years": [
+    1998,
+    2021
+   ]
+  },
+  "PP": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 1.558096690696933e-06,
+   "rows": 3,
+   "years": [
+    1994,
+    1994
+   ]
+  },
+  "PT": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 0.14680843689011927,
+   "rows": 7121,
+   "years": [
+    1998,
+    2018
+   ]
+  },
+  "PU": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 6.195978077338523e-06,
+   "rows": 1,
+   "years": [
+    2010,
+    2010
+   ]
+  },
+  "R": {
+   "stage_class": "replant",
+   "indemnity_share": 0.0012331693668800692,
+   "rows": 998,
+   "years": [
+    1990,
+    2021
+   ]
+  },
+  "TH": {
+   "stage_class": "other_listed",
+   "indemnity_share": -9.708440990541185e-07,
+   "rows": 3,
+   "years": [
+    2019,
+    2021
+   ]
+  },
+  "TZ": {
+   "stage_class": "other_listed",
+   "indemnity_share": 0.0,
+   "rows": 7,
+   "years": [
+    2019,
+    2021
+   ]
+  },
+  "U3": {
+   "stage_class": "prevented_planting",
+   "indemnity_share": 5.765581904472067e-06,
+   "rows": 25,
+   "years": [
+    1996,
+    1998
+   ]
+  },
+  "UH": {
+   "stage_class": "unharvested",
+   "indemnity_share": 0.1709682950141514,
+   "rows": 33228,
+   "years": [
+    1989,
+    2021
+   ]
+  }
+ },
+ "n_counties_with_pp_em31": 1427,
+ "pp_share_all_causes": 0.0849343316400531,
+ "stage_listing": "RMA, History of Stage Codes 1989 Forward, last updated 24-Feb-2026 (pubfs-rma.fpac.usda.gov/pub/Web_Data_Files/Summary_of_Business/cause_of_loss/Stage_Code_Listing.pdf)",
+ "note": "commodity 0011 is all wheat (winter and spring); a stage code records the acreage disposition, not the date of the loss"
+}

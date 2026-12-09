@@ -1,0 +1,233 @@
+{
+ "rules": "anchor   the GGCMI Phase 3 calendar of the chapter holds planting and maturity days only (planting_month_by_county.csv,\n          evaluation_month_by_county.csv), with no flowering stage, and the chapter holds no documented constant for days\n          from planting to peak bloom; peak bloom itself is therefore not read. The closest anchor the chapter's calendar and\n          code hold is August, the fixed alternative anchor of the paper (panel columns *__aug; layer_lag.py run ... aug,\n          with the lags anchored at August): a calendar proxy, 1 to 2 months before the cotton evaluation month, not a\n          phenological stage.\n association  per county, the Pearson r of the yield anomaly with the 1-, 3- and 6-month ESMI 0-7 cm at the anchor\n          (county_statistics.family_stats, at least 20 joint years); the cross-county mean with its 95% joint\n          state-bootstrap interval (2,000 draws of county_statistics.py, seed 20261116, union of the five crops' states);\n          August minus evaluation month as the mean of the per-county difference, on the same draws.\n gain     the calibrated 6-month gain of the reference test (skill_benchmark.repair_permutation: blocked cross-validated R2\n          of the 6-month ESMI 0-7 cm minus that of the best single 1-month value of the same six months chosen inside each\n          training fold, minus its mean over 200 within-county permutations of the yield anomaly years, the cotton seed\n          stream of layer_lag.py) with the lags and the 6-month value anchored at the anchor; mean and interval; August\n          minus evaluation month on the same draws.\n lag      the pooled ridge distributed-lag regression of county_statistics.ridge_run (six 1-month values, lag 0 at the\n          anchor, inner leave-one-block-out penalty, every replicate refitted): loadings, weighted mean lag and interval.",
+ "selftest": {
+  "gates": {
+   "G1.assoc.m01.eval": {
+    "d": 4.163336342344337e-17,
+    "pass_": true
+   },
+   "G1.assoc.m01.aug": {
+    "d": 8.326672684688674e-17,
+    "pass_": true
+   },
+   "G1.assoc.m03.eval": {
+    "d": 2.7755575615628914e-17,
+    "pass_": true
+   },
+   "G1.assoc.m03.aug": {
+    "d": 6.938893903907228e-17,
+    "pass_": true
+   },
+   "G1.assoc.m06.eval": {
+    "d": 3.469446951953614e-17,
+    "pass_": true
+   },
+   "G1.assoc.m06.aug": {
+    "d": 9.540979117872439e-17,
+    "pass_": true
+   },
+   "G2.eval": {
+    "same_finite": true,
+    "max_abs_diff": 0.0,
+    "pass_": true
+   },
+   "G2.aug": {
+    "same_finite": true,
+    "max_abs_diff": 0.0,
+    "pass_": true
+   },
+   "G1.lag_gain.eval": {
+    "d": 0.0,
+    "pass_": true
+   },
+   "G3.sibling_aug": {
+    "d": 0.0,
+    "pass_": true
+   }
+  },
+  "plant_anchor_refused": true,
+  "plant_failed": [
+   "G1.assoc.m01.aug",
+   "G1.assoc.m03.aug",
+   "G1.assoc.m06.aug"
+  ],
+  "max_abs_dev": 9.540979117872439e-17,
+  "pass_": true
+ },
+ "n_counties": 465,
+ "n_states": 16,
+ "association": {
+  "m01.eval": {
+   "mean_r": -0.08239119441244973,
+   "mean_r_ci": [
+    -0.1306443358595359,
+    -0.04586116839579784
+   ],
+   "n": 465
+  },
+  "m01.aug": {
+   "mean_r": 0.11438800043213886,
+   "mean_r_ci": [
+    0.05639369295813707,
+    0.15955577264118997
+   ],
+   "n": 465
+  },
+  "m01.aug_minus_eval": {
+   "mean": 0.19677919484458858,
+   "ci": [
+    0.14074405147014044,
+    0.2487001965177063
+   ],
+   "n": 465
+  },
+  "m03.eval": {
+   "mean_r": 0.03178743134078191,
+   "mean_r_ci": [
+    -0.025662080754686508,
+    0.08224498566177373
+   ],
+   "n": 465
+  },
+  "m03.aug": {
+   "mean_r": 0.11859367588585575,
+   "mean_r_ci": [
+    0.028208959773997868,
+    0.17915737622617492
+   ],
+   "n": 465
+  },
+  "m03.aug_minus_eval": {
+   "mean": 0.08680624454507384,
+   "ci": [
+    0.01767480904479404,
+    0.14641420504389668
+   ],
+   "n": 465
+  },
+  "m06.eval": {
+   "mean_r": 0.04489507175804981,
+   "mean_r_ci": [
+    -0.05879432136374233,
+    0.10933833613537583
+   ],
+   "n": 465
+  },
+  "m06.aug": {
+   "mean_r": 0.11368908555668397,
+   "mean_r_ci": [
+    -0.0047679192513416955,
+    0.1813328746276829
+   ],
+   "n": 465
+  },
+  "m06.aug_minus_eval": {
+   "mean": 0.06879401379863417,
+   "ci": [
+    0.03914571649079982,
+    0.09303213894208391
+   ],
+   "n": 465
+  }
+ },
+ "lag_gain": {
+  "eval": {
+   "lag": {
+    "loadings": [
+     -0.049201536075719005,
+     -0.004029021534246816,
+     0.0688594414520157,
+     0.01738813881374907,
+     -0.014843338310847186,
+     0.00459360592432029
+    ],
+    "weighted_mean_lag": 1.7383730988587567,
+    "ci": [
+     1.5191884544668188,
+     2.4225529926719553
+    ],
+    "penalty_index_full": [
+     6,
+     5,
+     6,
+     5,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "n_finite_draws": 2000
+   },
+   "gain": {
+    "mean": -0.045922393925249855,
+    "ci": [
+     -0.056253657162142555,
+     -0.032927468868890274
+    ],
+    "n": 465,
+    "raw_gain_mean": -0.008174668392023143,
+    "perm_gain_mean": 0.03774772553322672
+   }
+  },
+  "aug": {
+   "lag": {
+    "loadings": [
+     0.06631485903694348,
+     0.09004072294435524,
+     -0.021014438308143885,
+     -0.07272245331969253,
+     0.07547348737991261,
+     -0.010087778171004114
+    ],
+    "weighted_mean_lag": 2.093138606626339,
+    "ci": [
+     1.7315682544527806,
+     2.629108686485833
+    ],
+    "penalty_index_full": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     5,
+     5,
+     5,
+     5
+    ],
+    "n_finite_draws": 2000
+   },
+   "gain": {
+    "mean": -0.028715540260532108,
+    "ci": [
+     -0.051243115207043416,
+     -0.00806154351259587
+    ],
+    "n": 465,
+    "raw_gain_mean": 0.009605712793767757,
+    "perm_gain_mean": 0.038321253054299856
+   }
+  },
+  "gain_aug_minus_eval": {
+   "mean": 0.017206853664717758,
+   "ci": [
+    -0.001639337722224559,
+    0.03133118133427882
+   ],
+   "n": 465
+  }
+ }
+}

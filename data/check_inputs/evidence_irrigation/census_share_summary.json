@@ -1,0 +1,297 @@
+{
+ "corn": {
+  "counts": {
+   "county_census_rows": 15573,
+   "total_withheld_D": 1622,
+   "irrigated_withheld_D": 3869,
+   "share_finite": 10763,
+   "irrigated_absent_set_zero": 4719
+  },
+  "n_sample": 2099,
+  "census_share_available": 2078,
+  "spearman_census2002_2017_vs_mirca": 0.7666208152240316,
+  "max_abs_diff_census2002_2017_vs_mirca_median": 0.0121904851648232,
+  "class_agreement_025": 0.972972972972973,
+  "within_county_range_1997_2021": {
+   "median": 0.002805591134734016,
+   "p90": 0.3420812026415915,
+   "share_over_0p10": 0.250384024577573
+  },
+  "corn_belt_classes": {
+   "mirca": {
+    "c0": {
+     "n": 604,
+     "n_states": 8
+    },
+    "c1": {
+     "n": 62,
+     "n_states": 7
+    },
+    "c2": {
+     "n": 19,
+     "n_states": 6
+    },
+    "c3": {
+     "n": 9,
+     "n_states": 3
+    },
+    "missing": 0
+   },
+   "census": {
+    "c0": {
+     "n": 616,
+     "n_states": 8
+    },
+    "c1": {
+     "n": 45,
+     "n_states": 7
+    },
+    "c2": {
+     "n": 15,
+     "n_states": 6
+    },
+    "c3": {
+     "n": 12,
+     "n_states": 3
+    },
+    "missing": 6
+   }
+  }
+ },
+ "soybean": {
+  "counts": {
+   "county_census_rows": 12508,
+   "total_withheld_D": 1522,
+   "irrigated_withheld_D": 2934,
+   "share_finite": 8378,
+   "irrigated_absent_set_zero": 4409
+  },
+  "n_sample": 1491,
+  "census_share_available": 1472,
+  "spearman_census2002_2017_vs_mirca": 0.7292393283544295,
+  "max_abs_diff_census2002_2017_vs_mirca_median": 0.0048203218789755475,
+  "class_agreement_025": 0.9812369701181376,
+  "within_county_range_1997_2021": {
+   "median": 0.0,
+   "p90": 0.2334892928458232,
+   "share_over_0p10": 0.16928197812648596
+  },
+  "corn_belt_classes": {
+   "mirca": {
+    "c0": {
+     "n": 607,
+     "n_states": 8
+    },
+    "c1": {
+     "n": 23,
+     "n_states": 7
+    },
+    "c2": {
+     "n": 13,
+     "n_states": 5
+    },
+    "c3": {
+     "n": 1,
+     "n_states": 1
+    },
+    "missing": 0
+   },
+   "census": {
+    "c0": {
+     "n": 603,
+     "n_states": 8
+    },
+    "c1": {
+     "n": 18,
+     "n_states": 7
+    },
+    "c2": {
+     "n": 13,
+     "n_states": 5
+    },
+    "c3": {
+     "n": 3,
+     "n_states": 3
+    },
+    "missing": 7
+   }
+  }
+ },
+ "winter_wheat": {
+  "counts": {
+   "county_census_rows": 11933,
+   "total_withheld_D": 2942,
+   "irrigated_withheld_D": 2467,
+   "share_finite": 7127,
+   "irrigated_absent_set_zero": 5122
+  },
+  "n_sample": 1772,
+  "census_share_available": 1687,
+  "spearman_census2002_2017_vs_mirca": 0.614249325535113,
+  "max_abs_diff_census2002_2017_vs_mirca_median": 0.01127195820293539,
+  "class_agreement_025": 0.9595654797827399,
+  "within_county_range_1997_2021": {
+   "median": 0.0,
+   "p90": 0.13398720080786783,
+   "share_over_0p10": 0.12418300653594772
+  },
+  "corn_belt_classes": {
+   "mirca": {
+    "c0": {
+     "n": 433,
+     "n_states": 7
+    },
+    "c1": {
+     "n": 32,
+     "n_states": 5
+    },
+    "c2": {
+     "n": 10,
+     "n_states": 3
+    },
+    "c3": {
+     "n": 1,
+     "n_states": 1
+    },
+    "missing": 0
+   },
+   "census": {
+    "c0": {
+     "n": 440,
+     "n_states": 7
+    },
+    "c1": {
+     "n": 16,
+     "n_states": 4
+    },
+    "c2": {
+     "n": 6,
+     "n_states": 3
+    },
+    "c3": {
+     "n": 0,
+     "n_states": 0
+    },
+    "missing": 14
+   }
+  }
+ },
+ "cotton": {
+  "counts": {
+   "county_census_rows": 3749,
+   "total_withheld_D": 786,
+   "irrigated_withheld_D": 955,
+   "share_finite": 2255,
+   "irrigated_absent_set_zero": 656
+  },
+  "n_sample": 465,
+  "census_share_available": 442,
+  "spearman_census2002_2017_vs_mirca": 0.9517096577365142,
+  "max_abs_diff_census2002_2017_vs_mirca_median": 0.016745926001490614,
+  "class_agreement_025": 0.9519230769230769,
+  "within_county_range_1997_2021": {
+   "median": 0.03710314930511284,
+   "p90": 0.3730858769829302,
+   "share_over_0p10": 0.400329489291598
+  },
+  "corn_belt_classes": {
+   "mirca": {
+    "c0": {
+     "n": 0,
+     "n_states": 0
+    },
+    "c1": {
+     "n": 0,
+     "n_states": 0
+    },
+    "c2": {
+     "n": 2,
+     "n_states": 1
+    },
+    "c3": {
+     "n": 5,
+     "n_states": 1
+    },
+    "missing": 0
+   },
+   "census": {
+    "c0": {
+     "n": 0,
+     "n_states": 0
+    },
+    "c1": {
+     "n": 0,
+     "n_states": 0
+    },
+    "c2": {
+     "n": 2,
+     "n_states": 1
+    },
+    "c3": {
+     "n": 4,
+     "n_states": 1
+    },
+    "missing": 1
+   }
+  }
+ },
+ "sorghum": {
+  "counts": {
+   "county_census_rows": 6601,
+   "total_withheld_D": 2418,
+   "irrigated_withheld_D": 1119,
+   "share_finite": 3363,
+   "irrigated_absent_set_zero": 2195
+  },
+  "n_sample": 490,
+  "census_share_available": 470,
+  "spearman_census2002_2017_vs_mirca": 0.878225719330314,
+  "max_abs_diff_census2002_2017_vs_mirca_median": 0.004969544592778438,
+  "class_agreement_025": 0.9581497797356828,
+  "within_county_range_1997_2021": {
+   "median": 0.0,
+   "p90": 0.2457234160667852,
+   "share_over_0p10": 0.17100694444444445
+  },
+  "corn_belt_classes": {
+   "mirca": {
+    "c0": {
+     "n": 57,
+     "n_states": 2
+    },
+    "c1": {
+     "n": 6,
+     "n_states": 1
+    },
+    "c2": {
+     "n": 0,
+     "n_states": 0
+    },
+    "c3": {
+     "n": 0,
+     "n_states": 0
+    },
+    "missing": 0
+   },
+   "census": {
+    "c0": {
+     "n": 57,
+     "n_states": 2
+    },
+    "c1": {
+     "n": 5,
+     "n_states": 1
+    },
+    "c2": {
+     "n": 0,
+     "n_states": 0
+    },
+    "c3": {
+     "n": 0,
+     "n_states": 0
+    },
+    "missing": 1
+   }
+  }
+ }
+}

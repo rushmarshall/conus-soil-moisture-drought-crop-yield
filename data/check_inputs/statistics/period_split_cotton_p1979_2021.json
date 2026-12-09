@@ -1,0 +1,31 @@
+{
+ "crop": "cotton",
+ "part": "p1979_2021",
+ "ch1_work": "/private/tmp/claude-501/-Users-sebastianmarshall-Desktop-Research-Papers/b4eedd67-95ab-492b-86b5-4bfc4526c3b7/scratchpad/ch1_work",
+ "min_years": {
+  "p1979_2021": 24
+ },
+ "n_counties_crop": 465,
+ "gain": {
+  "p1979_2021": {
+   "mean": -0.07624805647965353,
+   "ci": [
+    -0.10192338705378232,
+    -0.04447690129496769
+   ],
+   "n": 376,
+   "n_states": 16,
+   "no_floor": {
+    "mean": -0.9309333600421077,
+    "ci": [
+     -3.2169595288706203,
+     0.21960305303396657
+    ],
+    "n": 465,
+    "n_states": 16
+   },
+   "joint_years_median": 40.0
+  }
+ },
+ "lag": {}
+}

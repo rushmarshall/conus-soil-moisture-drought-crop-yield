@@ -1,0 +1,288 @@
+{
+ "n_counties": 1535,
+ "pp_codes": [
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "PF",
+  "PP",
+  "PT",
+  "PU",
+  "NP",
+  "H3",
+  "U3"
+ ],
+ "arms": {
+  "em31": {
+   "n": 1535,
+   "n_states": 37,
+   "rho": -0.6186148493357178,
+   "rho_ci": [
+    -0.7609581292021574,
+    -0.37001179068742107
+   ],
+   "nan_draws": 0,
+   "descriptive": false,
+   "partial_rho_given_aridity": -0.30305792339160537,
+   "partial_ci": [
+    -0.4556769113939442,
+    -0.1340307441809991
+   ],
+   "partial_nan_draws": 0,
+   "within": {
+    "arid_semiarid": {
+     "n": 352,
+     "n_states": 14,
+     "rho": -0.24621631608533304,
+     "rho_ci": [
+      -0.5215676259517791,
+      -0.021480473599463038
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "dry_subhumid": {
+     "n": 154,
+     "n_states": 11,
+     "rho": -0.4871764541593764,
+     "rho_ci": [
+      -0.7962799920224216,
+      -0.29472377860589244
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "humid": {
+     "n": 1029,
+     "n_states": 33,
+     "rho": -0.1332827728413502,
+     "rho_ci": [
+      -0.3494240474645236,
+      0.06078344049966573
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    }
+   },
+   "rho_share_aridity": 0.7006739118647412,
+   "n_share_undefined": 0
+  },
+  "hail21": {
+   "n": 1535,
+   "n_states": 37,
+   "rho": 0.5266210241597916,
+   "rho_ci": [
+    0.26017261302697287,
+    0.6522377329986814
+   ],
+   "nan_draws": 0,
+   "descriptive": false,
+   "partial_rho_given_aridity": 0.14065700806261072,
+   "partial_ci": [
+    0.01911451610296266,
+    0.26342947048433
+   ],
+   "partial_nan_draws": 0,
+   "within": {
+    "arid_semiarid": {
+     "n": 352,
+     "n_states": 14,
+     "rho": 0.24335956179809287,
+     "rho_ci": [
+      -0.06490677326986213,
+      0.5277799397385435
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "dry_subhumid": {
+     "n": 154,
+     "n_states": 11,
+     "rho": -0.008874942498820822,
+     "rho_ci": [
+      -0.26521548120646105,
+      0.24033043210342805
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "humid": {
+     "n": 1029,
+     "n_states": 33,
+     "rho": -0.07592179248184959,
+     "rho_ci": [
+      -0.1921363651369183,
+      0.06404843372505326
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    }
+   },
+   "rho_share_aridity": -0.6938267956094566,
+   "n_share_undefined": 0
+  },
+  "freeze42": {
+   "n": 1535,
+   "n_states": 37,
+   "rho": 0.12999226455420546,
+   "rho_ci": [
+    -0.045602496508339196,
+    0.2586936094507655
+   ],
+   "nan_draws": 0,
+   "descriptive": false,
+   "partial_rho_given_aridity": -0.00015757440662778107,
+   "partial_ci": [
+    -0.12209885047810572,
+    0.12444940332976888
+   ],
+   "partial_nan_draws": 0,
+   "within": {
+    "arid_semiarid": {
+     "n": 352,
+     "n_states": 14,
+     "rho": 0.04560697407722902,
+     "rho_ci": [
+      -0.19808324495830376,
+      0.36630988160287653
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "dry_subhumid": {
+     "n": 154,
+     "n_states": 11,
+     "rho": -0.07259096674605164,
+     "rho_ci": [
+      -0.4206080982682554,
+      0.23746228604249275
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "humid": {
+     "n": 1029,
+     "n_states": 33,
+     "rho": 0.005654004418002999,
+     "rho_ci": [
+      -0.1327396588906951,
+      0.15787993062238934
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    }
+   },
+   "rho_share_aridity": -0.20085189793602684,
+   "n_share_undefined": 0
+  },
+  "em31_no_pp": {
+   "n": 1535,
+   "n_states": 37,
+   "rho": -0.6049523894138565,
+   "rho_ci": [
+    -0.7591954925229832,
+    -0.33310198984817885
+   ],
+   "nan_draws": 0,
+   "descriptive": false,
+   "partial_rho_given_aridity": -0.297121308905758,
+   "partial_ci": [
+    -0.4545231373026983,
+    -0.12490707350261486
+   ],
+   "partial_nan_draws": 0,
+   "within": {
+    "arid_semiarid": {
+     "n": 352,
+     "n_states": 14,
+     "rho": -0.26982804114358105,
+     "rho_ci": [
+      -0.509450788108764,
+      -0.06724514472544847
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "dry_subhumid": {
+     "n": 154,
+     "n_states": 11,
+     "rho": -0.5586243776539648,
+     "rho_ci": [
+      -0.80068631771499,
+      -0.3815310411690375
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "humid": {
+     "n": 1029,
+     "n_states": 33,
+     "rho": -0.057150181921402754,
+     "rho_ci": [
+      -0.2962946061005292,
+      0.1290446861922841
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    }
+   },
+   "rho_share_aridity": 0.6765606847202241,
+   "n_share_undefined": 0
+  },
+  "em31_no_pp_numerator": {
+   "n": 1535,
+   "n_states": 37,
+   "rho": -0.5835196897656337,
+   "rho_ci": [
+    -0.734479179314236,
+    -0.3170007894624174
+   ],
+   "nan_draws": 0,
+   "descriptive": false,
+   "partial_rho_given_aridity": -0.3195552584656503,
+   "partial_ci": [
+    -0.44708256008423974,
+    -0.162954528079124
+   ],
+   "partial_nan_draws": 0,
+   "within": {
+    "arid_semiarid": {
+     "n": 352,
+     "n_states": 14,
+     "rho": -0.2634813180688882,
+     "rho_ci": [
+      -0.49584495003996043,
+      -0.06851802412039655
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "dry_subhumid": {
+     "n": 154,
+     "n_states": 11,
+     "rho": -0.5600602611042584,
+     "rho_ci": [
+      -0.776809622535398,
+      -0.3838429111264355
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "humid": {
+     "n": 1029,
+     "n_states": 33,
+     "rho": -0.01994876862273692,
+     "rho_ci": [
+      -0.19975367346905773,
+      0.12610510934186908
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    }
+   },
+   "rho_share_aridity": 0.6001957775426489,
+   "n_share_undefined": 0
+  }
+ }
+}

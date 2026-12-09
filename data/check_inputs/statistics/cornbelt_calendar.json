@@ -1,0 +1,315 @@
+{
+ "rules": "regions   the Corn Belt of county_statistics.REGIONS (states 17 18 19 26 27 29 39 55), checked equal to the list of\n           further_analyses.REGIONS that calendar_maturity_gap.py reads; outside = every other county of the crop's fixed set.\n offset    on the counties of the fixed set holding both crops (the panel's evaluation month, one month before the GGCMI\n           Phase 3 rainfed maturity month), inside and outside the Corn Belt: n, the mean evaluation month of each crop, the\n           mean of corn minus soybean, and the shares of counties where corn is evaluated later, in the same month, earlier.\n centre    the pooled ridge distributed-lag regression of record (layer_lag.py run swvl1; lag_center_stats.fit), refitted\n           for corn and for soybean on the counties inside and outside the Corn Belt; weighted mean lag sum m|b_m| / sum |b_m|.\n calendar  the Table S4 form (figure_derived_values.calendar_centre): the mean evaluation month of the counties fitted minus\n           their weighted mean lag; its interval over the published joint state draws (2,000, seed 20261116, union of the five\n           crops' states), per replicate the replicate-weighted mean evaluation month minus the replicate's refitted lag;\n           corn minus soybean in calendar centre and in lag within each region, within the same draws (percentile 95%,\n           finite replicates counted). The Corn Belt has 8 states, fewer than MIN_STATES = 10: descriptive only there.\nGates (any failure exits 1 and writes nothing):\n G1  the all-county corn and soybean fits reproduce lag.<crop>.l0_7.{loadings,weighted_mean_lag,weighted_mean_lag.ci} of\n     data/printed_values.csv at |d| <= 1e-12.\n G2  the panel reproduces cal.cornbelt.corn.eval_month_09.share and cal.cornbelt.soybean.eval_month_08.share (and their n),\n     and the all-county calendar centres reproduce calendar_centre.corn and .soybean of data/results/figure_derived_values.json,\n     |d| <= 1e-9.\n G3  the two Corn Belt lists are equal.\n Plant: 1e-9 added to the first corn loading of the same fit must fail G1 (recorded as gates.plant_loadings; the run\n stops when it passes); --plant loadings applies it to G1 itself, which must then stop the run.",
+ "gates": {
+  "G3": {
+   "county_statistics": [
+    17,
+    18,
+    19,
+    26,
+    27,
+    29,
+    39,
+    55
+   ],
+   "further_analyses": [
+    17,
+    18,
+    19,
+    26,
+    27,
+    29,
+    39,
+    55
+   ],
+   "pass_": true
+  },
+  "G1.corn": {
+   "loadings": 0.0,
+   "weighted_mean_lag": 0.0,
+   "ci": 0.0,
+   "pass_": true
+  },
+  "plant_loadings": {
+   "gate_on_planted": {
+    "loadings": 9.999999994736442e-10,
+    "weighted_mean_lag": 0.0,
+    "ci": 0.0,
+    "pass_": false
+   },
+   "refused": true,
+   "pass_": true
+  },
+  "G1.soybean": {
+   "loadings": 0.0,
+   "weighted_mean_lag": 0.0,
+   "ci": 0.0,
+   "pass_": true
+  },
+  "G2": {
+   "checks": {
+    "cal.cornbelt.corn.eval_month_09.share": {
+     "d": 0.0,
+     "n": 694,
+     "n_published": 694,
+     "pass_": true
+    },
+    "cal.cornbelt.soybean.eval_month_08.share": {
+     "d": 0.0,
+     "n": 644,
+     "n_published": 644,
+     "pass_": true
+    },
+    "calendar_centre.corn": {
+     "value": 6.832117550083291,
+     "published": 6.832117550083293,
+     "d": 1.7763568394002505e-15,
+     "pass_": true
+    },
+    "calendar_centre.soybean": {
+     "value": 7.43745297950772,
+     "published": 7.4374529795077216,
+     "d": 1.7763568394002505e-15,
+     "pass_": true
+    }
+   },
+   "pass_": true
+  }
+ },
+ "offset": {
+  "cornbelt": {
+   "n_paired": 644,
+   "n_states": 8,
+   "mean_eval_corn": 8.703416149068323,
+   "mean_eval_soybean": 8.237577639751553,
+   "corn_minus_soybean": 0.4658385093167702,
+   "share_corn_later": 56.05590062111801,
+   "share_equal": 31.366459627329192,
+   "share_corn_earlier": 12.577639751552795
+  },
+  "outside": {
+   "n_paired": 800,
+   "n_states": 20,
+   "mean_eval_corn": 8.0375,
+   "mean_eval_soybean": 8.51,
+   "corn_minus_soybean": -0.4725,
+   "share_corn_later": 16.625,
+   "share_equal": 33.375,
+   "share_corn_earlier": 50.0
+  },
+  "all": {
+   "n_paired": 1444,
+   "n_states": 28,
+   "mean_eval_corn": 8.334487534626039,
+   "mean_eval_soybean": 8.388504155124654,
+   "corn_minus_soybean": -0.054016620498614956,
+   "share_corn_later": 34.21052631578947,
+   "share_equal": 32.4792243767313,
+   "share_corn_earlier": 33.310249307479225
+  }
+ },
+ "fits": {
+  "corn.all": {
+   "n_counties": 2099,
+   "n_states": 40,
+   "descriptive_only": false,
+   "loadings": [
+    0.07441714056392763,
+    0.1508975124202921,
+    0.12403214805805693,
+    0.021182144202821,
+    -0.016083402258109523,
+    -0.014394314132835907
+   ],
+   "weighted_mean_lag": 1.4932754942235211,
+   "weighted_mean_lag_ci": [
+    1.1811991505148405,
+    1.8112273240558177
+   ],
+   "mean_eval_month": 8.325393044306812,
+   "calendar_centre": 6.832117550083291,
+   "calendar_centre_ci": [
+    6.594832014275849,
+    7.081651510690968
+   ],
+   "n_finite": 2000
+  },
+  "corn.cornbelt": {
+   "n_counties": 694,
+   "n_states": 8,
+   "descriptive_only": true,
+   "loadings": [
+    0.04330892796270251,
+    0.08942262653185885,
+    0.09653542424462215,
+    0.021201976991118875,
+    -0.03539191152139341,
+    -0.03561865213300672
+   ],
+   "weighted_mean_lag": 2.0709260546964314,
+   "weighted_mean_lag_ci": [
+    1.6868223846842765,
+    2.473813589935499
+   ],
+   "mean_eval_month": 8.708933717579251,
+   "calendar_centre": 6.63800766288282,
+   "calendar_centre_ci": [
+    6.502123411217741,
+    6.781092451623418
+   ],
+   "n_finite": 2000
+  },
+  "corn.outside": {
+   "n_counties": 1405,
+   "n_states": 32,
+   "descriptive_only": false,
+   "loadings": [
+    0.0976093023333209,
+    0.18993232982049568,
+    0.1343016618384756,
+    0.017587033663905308,
+    0.0029324889957201036,
+    0.0046996906542363884
+   ],
+   "weighted_mean_lag": 1.2224804245750764,
+   "weighted_mean_lag_ci": [
+    1.0873474251841366,
+    1.5547114115484781
+   ],
+   "mean_eval_month": 8.13594306049822,
+   "calendar_centre": 6.913462635923144,
+   "calendar_centre_ci": [
+    6.527267416864868,
+    7.078597559170616
+   ],
+   "n_finite": 2000
+  },
+  "soybean.all": {
+   "n_counties": 1491,
+   "n_states": 28,
+   "descriptive_only": false,
+   "loadings": [
+    0.194287446940028,
+    0.17629741323841325,
+    0.04829459041715086,
+    -0.0161162754749037,
+    -0.03009171705055994,
+    -0.0015490026119214194
+   ],
+   "weighted_mean_lag": 0.9629494349792009,
+   "weighted_mean_lag_ci": [
+    0.7628767377507996,
+    1.2909504484777234
+   ],
+   "mean_eval_month": 8.400402414486921,
+   "calendar_centre": 7.43745297950772,
+   "calendar_centre_ci": [
+    7.082056262882127,
+    7.6581155714511295
+   ],
+   "n_finite": 2000
+  },
+  "soybean.cornbelt": {
+   "n_counties": 644,
+   "n_states": 8,
+   "descriptive_only": true,
+   "loadings": [
+    0.15962576874779036,
+    0.11318613930163494,
+    0.03530217525230928,
+    -0.041185625208793784,
+    -0.07362024519511506,
+    -0.01889444971033627
+   ],
+   "weighted_mean_lag": 1.5760024783736883,
+   "weighted_mean_lag_ci": [
+    1.3418689581123489,
+    1.8812978608334128
+   ],
+   "mean_eval_month": 8.237577639751553,
+   "calendar_centre": 6.661575161377865,
+   "calendar_centre_ci": [
+    6.386803189882992,
+    6.883650420412413
+   ],
+   "n_finite": 2000
+  },
+  "soybean.outside": {
+   "n_counties": 847,
+   "n_states": 20,
+   "descriptive_only": false,
+   "loadings": [
+    0.20887906846015716,
+    0.2159907708126789,
+    0.061979803705320954,
+    0.011829382094778794,
+    0.012184688010847806,
+    0.004328479651106534
+   ],
+   "weighted_mean_lag": 0.8653463330644704,
+   "weighted_mean_lag_ci": [
+    0.7506753074850776,
+    1.21831471481923
+   ],
+   "mean_eval_month": 8.524203069657615,
+   "calendar_centre": 7.658856736593144,
+   "calendar_centre_ci": [
+    7.284381945961255,
+    7.785503817409046
+   ],
+   "n_finite": 2000
+  }
+ },
+ "corn_minus_soybean": {
+  "all.calendar_centre": {
+   "diff": -0.6053354294244286,
+   "ci": [
+    -0.8821884709853015,
+    -0.2437771133227623
+   ],
+   "n_finite": 2000
+  },
+  "all.weighted_mean_lag": {
+   "diff": 0.5303260592443202,
+   "ci": [
+    0.15599499219501176,
+    0.7926260519250711
+   ],
+   "n_finite": 2000
+  },
+  "cornbelt.calendar_centre": {
+   "diff": -0.023567498495045136,
+   "ci": [
+    -0.31787942012964654,
+    0.297079369502178
+   ],
+   "n_finite": 2000
+  },
+  "cornbelt.weighted_mean_lag": {
+   "diff": 0.4949235763227431,
+   "ci": [
+    0.04382082432098542,
+    0.9679057470309069
+   ],
+   "n_finite": 2000
+  },
+  "outside.calendar_centre": {
+   "diff": -0.7453941006699996,
+   "ci": [
+    -1.0886710408622635,
+    -0.41981297263646344
+   ],
+   "n_finite": 2000
+  },
+  "outside.weighted_mean_lag": {
+   "diff": 0.35713409151060604,
+   "ci": [
+    0.06049465097243027,
+    0.6468765736388732
+   ],
+   "n_finite": 2000
+  }
+ },
+ "n_boot": 2000,
+ "seed": 20261116
+}

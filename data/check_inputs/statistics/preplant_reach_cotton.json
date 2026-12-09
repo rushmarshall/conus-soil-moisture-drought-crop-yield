@@ -1,0 +1,196 @@
+{
+ "crop": "cotton",
+ "control": {
+  "key": "accum.cotton.l0_7.gain_m6_vs_benchmark",
+  "max_abs_dev": 0.0,
+  "tol": 1e-09,
+  "pass_": true,
+  "trunc_equals_mean1m6_on_full_season": true
+ },
+ "span": {
+  "median": 5.0,
+  "q25": 5.0,
+  "q75": 6.0,
+  "n": 465,
+  "counts": {
+   "5": 262,
+   "6": 190,
+   "7": 13
+  }
+ },
+ "n_full_season": 203,
+ "n_preplant_reach": 262,
+ "arms": {
+  "published": {
+   "raw_gain_mean": -0.008174668392023143,
+   "perm_gain_mean": 0.03774772553322672,
+   "all": {
+    "mean": -0.045922393925249855,
+    "ci": [
+     -0.056253657162142555,
+     -0.032927468868890274
+    ],
+    "n": 465,
+    "n_states": 16,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "full_season": {
+    "mean": -0.030665745549449664,
+    "ci": [
+     -0.04023999594292013,
+     0.0012847659647056916
+    ],
+    "n": 203,
+    "n_states": 10,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "preplant_reach": {
+    "mean": -0.057743384842377496,
+    "ci": [
+     -0.07144559233945501,
+     -0.04320936086299234
+    ],
+    "n": 262,
+    "n_states": 12,
+    "resolved": true,
+    "n_draws_finite": 2000
+   }
+  },
+  "mean1m6": {
+   "raw_gain_mean": -0.0054640718180391495,
+   "perm_gain_mean": 0.0380109007311485,
+   "all": {
+    "mean": -0.04347497254918765,
+    "ci": [
+     -0.05312489193565075,
+     -0.03134932635594762
+    ],
+    "n": 465,
+    "n_states": 16,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "full_season": {
+    "mean": -0.030460220297848534,
+    "ci": [
+     -0.03783471771879511,
+     -0.002800404568080428
+    ],
+    "n": 203,
+    "n_states": 10,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "preplant_reach": {
+    "mean": -0.053558921812629785,
+    "ci": [
+     -0.06691706630264063,
+     -0.03700435212019545
+    ],
+    "n": 262,
+    "n_states": 12,
+    "resolved": true,
+    "n_draws_finite": 2000
+   }
+  },
+  "trunc": {
+   "raw_gain_mean": -0.010675148695742175,
+   "perm_gain_mean": 0.03481976294867465,
+   "all": {
+    "mean": -0.045494911644416824,
+    "ci": [
+     -0.055843343015006944,
+     -0.031846025675641314
+    ],
+    "n": 465,
+    "n_states": 16,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "full_season": {
+    "mean": -0.030460220297848534,
+    "ci": [
+     -0.03783471771879511,
+     -0.002800404568080428
+    ],
+    "n": 203,
+    "n_states": 10,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "preplant_reach": {
+    "mean": -0.057143928222101424,
+    "ci": [
+     -0.06513112392324724,
+     -0.040838301277458154
+    ],
+    "n": 262,
+    "n_states": 12,
+    "resolved": true,
+    "n_draws_finite": 2000
+   }
+  }
+ },
+ "contrasts": {
+  "published.full_season_minus_preplant_reach": {
+   "diff": 0.027077639292927832,
+   "ci": [
+    0.009522343745127447,
+    0.06536992849806778
+   ]
+  },
+  "trunc_minus_mean1m6.all": {
+   "mean": -0.0020199390952291793,
+   "ci": [
+    -0.0058458541920749715,
+    0.004088494750165556
+   ],
+   "n": 465,
+   "n_states": 16,
+   "resolved": true,
+   "n_draws_finite": 2000
+  },
+  "trunc_minus_mean1m6.preplant_reach": {
+   "mean": -0.003585006409471634,
+   "ci": [
+    -0.010881577682200574,
+    0.008567288517949316
+   ],
+   "n": 262,
+   "n_states": 12,
+   "resolved": true,
+   "n_draws_finite": 2000
+  },
+  "trunc_minus_published.all": {
+   "mean": 0.00042748228083303876,
+   "ci": [
+    -0.0027400272316947514,
+    0.005838070987084536
+   ],
+   "n": 465,
+   "n_states": 16,
+   "resolved": true,
+   "n_draws_finite": 2000
+  },
+  "trunc_minus_published.preplant_reach": {
+   "mean": 0.0005994566202760721,
+   "ci": [
+    -0.0050677007192289555,
+    0.013347375483855136
+   ],
+   "n": 262,
+   "n_states": 12,
+   "resolved": true,
+   "n_draws_finite": 2000
+  }
+ },
+ "construction": {
+  "mean1m6_vs_m06_r_mean": 0.9792227637821451,
+  "mean1m6_vs_m06_r_median": 0.9846502790210558,
+  "mean1m6_vs_m06_r_p05": 0.9536416661066555,
+  "n": 465,
+  "n_full_season_paired": 203
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "crop": "winter_wheat",
+ "control": {
+  "key": "accum.winter_wheat.l0_7.gain_m6_vs_benchmark",
+  "max_abs_dev": 0.0,
+  "tol": 1e-12,
+  "pass_": true,
+  "all_counties_stratum_equals_record": true
+ },
+ "strata": {
+  "aridity.arid_semiarid": {
+   "mean": 0.06252154307395201,
+   "ci": [
+    0.036833616266100155,
+    0.09229590933307433
+   ],
+   "n": 384,
+   "n_states": 14,
+   "resolved": true
+  },
+  "aridity.dry_subhumid": {
+   "mean": -0.015034605425316013,
+   "ci": [
+    -0.039601136364578286,
+    0.011077230038998806
+   ],
+   "n": 158,
+   "n_states": 12,
+   "resolved": true
+  },
+  "aridity.humid": {
+   "mean": 0.01185189048581248,
+   "ci": [
+    -0.002944813241834707,
+    0.026911259693553954
+   ],
+   "n": 1230,
+   "n_states": 33,
+   "resolved": true
+  },
+  "sign.r_positive": {
+   "mean": 0.022352507900699658,
+   "ci": [
+    0.004177497680126577,
+    0.04207059342104413
+   ],
+   "n": 826,
+   "n_states": 31,
+   "resolved": true
+  },
+  "sign.r_negative": {
+   "mean": 0.018760527119206213,
+   "ci": [
+    0.001195711347376093,
+    0.03490084398470768
+   ],
+   "n": 946,
+   "n_states": 32,
+   "resolved": true
+  }
+ },
+ "contrasts": {
+  "arid_semiarid_minus_humid": {
+   "diff": 0.05066965258813953,
+   "ci": [
+    0.021327683417298057,
+    0.0828242369598167
+   ]
+  },
+  "r_positive_minus_r_negative": {
+   "diff": 0.0035919807814934444,
+   "ci": [
+    -0.020749915681011834,
+    0.027320030404350035
+   ]
+  }
+ }
+}

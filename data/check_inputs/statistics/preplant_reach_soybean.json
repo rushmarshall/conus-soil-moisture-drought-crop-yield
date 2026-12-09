@@ -1,0 +1,198 @@
+{
+ "crop": "soybean",
+ "control": {
+  "key": "accum.soybean.l0_7.gain_m6_vs_benchmark",
+  "max_abs_dev": 0.0,
+  "tol": 1e-09,
+  "pass_": true,
+  "trunc_equals_mean1m6_on_full_season": true
+ },
+ "span": {
+  "median": 4.0,
+  "q25": 4.0,
+  "q75": 5.0,
+  "n": 1491,
+  "counts": {
+   "3": 155,
+   "4": 753,
+   "5": 391,
+   "6": 114,
+   "7": 78
+  }
+ },
+ "n_full_season": 192,
+ "n_preplant_reach": 1299,
+ "arms": {
+  "published": {
+   "raw_gain_mean": -0.009202380034261442,
+   "perm_gain_mean": 0.035017636447574454,
+   "all": {
+    "mean": -0.04422001648183589,
+    "ci": [
+     -0.059663876973490335,
+     -0.029191046022677053
+    ],
+    "n": 1491,
+    "n_states": 28,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "full_season": {
+    "mean": -0.037017038554492745,
+    "ci": [
+     -0.06599342260842753,
+     -0.0021540344365019136
+    ],
+    "n": 192,
+    "n_states": 15,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "preplant_reach": {
+    "mean": -0.045284659870634875,
+    "ci": [
+     -0.06092832263140829,
+     -0.0300616643151293
+    ],
+    "n": 1299,
+    "n_states": 28,
+    "resolved": true,
+    "n_draws_finite": 2000
+   }
+  },
+  "mean1m6": {
+   "raw_gain_mean": -0.036103908278239366,
+   "perm_gain_mean": 0.03490008289437491,
+   "all": {
+    "mean": -0.07100399117261429,
+    "ci": [
+     -0.09089396966653257,
+     -0.05133472840635604
+    ],
+    "n": 1491,
+    "n_states": 28,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "full_season": {
+    "mean": -0.06502200297285049,
+    "ci": [
+     -0.09859991568681213,
+     -0.016942564425495882
+    ],
+    "n": 192,
+    "n_states": 15,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "preplant_reach": {
+    "mean": -0.071888164948099,
+    "ci": [
+     -0.09353735595329088,
+     -0.05280229888005757
+    ],
+    "n": 1299,
+    "n_states": 28,
+    "resolved": true,
+    "n_draws_finite": 2000
+   }
+  },
+  "trunc": {
+   "raw_gain_mean": -0.0177797312299434,
+   "perm_gain_mean": 0.026792928748107642,
+   "all": {
+    "mean": -0.04457265997805105,
+    "ci": [
+     -0.05911787592625215,
+     -0.027427201033287482
+    ],
+    "n": 1491,
+    "n_states": 28,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "full_season": {
+    "mean": -0.06502200297285049,
+    "ci": [
+     -0.09859991568681213,
+     -0.016942564425495882
+    ],
+    "n": 192,
+    "n_states": 15,
+    "resolved": true,
+    "n_draws_finite": 2000
+   },
+   "preplant_reach": {
+    "mean": -0.04155012429290748,
+    "ci": [
+     -0.05662173265262846,
+     -0.02422941395465935
+    ],
+    "n": 1299,
+    "n_states": 28,
+    "resolved": true,
+    "n_draws_finite": 2000
+   }
+  }
+ },
+ "contrasts": {
+  "published.full_season_minus_preplant_reach": {
+   "diff": 0.00826762131614213,
+   "ci": [
+    -0.021257651823151626,
+    0.042407905288877154
+   ]
+  },
+  "trunc_minus_mean1m6.all": {
+   "mean": 0.026431331194563232,
+   "ci": [
+    0.016481013358754532,
+    0.037746172259892144
+   ],
+   "n": 1491,
+   "n_states": 28,
+   "resolved": true,
+   "n_draws_finite": 2000
+  },
+  "trunc_minus_mean1m6.preplant_reach": {
+   "mean": 0.030338040655191516,
+   "ci": [
+    0.018507710086577485,
+    0.04387283629114033
+   ],
+   "n": 1299,
+   "n_states": 28,
+   "resolved": true,
+   "n_draws_finite": 2000
+  },
+  "trunc_minus_published.all": {
+   "mean": -0.00035264349621514984,
+   "ci": [
+    -0.008298918549956713,
+    0.008327808460355801
+   ],
+   "n": 1491,
+   "n_states": 28,
+   "resolved": true,
+   "n_draws_finite": 2000
+  },
+  "trunc_minus_published.preplant_reach": {
+   "mean": 0.003734535577727403,
+   "ci": [
+    -0.005272793393156522,
+    0.01468566681629744
+   ],
+   "n": 1299,
+   "n_states": 28,
+   "resolved": true,
+   "n_draws_finite": 2000
+  }
+ },
+ "construction": {
+  "mean1m6_vs_m06_r_mean": 0.9543686712989307,
+  "mean1m6_vs_m06_r_median": 0.9597137576901846,
+  "mean1m6_vs_m06_r_p05": 0.8988973067369783,
+  "n": 1491,
+  "n_full_season_paired": 192
+ }
+}

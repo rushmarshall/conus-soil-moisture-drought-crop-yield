@@ -1,0 +1,800 @@
+{
+ "item": "six-month gain on yields residualized on 2 m air temperature with the slope fitted inside the training folds",
+ "design": "The temperature-residualized calibrated six-month gain (0-7 cm reference test) with the residualization fitted inside the folds.\n\ngain_covariates.py stage temp residualizes each county's yield anomaly on detrended ERA5-Land 2 m air temperature (the w-month\nmean ending at the evaluation month, w = 3 or 6) with one least-squares slope fitted on the county's full record, outside the\nfolds, so the slope sees the held-out years. Here the slope is fitted inside each blocked five-year training fold, on the\ntraining years only:\n  in the fold, the yield anomaly a is the yield minus its linear trend fitted on the training years (as cv_comparator does),\n  zd is the temperature minus its linear trend fitted on the same training years, b = sum_tr(a zd) / sum_tr(zd^2), and the\n  training and held-out anomalies both become a - b zd. This is the least-squares coefficient of yield on temperature with an\n  intercept and a linear trend, fitted on the training years (Frisch-Waugh), so no held-out yield or temperature enters it.\nThe 6-month and best single 1-month models (lags 0 to 5) are then fitted and selected on the residualized training anomalies and\nscored on the residualized held-out anomalies, exactly as in county_statistics.cv_comparator. Only the yield is residualized.\nPermutation calibration: 200 permutations per county (the seed streams of layer_lag.py, one rng.permutation per county in the\norder of skill_benchmark.permute_anomaly) of the yield anomaly about yield_trend and the temperature TOGETHER, the slope refitted\nin every fold of every permutation. Permuting the pairs is the in-fold counterpart of the published null (which permutes the\nfull-record residual): with a full-record slope the two are identical, which gate 'record' checks.\nOne job per crop and window computes three arms on the same permutations:\n  same_years  no residualization, county-years that have temperature (published .same_years)\n  record      the published full-record residualization, applied to each observed and permuted data set (published t2m*_resid)\n  infold      the residualization fitted inside the folds (new)\nCross-county means carry the 95% joint state-bootstrap interval of the same 2,000 draws (gain_covariates.setup).\nGates (selftest; run repeats 1 to 3 per crop): 1 the fold loop with no temperature equals cv_comparator exactly, and the\nvectorized gain_fast (used for the 201 x 3 gains of every job) equals the fold loop within 1e-12 with and without temperature; 2 the pair permuter\nmoves the yield exactly as permute_anomaly; 3 record and same_years reproduce the published mean and ci (and their difference)\nwithin 1e-12; 4 a planted temperature effect (kappa z added to every yield) leaves the in-fold gain unchanged (1e-9) while the\nunresidualized gain changes (the refusal); 5 the in-fold slope of a fold does not move when its held-out yields change, while a\nfull-record slope does; 6 a planted 1e-8 shift in a published value is refused.",
+ "gate": {
+  "loop_equals_cv_comparator.corn.t2m6": [
+   true,
+   null
+  ],
+  "fast_equals_loop.corn.t2m6.observed.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.corn.t2m6.observed.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.corn.t2m6.permuted.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.corn.t2m6.permuted.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "loop_equals_cv_comparator.corn.t2m3": [
+   true,
+   null
+  ],
+  "fast_equals_loop.corn.t2m3.observed.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.corn.t2m3.observed.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.corn.t2m3.permuted.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.corn.t2m3.permuted.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "loop_equals_cv_comparator.soybean.t2m6": [
+   true,
+   null
+  ],
+  "fast_equals_loop.soybean.t2m6.observed.plain": [
+   true,
+   7.771561172376096e-16
+  ],
+  "fast_equals_loop.soybean.t2m6.observed.infold": [
+   true,
+   7.771561172376096e-16
+  ],
+  "fast_equals_loop.soybean.t2m6.permuted.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.soybean.t2m6.permuted.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "loop_equals_cv_comparator.soybean.t2m3": [
+   true,
+   null
+  ],
+  "fast_equals_loop.soybean.t2m3.observed.plain": [
+   true,
+   7.771561172376096e-16
+  ],
+  "fast_equals_loop.soybean.t2m3.observed.infold": [
+   true,
+   7.771561172376096e-16
+  ],
+  "fast_equals_loop.soybean.t2m3.permuted.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.soybean.t2m3.permuted.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "loop_equals_cv_comparator.winter_wheat.t2m6": [
+   true,
+   null
+  ],
+  "fast_equals_loop.winter_wheat.t2m6.observed.plain": [
+   true,
+   6.661338147750939e-16
+  ],
+  "fast_equals_loop.winter_wheat.t2m6.observed.infold": [
+   true,
+   7.771561172376096e-16
+  ],
+  "fast_equals_loop.winter_wheat.t2m6.permuted.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.winter_wheat.t2m6.permuted.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "loop_equals_cv_comparator.winter_wheat.t2m3": [
+   true,
+   null
+  ],
+  "fast_equals_loop.winter_wheat.t2m3.observed.plain": [
+   true,
+   6.661338147750939e-16
+  ],
+  "fast_equals_loop.winter_wheat.t2m3.observed.infold": [
+   true,
+   7.771561172376096e-16
+  ],
+  "fast_equals_loop.winter_wheat.t2m3.permuted.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.winter_wheat.t2m3.permuted.infold": [
+   true,
+   1.1102230246251565e-15
+  ],
+  "loop_equals_cv_comparator.sorghum.t2m6": [
+   true,
+   null
+  ],
+  "fast_equals_loop.sorghum.t2m6.observed.plain": [
+   true,
+   6.661338147750939e-16
+  ],
+  "fast_equals_loop.sorghum.t2m6.observed.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.sorghum.t2m6.permuted.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.sorghum.t2m6.permuted.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "loop_equals_cv_comparator.sorghum.t2m3": [
+   true,
+   null
+  ],
+  "fast_equals_loop.sorghum.t2m3.observed.plain": [
+   true,
+   6.661338147750939e-16
+  ],
+  "fast_equals_loop.sorghum.t2m3.observed.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.sorghum.t2m3.permuted.plain": [
+   true,
+   8.881784197001252e-16
+  ],
+  "fast_equals_loop.sorghum.t2m3.permuted.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "loop_equals_cv_comparator.cotton.t2m6": [
+   true,
+   null
+  ],
+  "fast_equals_loop.cotton.t2m6.observed.plain": [
+   true,
+   6.661338147750939e-16
+  ],
+  "fast_equals_loop.cotton.t2m6.observed.infold": [
+   true,
+   7.771561172376096e-16
+  ],
+  "fast_equals_loop.cotton.t2m6.permuted.plain": [
+   true,
+   1.1102230246251565e-15
+  ],
+  "fast_equals_loop.cotton.t2m6.permuted.infold": [
+   true,
+   6.661338147750939e-16
+  ],
+  "loop_equals_cv_comparator.cotton.t2m3": [
+   true,
+   null
+  ],
+  "fast_equals_loop.cotton.t2m3.observed.plain": [
+   true,
+   6.661338147750939e-16
+  ],
+  "fast_equals_loop.cotton.t2m3.observed.infold": [
+   true,
+   6.661338147750939e-16
+  ],
+  "fast_equals_loop.cotton.t2m3.permuted.plain": [
+   true,
+   1.1102230246251565e-15
+  ],
+  "fast_equals_loop.cotton.t2m3.permuted.infold": [
+   true,
+   8.881784197001252e-16
+  ],
+  "published.soybean.t2m6": [
+   true,
+   6.938893903907228e-17
+  ],
+  "published.winter_wheat.t2m6": [
+   true,
+   1.431146867680866e-17
+  ],
+  "published.winter_wheat.t2m3": [
+   true,
+   1.734723475976807e-17
+  ],
+  "published.sorghum.t2m6": [
+   true,
+   3.5778671692021646e-17
+  ],
+  "published.sorghum.t2m3": [
+   true,
+   3.469446951953614e-17
+  ],
+  "published.cotton.t2m6": [
+   true,
+   5.811323644522304e-17
+  ],
+  "published.cotton.t2m3": [
+   true,
+   2.7755575615628914e-17
+  ],
+  "published.soybean.t2m3": [
+   true,
+   2.7755575615628914e-17
+  ],
+  "published.corn.t2m6": [
+   true,
+   2.0816681711721685e-17
+  ],
+  "published.corn.t2m3": [
+   true,
+   2.0816681711721685e-17
+  ]
+ },
+ "crops": {
+  "corn": {
+   "t6": {
+    "county_years_with_temperature": 131277,
+    "same_years": {
+     "mean": -0.030545604248363147,
+     "ci": [
+      -0.04622793096842876,
+      -0.01598502094224789
+     ],
+     "n": 2095,
+     "side": "loss"
+    },
+    "record": {
+     "mean": -0.024448792192029233,
+     "ci": [
+      -0.03870689355643603,
+      -0.010783013200190697
+     ],
+     "n": 2095,
+     "side": "loss"
+    },
+    "infold": {
+     "mean": -0.021921604387869217,
+     "ci": [
+      -0.03579657887913866,
+      -0.008697269341094533
+     ],
+     "n": 2095,
+     "side": "loss"
+    },
+    "infold_minus_same_years": {
+     "mean": 0.00862399986049393,
+     "ci": [
+      -0.0005458362999675897,
+      0.016909757958693362
+     ],
+     "n": 2095
+    },
+    "infold_minus_record": {
+     "mean": 0.0025271878041600183,
+     "ci": [
+      0.00038657770912289006,
+      0.00477515505817263
+     ],
+     "n": 2095
+    },
+    "record_minus_same_years": {
+     "mean": 0.0060968120563339116,
+     "ci": [
+      -0.004141810204606154,
+      0.015727108283956914
+     ],
+     "n": 2095
+    }
+   },
+   "t3": {
+    "county_years_with_temperature": 131277,
+    "same_years": {
+     "mean": -0.030545604248363147,
+     "ci": [
+      -0.04622793096842876,
+      -0.01598502094224789
+     ],
+     "n": 2095,
+     "side": "loss"
+    },
+    "record": {
+     "mean": -0.006243883138013118,
+     "ci": [
+      -0.016345886722986563,
+      0.0030483019775779173
+     ],
+     "n": 2095,
+     "side": "spans zero"
+    },
+    "infold": {
+     "mean": -0.008731014824747588,
+     "ci": [
+      -0.018523094885467255,
+      0.0005267068109064443
+     ],
+     "n": 2095,
+     "side": "spans zero"
+    },
+    "infold_minus_same_years": {
+     "mean": 0.021814589423615558,
+     "ci": [
+      0.010453590133952893,
+      0.03247833239586061
+     ],
+     "n": 2095
+    },
+    "infold_minus_record": {
+     "mean": -0.002487131686734471,
+     "ci": [
+      -0.0043561050524163715,
+      -0.0004263987381478825
+     ],
+     "n": 2095
+    },
+    "record_minus_same_years": {
+     "mean": 0.024301721110350026,
+     "ci": [
+      0.012415819028776438,
+      0.03539774393049443
+     ],
+     "n": 2095
+    }
+   }
+  },
+  "soybean": {
+   "t6": {
+    "county_years_with_temperature": 92551,
+    "same_years": {
+     "mean": -0.044487583719228806,
+     "ci": [
+      -0.05986778752446034,
+      -0.029505625204053736
+     ],
+     "n": 1488,
+     "side": "loss"
+    },
+    "record": {
+     "mean": -0.051977706014836374,
+     "ci": [
+      -0.07305197140557151,
+      -0.031088381018357203
+     ],
+     "n": 1488,
+     "side": "loss"
+    },
+    "infold": {
+     "mean": -0.04742206846522307,
+     "ci": [
+      -0.06682201760248585,
+      -0.028259111642966468
+     ],
+     "n": 1488,
+     "side": "loss"
+    },
+    "infold_minus_same_years": {
+     "mean": -0.0029344847459942666,
+     "ci": [
+      -0.014506154902159115,
+      0.00862374219461918
+     ],
+     "n": 1488
+    },
+    "infold_minus_record": {
+     "mean": 0.0045556375496133015,
+     "ci": [
+      0.0018530089685672077,
+      0.007415813989312629
+     ],
+     "n": 1488
+    },
+    "record_minus_same_years": {
+     "mean": -0.00749012229560757,
+     "ci": [
+      -0.020358849848302912,
+      0.004713869822416406
+     ],
+     "n": 1488
+    }
+   },
+   "t3": {
+    "county_years_with_temperature": 92551,
+    "same_years": {
+     "mean": -0.044487583719228806,
+     "ci": [
+      -0.05986778752446034,
+      -0.029505625204053736
+     ],
+     "n": 1488,
+     "side": "loss"
+    },
+    "record": {
+     "mean": -0.023283974373880422,
+     "ci": [
+      -0.03705204399352769,
+      -0.00864763858460196
+     ],
+     "n": 1488,
+     "side": "loss"
+    },
+    "infold": {
+     "mean": -0.023805975977692063,
+     "ci": [
+      -0.035861518000199405,
+      -0.010384826762934323
+     ],
+     "n": 1488,
+     "side": "loss"
+    },
+    "infold_minus_same_years": {
+     "mean": 0.020681607741536743,
+     "ci": [
+      0.011488432752257721,
+      0.029723793693980597
+     ],
+     "n": 1488
+    },
+    "infold_minus_record": {
+     "mean": -0.0005220016038116394,
+     "ci": [
+      -0.003370483703902913,
+      0.0030177693407988145
+     ],
+     "n": 1488
+    },
+    "record_minus_same_years": {
+     "mean": 0.02120360934534838,
+     "ci": [
+      0.010630957336763351,
+      0.03138113441686613
+     ],
+     "n": 1488
+    }
+   }
+  },
+  "winter_wheat": {
+   "t6": {
+    "county_years_with_temperature": 102914,
+    "same_years": {
+     "mean": 0.019847134157525304,
+     "ci": [
+      0.006500438096180122,
+      0.033590441278804936
+     ],
+     "n": 1770,
+     "side": "gain"
+    },
+    "record": {
+     "mean": 0.011332569031819511,
+     "ci": [
+      0.00014973474928775595,
+      0.023440813063581045
+     ],
+     "n": 1770,
+     "side": "gain"
+    },
+    "infold": {
+     "mean": 0.01075954897658952,
+     "ci": [
+      -0.00028183647775960677,
+      0.022851796264165423
+     ],
+     "n": 1770,
+     "side": "spans zero"
+    },
+    "infold_minus_same_years": {
+     "mean": -0.009087585180935784,
+     "ci": [
+      -0.015468514429468009,
+      -0.003061679046286757
+     ],
+     "n": 1770
+    },
+    "infold_minus_record": {
+     "mean": -0.0005730200552299916,
+     "ci": [
+      -0.001638065912895713,
+      0.0006031574710156667
+     ],
+     "n": 1770
+    },
+    "record_minus_same_years": {
+     "mean": -0.008514565125705793,
+     "ci": [
+      -0.014969872477811784,
+      -0.0024869068996903705
+     ],
+     "n": 1770
+    }
+   },
+   "t3": {
+    "county_years_with_temperature": 103366,
+    "same_years": {
+     "mean": 0.020218501495323588,
+     "ci": [
+      0.007027541871075038,
+      0.03388231948976637
+     ],
+     "n": 1770,
+     "side": "gain"
+    },
+    "record": {
+     "mean": 0.00977225057756891,
+     "ci": [
+      -0.0011972337653594982,
+      0.021080369298519284
+     ],
+     "n": 1770,
+     "side": "spans zero"
+    },
+    "infold": {
+     "mean": 0.011408472715669634,
+     "ci": [
+      0.0006606413264712515,
+      0.022354460220345103
+     ],
+     "n": 1770,
+     "side": "gain"
+    },
+    "infold_minus_same_years": {
+     "mean": -0.008810028779653957,
+     "ci": [
+      -0.01813726760515577,
+      2.5298237701071128e-05
+     ],
+     "n": 1770
+    },
+    "infold_minus_record": {
+     "mean": 0.0016362221381007193,
+     "ci": [
+      0.00031833389679025785,
+      0.003008790411759601
+     ],
+     "n": 1770
+    },
+    "record_minus_same_years": {
+     "mean": -0.010446250917754677,
+     "ci": [
+      -0.01911957701495529,
+      -0.0022207166254050495
+     ],
+     "n": 1770
+    }
+   }
+  },
+  "sorghum": {
+   "t6": {
+    "county_years_with_temperature": 26482,
+    "same_years": {
+     "mean": -0.0030102909538639246,
+     "ci": [
+      -0.019688111786421932,
+      0.013940245893456707
+     ],
+     "n": 490,
+     "side": "spans zero"
+    },
+    "record": {
+     "mean": -0.015527459289776622,
+     "ci": [
+      -0.02526253809816685,
+      -0.005704243811776005
+     ],
+     "n": 490,
+     "side": "loss"
+    },
+    "infold": {
+     "mean": -0.009882506565953967,
+     "ci": [
+      -0.02176947647961933,
+      0.0026152425041629243
+     ],
+     "n": 490,
+     "side": "spans zero"
+    },
+    "infold_minus_same_years": {
+     "mean": -0.006872215612090039,
+     "ci": [
+      -0.017829246397269273,
+      0.007075454475356991
+     ],
+     "n": 490
+    },
+    "infold_minus_record": {
+     "mean": 0.005644952723822656,
+     "ci": [
+      0.001896037234438412,
+      0.011536970469279133
+     ],
+     "n": 490
+    },
+    "record_minus_same_years": {
+     "mean": -0.012517168335912696,
+     "ci": [
+      -0.02550848924469884,
+      0.001091244046564198
+     ],
+     "n": 490
+    }
+   },
+   "t3": {
+    "county_years_with_temperature": 26482,
+    "same_years": {
+     "mean": -0.0030102909538639246,
+     "ci": [
+      -0.019688111786421932,
+      0.013940245893456707
+     ],
+     "n": 490,
+     "side": "spans zero"
+    },
+    "record": {
+     "mean": 0.00031593532329473163,
+     "ci": [
+      -0.01947867805770326,
+      0.017946532145420396
+     ],
+     "n": 490,
+     "side": "spans zero"
+    },
+    "infold": {
+     "mean": -0.004614855769447846,
+     "ci": [
+      -0.024219815729788246,
+      0.014164480756804735
+     ],
+     "n": 490,
+     "side": "spans zero"
+    },
+    "infold_minus_same_years": {
+     "mean": -0.0016045648155839209,
+     "ci": [
+      -0.019427163529700472,
+      0.01656878532182738
+     ],
+     "n": 490
+    },
+    "infold_minus_record": {
+     "mean": -0.004930791092742578,
+     "ci": [
+      -0.008021048055746395,
+      -0.0004948232332845342
+     ],
+     "n": 490
+    },
+    "record_minus_same_years": {
+     "mean": 0.0033262262771586574,
+     "ci": [
+      -0.01489047633636729,
+      0.020766720900185984
+     ],
+     "n": 490
+    }
+   }
+  },
+  "cotton": {
+   "t6": {
+    "county_years_with_temperature": 26665,
+    "same_years": {
+     "mean": -0.045922393925249855,
+     "ci": [
+      -0.056253657162142576,
+      -0.03292746886889026
+     ],
+     "n": 465,
+     "side": "loss"
+    },
+    "record": {
+     "mean": -0.040069171131359466,
+     "ci": [
+      -0.05524920794218967,
+      -0.026505755014558208
+     ],
+     "n": 465,
+     "side": "loss"
+    },
+    "infold": {
+     "mean": -0.04202138771342953,
+     "ci": [
+      -0.056109954194456135,
+      -0.02907331000903952
+     ],
+     "n": 465,
+     "side": "loss"
+    },
+    "infold_minus_same_years": {
+     "mean": 0.0039010062118203293,
+     "ci": [
+      -0.005260062897242505,
+      0.010112657247766407
+     ],
+     "n": 465
+    },
+    "infold_minus_record": {
+     "mean": -0.0019522165820700696,
+     "ci": [
+      -0.0038712910399028395,
+      0.0006013378830784264
+     ],
+     "n": 465
+    },
+    "record_minus_same_years": {
+     "mean": 0.0058532227938904,
+     "ci": [
+      -0.004561311095281182,
+      0.013149742988908988
+     ],
+     "n": 465
+    }
+   },
+   "t3": {
+    "county_years_with_temperature": 26665,
+    "same_years": {
+     "mean": -0.045922393925249855,
+     "ci": [
+      -0.056253657162142576,
+      -0.03292746886889026
+     ],
+     "n": 465,
+     "side": "loss"
+    },
+    "record": {
+     "mean": -0.048585347947187725,
+     "ci": [
+      -0.0628222170351898,
+      -0.03473634744950851
+     ],
+     "n": 465,
+     "side": "loss"
+    },
+    "infold": {
+     "mean": -0.04885351372259902,
+     "ci": [
+      -0.06368369035972798,
+      -0.03515893505137803
+     ],
+     "n": 465,
+     "side": "loss"
+    },
+    "infold_minus_same_years": {
+     "mean": -0.002931119797349151,
+     "ci": [
+      -0.013277075698261158,
+      0.003319921598285207
+     ],
+     "n": 465
+    },
+    "infold_minus_record": {
+     "mean": -0.00026816577541128727,
+     "ci": [
+      -0.0031840937979023313,
+      0.0027976003738244353
+     ],
+     "n": 465
+    },
+    "record_minus_same_years": {
+     "mean": -0.002662954021937863,
+     "ci": [
+      -0.013244370607554852,
+      0.004739653042084695
+     ],
+     "n": 465
+    }
+   }
+  }
+ },
+ "complete": true,
+ "pass_": true
+}

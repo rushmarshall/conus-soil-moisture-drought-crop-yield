@@ -1,0 +1,815 @@
+{
+ "selftest": {
+  "soybean.t2m6": {
+   "max_abs_dev": 0.0,
+   "n": 1488,
+   "published_n": 1488,
+   "plant_1e9_refused": true
+  },
+  "corn.t2m3": {
+   "max_abs_dev": 0.0,
+   "n": 2095,
+   "published_n": 2095,
+   "plant_1e9_refused": true
+  },
+  "corn.t2m6": {
+   "max_abs_dev": 0.0,
+   "n": 2095,
+   "published_n": 2095,
+   "plant_1e9_refused": true
+  },
+  "cotton.t2m6": {
+   "max_abs_dev": 0.0,
+   "n": 465,
+   "published_n": 465,
+   "plant_1e9_refused": true
+  },
+  "cotton.t2m3": {
+   "max_abs_dev": 0.0,
+   "n": 465,
+   "published_n": 465,
+   "plant_1e9_refused": true
+  },
+  "sorghum.t2m6": {
+   "max_abs_dev": 0.0,
+   "n": 490,
+   "published_n": 490,
+   "plant_1e9_refused": true
+  },
+  "soybean.t2m3": {
+   "max_abs_dev": 0.0,
+   "n": 1488,
+   "published_n": 1488,
+   "plant_1e9_refused": true
+  },
+  "sorghum.t2m3": {
+   "max_abs_dev": 0.0,
+   "n": 490,
+   "published_n": 490,
+   "plant_1e9_refused": true
+  },
+  "null_p_zero": {
+   "webb": 1.0,
+   "rademacher": 1.0
+  },
+  "pass_": true
+ },
+ "crops": {
+  "corn": {
+   "t2m6": {
+    "aridity.arid_semiarid": {
+     "n_counties": 246,
+     "n_states": 15,
+     "kish_states": 9.141389728096676,
+     "resolved": true,
+     "mean": -0.005323011878033635,
+     "ci": [
+      -0.029323449513312345,
+      0.01561776523173059
+     ],
+     "reading_state_bootstrap": "spans zero",
+     "wild_webb": {
+      "ci": [
+       -0.031177559130912212,
+       0.01954213707170764
+      ],
+      "p_zero": 0.6931693169316931
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.031037119122784042,
+       0.01933806166554588
+      ],
+      "p_zero": 0.68206787109375,
+      "enumerated": true
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.029705115277813245,
+       0.019059091521745983
+      ],
+      "se": 0.01136807848404271,
+      "df": 14
+     },
+     "webb_seed": [
+      20261204,
+      0,
+      50
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "spans zero",
+      "wild_rademacher": "spans zero",
+      "jackknife_t": "spans zero"
+     }
+    },
+    "aridity.dry_subhumid": {
+     "n_counties": 161,
+     "n_states": 11,
+     "kish_states": 5.549347034896168,
+     "resolved": true,
+     "mean": -0.00015893870698740318,
+     "ci": [
+      -0.06672910036076901,
+      0.05044725912277781
+     ],
+     "reading_state_bootstrap": "spans zero"
+    },
+    "aridity.humid": {
+     "n_counties": 1688,
+     "n_states": 33,
+     "kish_states": 21.897817399323703,
+     "resolved": true,
+     "mean": -0.026416298067988602,
+     "ci": [
+      -0.0406762013272301,
+      -0.012888840600218256
+     ],
+     "reading_state_bootstrap": "below zero",
+     "wild_webb": {
+      "ci": [
+       -0.04124919444229845,
+       -0.01175723328584093
+      ],
+      "p_zero": 0.001000100010001
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.04132615093562168,
+       -0.01133666232355706
+      ],
+      "p_zero": 0.0017001700170017002,
+      "enumerated": false
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.04080830198918737,
+       -0.012024294146789842
+      ],
+      "se": 0.0070655252256567845,
+      "df": 32
+     },
+     "webb_seed": [
+      20261204,
+      0,
+      52
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "below zero",
+      "wild_rademacher": "below zero",
+      "jackknife_t": "below zero"
+     }
+    }
+   },
+   "t2m3": {
+    "aridity.arid_semiarid": {
+     "n_counties": 246,
+     "n_states": 15,
+     "kish_states": 9.141389728096676,
+     "resolved": true,
+     "mean": -0.006731623769684632,
+     "ci": [
+      -0.029050248002462878,
+      0.01744192845840076
+     ],
+     "reading_state_bootstrap": "spans zero",
+     "wild_webb": {
+      "ci": [
+       -0.03290437488033848,
+       0.021489206473620875
+      ],
+      "p_zero": 0.6072607260726073
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.03314503901221408,
+       0.022015562836113646
+      ],
+      "p_zero": 0.593017578125,
+      "enumerated": true
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.032300626202438,
+       0.01883737866306874
+      ],
+      "se": 0.01192146639886888,
+      "df": 14
+     },
+     "webb_seed": [
+      20261204,
+      0,
+      50
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "spans zero",
+      "wild_rademacher": "spans zero",
+      "jackknife_t": "spans zero"
+     }
+    },
+    "aridity.dry_subhumid": {
+     "n_counties": 161,
+     "n_states": 11,
+     "kish_states": 5.549347034896168,
+     "resolved": true,
+     "mean": 0.014172978017564022,
+     "ci": [
+      -0.022969060234689774,
+      0.05387014404278919
+     ],
+     "reading_state_bootstrap": "spans zero"
+    },
+    "aridity.humid": {
+     "n_counties": 1688,
+     "n_states": 33,
+     "kish_states": 21.897817399323703,
+     "resolved": true,
+     "mean": -0.011206958573063738,
+     "ci": [
+      -0.02205881981662235,
+      -0.0016194726162155181
+     ],
+     "reading_state_bootstrap": "below zero",
+     "wild_webb": {
+      "ci": [
+       -0.022596804647581216,
+       -0.00021158672602727188
+      ],
+      "p_zero": 0.04590459045904591
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.02239115577417264,
+       -0.0004248767863220017
+      ],
+      "p_zero": 0.043304330433043305,
+      "enumerated": false
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.02199509041008043,
+       -0.00041882673604704684
+      ],
+      "se": 0.00529626159425084,
+      "df": 32
+     },
+     "webb_seed": [
+      20261204,
+      0,
+      52
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "below zero",
+      "wild_rademacher": "below zero",
+      "jackknife_t": "below zero"
+     }
+    }
+   }
+  },
+  "soybean": {
+   "t2m6": {
+    "aridity.arid_semiarid": {
+     "n_counties": 48,
+     "n_states": 4,
+     "kish_states": 1.8285714285714285,
+     "resolved": false
+    },
+    "aridity.dry_subhumid": {
+     "n_counties": 109,
+     "n_states": 6,
+     "kish_states": 3.9909304669129995,
+     "resolved": true,
+     "mean": -0.05690012744370805,
+     "ci": [
+      -0.10972711757056762,
+      0.0559900917233433
+     ],
+     "reading_state_bootstrap": "spans zero"
+    },
+    "aridity.humid": {
+     "n_counties": 1331,
+     "n_states": 28,
+     "kish_states": 19.6623824903717,
+     "resolved": true,
+     "mean": -0.047295488216365124,
+     "ci": [
+      -0.06776498734656967,
+      -0.028681138125994793
+     ],
+     "reading_state_bootstrap": "below zero",
+     "wild_webb": {
+      "ci": [
+       -0.06901795594014637,
+       -0.026258519294457605
+      ],
+      "p_zero": 0.00010001000100010001
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.06910532002217684,
+       -0.02608815497280126
+      ],
+      "p_zero": 0.0,
+      "enumerated": false
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.06819931359784254,
+       -0.02639166283488769
+      ],
+      "se": 0.010187890867972811,
+      "df": 27
+     },
+     "webb_seed": [
+      20261204,
+      1,
+      52
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "below zero",
+      "wild_rademacher": "below zero",
+      "jackknife_t": "below zero"
+     }
+    }
+   },
+   "t2m3": {
+    "aridity.arid_semiarid": {
+     "n_counties": 48,
+     "n_states": 4,
+     "kish_states": 1.8285714285714285,
+     "resolved": false
+    },
+    "aridity.dry_subhumid": {
+     "n_counties": 109,
+     "n_states": 6,
+     "kish_states": 3.9909304669129995,
+     "resolved": true,
+     "mean": -0.027061949941753562,
+     "ci": [
+      -0.0601418994319784,
+      0.05642021755775218
+     ],
+     "reading_state_bootstrap": "spans zero"
+    },
+    "aridity.humid": {
+     "n_counties": 1331,
+     "n_states": 28,
+     "kish_states": 19.6623824903717,
+     "resolved": true,
+     "mean": -0.02429378603147494,
+     "ci": [
+      -0.03766971142369391,
+      -0.010703926666983962
+     ],
+     "reading_state_bootstrap": "below zero",
+     "wild_webb": {
+      "ci": [
+       -0.039537296908048206,
+       -0.009516500474754264
+      ],
+      "p_zero": 0.003000300030003
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.0392490657908159,
+       -0.00928705567832045
+      ],
+      "p_zero": 0.0029002900290029,
+      "enumerated": false
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.038772337904346095,
+       -0.00981523415860378
+      ],
+      "se": 0.007056407318528289,
+      "df": 27
+     },
+     "webb_seed": [
+      20261204,
+      1,
+      52
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "below zero",
+      "wild_rademacher": "below zero",
+      "jackknife_t": "below zero"
+     }
+    }
+   }
+  },
+  "cotton": {
+   "t2m6": {
+    "aridity.arid_semiarid": {
+     "n_counties": 103,
+     "n_states": 5,
+     "kish_states": 1.9908050290861325,
+     "resolved": true,
+     "mean": -0.03576607269780076,
+     "ci": [
+      -0.04631355463664061,
+      0.012187358573464526
+     ],
+     "reading_state_bootstrap": "spans zero",
+     "wild_webb": {
+      "ci": [
+       -0.09641758184226981,
+       0.04579164850124412
+      ],
+      "p_zero": 0.3708370837083708
+     },
+     "wild_rademacher": {
+      "ci": null,
+      "p_zero": 0.375,
+      "enumerated": true,
+      "note": "not defined: with G = 5 the smallest attainable p is 0.062"
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.105237584986483,
+       0.033705439590881486
+      ],
+      "se": 0.025021748911449523,
+      "df": 4
+     },
+     "webb_seed": [
+      20261204,
+      3,
+      50
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "spans zero",
+      "wild_rademacher": "not defined",
+      "jackknife_t": "spans zero"
+     }
+    },
+    "aridity.dry_subhumid": {
+     "n_counties": 23,
+     "n_states": 2,
+     "kish_states": 1.9097472924187726,
+     "resolved": false
+    },
+    "aridity.humid": {
+     "n_counties": 339,
+     "n_states": 12,
+     "kish_states": 7.147272840350768,
+     "resolved": true,
+     "mean": -0.04236832537484172,
+     "ci": [
+      -0.06529497460449299,
+      -0.029628017553166967
+     ],
+     "reading_state_bootstrap": "below zero",
+     "wild_webb": {
+      "ci": [
+       -0.06955488087152883,
+       -0.0264254063896558
+      ],
+      "p_zero": 0.0016001600160016002
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.07067907467720413,
+       -0.02627852182967534
+      ],
+      "p_zero": 0.00048828125,
+      "enumerated": true
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.06244716712577153,
+       -0.022289483623911935
+      ],
+      "se": 0.009122661122392035,
+      "df": 11
+     },
+     "webb_seed": [
+      20261204,
+      3,
+      52
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "below zero",
+      "wild_rademacher": "below zero",
+      "jackknife_t": "below zero"
+     }
+    }
+   },
+   "t2m3": {
+    "aridity.arid_semiarid": {
+     "n_counties": 103,
+     "n_states": 5,
+     "kish_states": 1.9908050290861325,
+     "resolved": true,
+     "mean": -0.031477192492732016,
+     "ci": [
+      -0.04113801368498033,
+      0.0230138759568713
+     ],
+     "reading_state_bootstrap": "spans zero",
+     "wild_webb": {
+      "ci": [
+       -0.11393226505540377,
+       0.04908790003672028
+      ],
+      "p_zero": 0.2832283228322832
+     },
+     "wild_rademacher": {
+      "ci": null,
+      "p_zero": 0.3125,
+      "enumerated": true,
+      "note": "not defined: with G = 5 the smallest attainable p is 0.062"
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.08278869482117063,
+       0.019834309835706616
+      ],
+      "se": 0.018481007325654726,
+      "df": 4
+     },
+     "webb_seed": [
+      20261204,
+      3,
+      50
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "spans zero",
+      "wild_rademacher": "not defined",
+      "jackknife_t": "spans zero"
+     }
+    },
+    "aridity.dry_subhumid": {
+     "n_counties": 23,
+     "n_states": 2,
+     "kish_states": 1.9097472924187726,
+     "resolved": false
+    },
+    "aridity.humid": {
+     "n_counties": 339,
+     "n_states": 12,
+     "kish_states": 7.147272840350768,
+     "resolved": true,
+     "mean": -0.051302923508146615,
+     "ci": [
+      -0.07349497398181051,
+      -0.03549387468749183
+     ],
+     "reading_state_bootstrap": "below zero",
+     "wild_webb": {
+      "ci": [
+       -0.07935694772065732,
+       -0.03245264956903503
+      ],
+      "p_zero": 0.001000100010001
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.08057379796130795,
+       -0.03248207208668906
+      ],
+      "p_zero": 0.0009765625,
+      "enumerated": true
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.07230410696917891,
+       -0.03030174004711434
+      ],
+      "se": 0.00954171969980838,
+      "df": 11
+     },
+     "webb_seed": [
+      20261204,
+      3,
+      52
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "below zero",
+      "wild_rademacher": "below zero",
+      "jackknife_t": "below zero"
+     }
+    }
+   }
+  },
+  "sorghum": {
+   "t2m6": {
+    "aridity.arid_semiarid": {
+     "n_counties": 199,
+     "n_states": 7,
+     "kish_states": 4.780997223228299,
+     "resolved": true,
+     "mean": -0.009233374198892745,
+     "ci": [
+      -0.027466035975375894,
+      0.017028387509660542
+     ],
+     "reading_state_bootstrap": "spans zero",
+     "wild_webb": {
+      "ci": [
+       -0.03177855174774982,
+       0.023199448007357848
+      ],
+      "p_zero": 0.41474147414741475
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.04447935396271564,
+       0.03287656239865985
+      ],
+      "p_zero": 0.421875,
+      "enumerated": true
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.03488468409328102,
+       0.016417935695495527
+      ],
+      "se": 0.010483136073081383,
+      "df": 6
+     },
+     "webb_seed": [
+      20261204,
+      4,
+      50
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "spans zero",
+      "wild_rademacher": "spans zero",
+      "jackknife_t": "spans zero"
+     }
+    },
+    "aridity.dry_subhumid": {
+     "n_counties": 118,
+     "n_states": 5,
+     "kish_states": 4.2529016493585825,
+     "resolved": true,
+     "mean": -0.026993852570224623,
+     "ci": [
+      -0.053432807797826554,
+      0.002203584410481044
+     ],
+     "reading_state_bootstrap": "spans zero"
+    },
+    "aridity.humid": {
+     "n_counties": 173,
+     "n_states": 8,
+     "kish_states": 5.597344305217879,
+     "resolved": true,
+     "mean": 0.0010421263095301636,
+     "ci": [
+      -0.019896092806808097,
+      0.025949981231216144
+     ],
+     "reading_state_bootstrap": "spans zero",
+     "wild_webb": {
+      "ci": [
+       -0.021863628953451897,
+       0.033851009632959825
+      ],
+      "p_zero": 0.9377937793779378
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.022809724228954283,
+       0.034572212647971
+      ],
+      "p_zero": 0.9609375,
+      "enumerated": true
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.03100881462822458,
+       0.033093067247284905
+      ],
+      "se": 0.013554348398552367,
+      "df": 7
+     },
+     "webb_seed": [
+      20261204,
+      4,
+      52
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "spans zero",
+      "wild_rademacher": "spans zero",
+      "jackknife_t": "spans zero"
+     }
+    }
+   },
+   "t2m3": {
+    "aridity.arid_semiarid": {
+     "n_counties": 199,
+     "n_states": 7,
+     "kish_states": 4.780997223228299,
+     "resolved": true,
+     "mean": 0.0009692226562787917,
+     "ci": [
+      -0.019344529240364484,
+      0.036544185995815326
+     ],
+     "reading_state_bootstrap": "spans zero",
+     "wild_webb": {
+      "ci": [
+       -0.021705545822960595,
+       0.04322524527908496
+      ],
+      "p_zero": 0.9390939093909391
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.02005967329328729,
+       0.050398072222899076
+      ],
+      "p_zero": 0.90625,
+      "enumerated": true
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.03076448358069618,
+       0.03270292889325377
+      ],
+      "se": 0.012968880028157076,
+      "df": 6
+     },
+     "webb_seed": [
+      20261204,
+      4,
+      50
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "spans zero",
+      "wild_rademacher": "spans zero",
+      "jackknife_t": "spans zero"
+     }
+    },
+    "aridity.dry_subhumid": {
+     "n_counties": 118,
+     "n_states": 5,
+     "kish_states": 4.2529016493585825,
+     "resolved": true,
+     "mean": -0.014511408734502362,
+     "ci": [
+      -0.06297537790044837,
+      0.02500490257684587
+     ],
+     "reading_state_bootstrap": "spans zero"
+    },
+    "aridity.humid": {
+     "n_counties": 173,
+     "n_states": 8,
+     "kish_states": 5.597344305217879,
+     "resolved": true,
+     "mean": -0.004287909855246508,
+     "ci": [
+      -0.025630477136126876,
+      0.01016423353210809
+     ],
+     "reading_state_bootstrap": "spans zero",
+     "wild_webb": {
+      "ci": [
+       -0.030449719033556144,
+       0.016193953278166424
+      ],
+      "p_zero": 0.5945594559455946
+     },
+     "wild_rademacher": {
+      "ci": [
+       -0.030903470186097126,
+       0.01704719515699951
+      ],
+      "p_zero": 0.578125,
+      "enumerated": true
+     },
+     "jackknife_t": {
+      "ci": [
+       -0.02371910956384602,
+       0.015143289853353004
+      ],
+      "se": 0.008217457676631235,
+      "df": 7
+     },
+     "webb_seed": [
+      20261204,
+      4,
+      52
+     ],
+     "reading_few_cluster": {
+      "wild_webb": "spans zero",
+      "wild_rademacher": "spans zero",
+      "jackknife_t": "spans zero"
+     }
+    }
+   }
+  }
+ },
+ "draws": {
+  "state_bootstrap": 2000,
+  "seed": 20261116
+ },
+ "permutations": 200,
+ "floor": {
+  "min_counties": 30,
+  "min_states": 5
+ },
+ "seconds": 199.68325018882751
+}

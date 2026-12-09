@@ -1,0 +1,243 @@
+{
+ "n_counties": 1535,
+ "arms": {
+  "em31": {
+   "n": 1535,
+   "n_states": 37,
+   "rho": -0.6186148493357178,
+   "rho_ci": [
+    -0.7609581292021574,
+    -0.37001179068742107
+   ],
+   "nan_draws": 0,
+   "descriptive": false,
+   "partial_rho_given_aridity": -0.30305792339160537,
+   "partial_ci": [
+    -0.4556769113939442,
+    -0.1340307441809991
+   ],
+   "partial_nan_draws": 0,
+   "within": {
+    "arid_semiarid": {
+     "n": 352,
+     "n_states": 14,
+     "rho": -0.24621631608533304,
+     "rho_ci": [
+      -0.5215676259517791,
+      -0.021480473599463038
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "dry_subhumid": {
+     "n": 154,
+     "n_states": 11,
+     "rho": -0.4871764541593764,
+     "rho_ci": [
+      -0.7962799920224216,
+      -0.29472377860589244
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "humid": {
+     "n": 1029,
+     "n_states": 33,
+     "rho": -0.1332827728413502,
+     "rho_ci": [
+      -0.3494240474645236,
+      0.06078344049966573
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    }
+   },
+   "rho_share_aridity": 0.7006739118647412,
+   "mean_share": {
+    "arid_semiarid": 0.06783230872037059,
+    "dry_subhumid": 0.24066660955879796,
+    "humid": 0.5470573856854457
+   }
+  },
+  "disease81": {
+   "n": 1535,
+   "n_states": 37,
+   "rho": -0.0014962315373690388,
+   "rho_ci": [
+    -0.13523231755757126,
+    0.1545947245979336
+   ],
+   "nan_draws": 0,
+   "descriptive": false,
+   "partial_rho_given_aridity": -0.17524353754836644,
+   "partial_ci": [
+    -0.2618992656196609,
+    -0.049186880575041794
+   ],
+   "partial_nan_draws": 0,
+   "within": {
+    "arid_semiarid": {
+     "n": 352,
+     "n_states": 14,
+     "rho": -0.03268362913432392,
+     "rho_ci": [
+      -0.18681425811579602,
+      0.156989604001789
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "dry_subhumid": {
+     "n": 154,
+     "n_states": 11,
+     "rho": -0.17443435296875637,
+     "rho_ci": [
+      -0.5014359748116007,
+      0.29143836411643126
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "humid": {
+     "n": 1029,
+     "n_states": 33,
+     "rho": -0.12370867800265503,
+     "rho_ci": [
+      -0.26746509589769135,
+      0.06704607804910917
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    }
+   },
+   "rho_share_aridity": -0.1996330055379409,
+   "mean_share": {
+    "arid_semiarid": 0.008970341116870393,
+    "dry_subhumid": 0.013163060539474906,
+    "humid": 0.013238629745688414
+   }
+  },
+  "disease_quality": {
+   "n": 1535,
+   "n_states": 37,
+   "rho": -0.23530689988986872,
+   "rho_ci": [
+    -0.3544185668087291,
+    -0.04740823929995923
+   ],
+   "nan_draws": 0,
+   "descriptive": false,
+   "partial_rho_given_aridity": -0.26740408513006547,
+   "partial_ci": [
+    -0.3660461911266709,
+    -0.11680073711622097
+   ],
+   "partial_nan_draws": 0,
+   "within": {
+    "arid_semiarid": {
+     "n": 352,
+     "n_states": 14,
+     "rho": -0.02088112386512366,
+     "rho_ci": [
+      -0.16312201928590758,
+      0.1667201013617825
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "dry_subhumid": {
+     "n": 154,
+     "n_states": 11,
+     "rho": -0.19977826382727232,
+     "rho_ci": [
+      -0.5172279698151109,
+      0.27418159669846787
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "humid": {
+     "n": 1029,
+     "n_states": 33,
+     "rho": -0.22609213616669196,
+     "rho_ci": [
+      -0.35271445098064697,
+      -0.053254913769032686
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    }
+   },
+   "rho_share_aridity": 0.04915115582590496,
+   "mean_share": {
+    "arid_semiarid": 0.009422686418793578,
+    "dry_subhumid": 0.015264285005562912,
+    "humid": 0.036835480861372796
+   }
+  },
+  "wet_complex": {
+   "n": 1535,
+   "n_states": 37,
+   "rho": -0.6866536538514624,
+   "rho_ci": [
+    -0.8004873672273696,
+    -0.4802729725120265
+   ],
+   "nan_draws": 0,
+   "descriptive": false,
+   "partial_rho_given_aridity": -0.4082138685931073,
+   "partial_ci": [
+    -0.5416675214590355,
+    -0.2518028292256293
+   ],
+   "partial_nan_draws": 0,
+   "within": {
+    "arid_semiarid": {
+     "n": 352,
+     "n_states": 14,
+     "rho": -0.24442589987915767,
+     "rho_ci": [
+      -0.4972046661839844,
+      -0.029516824186669885
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "dry_subhumid": {
+     "n": 154,
+     "n_states": 11,
+     "rho": -0.5501679850825961,
+     "rho_ci": [
+      -0.8259639870017493,
+      -0.3630379111331381
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    },
+    "humid": {
+     "n": 1029,
+     "n_states": 33,
+     "rho": -0.273059444666494,
+     "rho_ci": [
+      -0.4446140030976389,
+      -0.10893955200890892
+     ],
+     "nan_draws": 0,
+     "descriptive": false
+    }
+   },
+   "rho_share_aridity": 0.7339051398485575,
+   "mean_share": {
+    "arid_semiarid": 0.09318449606686724,
+    "dry_subhumid": 0.28690833222398177,
+    "humid": 0.67160938819182
+   }
+  }
+ },
+ "causes": {
+  "em31": "cause 31 Excess Moisture/Precipitation/Rain",
+  "disease81": "cause 81 Plant Disease",
+  "disease_quality": "causes 81 Plant Disease, 82 Mycotoxin and 87 Falling Numbers",
+  "wet_complex": "causes 31 Excess Moisture/Precipitation/Rain, 44 Cold Wet Weather, 51 Flood, 81 Plant Disease, 82 Mycotoxin and 87 Falling Numbers"
+ }
+}

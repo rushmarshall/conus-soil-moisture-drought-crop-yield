@@ -1,0 +1,448 @@
+{
+ "item": "six-month gain on yields residualized on growing-season temperature",
+ "gate": {
+  "s11.corn": [
+   true,
+   0.0
+  ],
+  "orthogonal.t3.corn": [
+   true,
+   3.2605227427234097e-16
+  ],
+  "orthogonal.t6.corn": [
+   true,
+   2.9637885196614874e-16
+  ],
+  "s11.soybean": [
+   true,
+   0.0
+  ],
+  "orthogonal.t3.soybean": [
+   true,
+   2.4294362064517965e-16
+  ],
+  "orthogonal.t6.soybean": [
+   true,
+   2.4263559649997265e-16
+  ],
+  "s11.winter_wheat": [
+   true,
+   0.0
+  ],
+  "orthogonal.t3.winter_wheat": [
+   true,
+   1.7107949615023811e-16
+  ],
+  "orthogonal.t6.winter_wheat": [
+   true,
+   1.7665788347829787e-16
+  ],
+  "s11.cotton": [
+   true,
+   0.0
+  ],
+  "orthogonal.t3.cotton": [
+   true,
+   1.3174858750062e-16
+  ],
+  "orthogonal.t6.cotton": [
+   true,
+   1.21826972463832e-16
+  ],
+  "s11.sorghum": [
+   true,
+   0.0
+  ],
+  "orthogonal.t3.sorghum": [
+   true,
+   1.5494215659598822e-16
+  ],
+  "orthogonal.t6.sorghum": [
+   true,
+   1.691701144578639e-16
+  ],
+  "record.corn": [
+   true,
+   0.0
+  ],
+  "record.soybean": [
+   true,
+   0.0
+  ],
+  "record.winter_wheat": [
+   true,
+   0.0
+  ],
+  "record.cotton": [
+   true,
+   0.0
+  ],
+  "record.sorghum": [
+   true,
+   0.0
+  ]
+ },
+ "crops": {
+  "corn": {
+   "record": {
+    "mean": -0.030604336117106747,
+    "ci": [
+     -0.046230482961214917,
+     -0.01598163913731558
+    ],
+    "n": 2099,
+    "side": "loss"
+   },
+   "same_years_t3": {
+    "mean": -0.03054560424836314,
+    "ci": [
+     -0.04622793096842876,
+     -0.01598502094224787
+    ],
+    "n": 2095,
+    "side": "loss"
+   },
+   "residualized_t3": {
+    "mean": -0.0062438831380131204,
+    "ci": [
+     -0.016345886722986584,
+     0.0030483019775779134
+    ],
+    "n": 2095,
+    "side": "spans zero"
+   },
+   "same_years_t6": {
+    "mean": -0.03054560424836314,
+    "ci": [
+     -0.04622793096842876,
+     -0.01598502094224787
+    ],
+    "n": 2095,
+    "side": "loss"
+   },
+   "residualized_t6": {
+    "mean": -0.02444879219202924,
+    "ci": [
+     -0.03870689355643601,
+     -0.01078301320019068
+    ],
+    "n": 2095,
+    "side": "loss"
+   },
+   "residualized_minus_same_years_t3": {
+    "mean": 0.024301721110350016,
+    "ci": [
+     0.012415819028776441,
+     0.03539774393049441
+    ]
+   },
+   "residualized_minus_same_years_t6": {
+    "mean": 0.006096812056333899,
+    "ci": [
+     -0.004141810204606163,
+     0.01572710828395692
+    ]
+   },
+   "county_years_record": 131508,
+   "t3": {
+    "county_years_with_temperature": 131277,
+    "median_slope_per_C": -6.436577240542752,
+    "share_counties_negative_slope": 0.8940334128878281
+   },
+   "t6": {
+    "county_years_with_temperature": 131277,
+    "median_slope_per_C": -5.2318542762393765,
+    "share_counties_negative_slope": 0.8186157517899761
+   }
+  },
+  "soybean": {
+   "record": {
+    "mean": -0.04422001648183589,
+    "ci": [
+     -0.059663876973490335,
+     -0.029191046022677053
+    ],
+    "n": 1491,
+    "side": "loss"
+   },
+   "same_years_t3": {
+    "mean": -0.0444875837192288,
+    "ci": [
+     -0.05986778752446034,
+     -0.02950562520405373
+    ],
+    "n": 1488,
+    "side": "loss"
+   },
+   "residualized_t3": {
+    "mean": -0.023283974373880422,
+    "ci": [
+     -0.03705204399352766,
+     -0.008647638584601975
+    ],
+    "n": 1488,
+    "side": "loss"
+   },
+   "same_years_t6": {
+    "mean": -0.0444875837192288,
+    "ci": [
+     -0.05986778752446034,
+     -0.02950562520405373
+    ],
+    "n": 1488,
+    "side": "loss"
+   },
+   "residualized_t6": {
+    "mean": -0.051977706014836374,
+    "ci": [
+     -0.07305197140557158,
+     -0.031088381018357182
+    ],
+    "n": 1488,
+    "side": "loss"
+   },
+   "residualized_minus_same_years_t3": {
+    "mean": 0.02120360934534838,
+    "ci": [
+     0.01063095733676336,
+     0.031381134416866144
+    ]
+   },
+   "residualized_minus_same_years_t6": {
+    "mean": -0.007490122295607571,
+    "ci": [
+     -0.020358849848302905,
+     0.004713869822416405
+    ]
+   },
+   "county_years_record": 92731,
+   "t3": {
+    "county_years_with_temperature": 92551,
+    "median_slope_per_C": -1.582813520017734,
+    "share_counties_negative_slope": 0.7977150537634409
+   },
+   "t6": {
+    "county_years_with_temperature": 92551,
+    "median_slope_per_C": -1.2328786205532887,
+    "share_counties_negative_slope": 0.7217741935483871
+   }
+  },
+  "winter_wheat": {
+   "record": {
+    "mean": 0.020434892878525387,
+    "ci": [
+     0.007280537216395669,
+     0.03409660576415787
+    ],
+    "n": 1772,
+    "side": "gain"
+   },
+   "same_years_t3": {
+    "mean": 0.02021850149532358,
+    "ci": [
+     0.007027541871075027,
+     0.03388231948976636
+    ],
+    "n": 1770,
+    "side": "gain"
+   },
+   "residualized_t3": {
+    "mean": 0.009772250577568906,
+    "ci": [
+     -0.0011972337653595154,
+     0.021080369298519266
+    ],
+    "n": 1770,
+    "side": "spans zero"
+   },
+   "same_years_t6": {
+    "mean": 0.019847134157525297,
+    "ci": [
+     0.00650043809618012,
+     0.03359044127880492
+    ],
+    "n": 1770,
+    "side": "gain"
+   },
+   "residualized_t6": {
+    "mean": 0.011332569031819515,
+    "ci": [
+     0.0001497347492877551,
+     0.023440813063581034
+    ],
+    "n": 1770,
+    "side": "gain"
+   },
+   "residualized_minus_same_years_t3": {
+    "mean": -0.010446250917754677,
+    "ci": [
+     -0.019119577014955275,
+     -0.002220716625405056
+    ]
+   },
+   "residualized_minus_same_years_t6": {
+    "mean": -0.008514565125705784,
+    "ci": [
+     -0.014969872477811778,
+     -0.002486906899690356
+    ]
+   },
+   "county_years_record": 103481,
+   "t3": {
+    "county_years_with_temperature": 103366,
+    "median_slope_per_C": -0.6766171797247429,
+    "share_counties_negative_slope": 0.7288135593220338
+   },
+   "t6": {
+    "county_years_with_temperature": 102914,
+    "median_slope_per_C": -0.4759975481199653,
+    "share_counties_negative_slope": 0.6638418079096046
+   }
+  },
+  "cotton": {
+   "record": {
+    "mean": -0.045922393925249855,
+    "ci": [
+     -0.056253657162142555,
+     -0.032927468868890274
+    ],
+    "n": 465,
+    "side": "loss"
+   },
+   "same_years_t3": {
+    "mean": -0.045922393925249855,
+    "ci": [
+     -0.056253657162142555,
+     -0.032927468868890274
+    ],
+    "n": 465,
+    "side": "loss"
+   },
+   "residualized_t3": {
+    "mean": -0.04858534794718772,
+    "ci": [
+     -0.06282221703518977,
+     -0.03473634744950849
+    ],
+    "n": 465,
+    "side": "loss"
+   },
+   "same_years_t6": {
+    "mean": -0.045922393925249855,
+    "ci": [
+     -0.056253657162142555,
+     -0.032927468868890274
+    ],
+    "n": 465,
+    "side": "loss"
+   },
+   "residualized_t6": {
+    "mean": -0.04006917113135947,
+    "ci": [
+     -0.05524920794218966,
+     -0.026505755014558204
+    ],
+    "n": 465,
+    "side": "loss"
+   },
+   "residualized_minus_same_years_t3": {
+    "mean": -0.002662954021937849,
+    "ci": [
+     -0.013244370607554854,
+     0.004739653042084692
+    ]
+   },
+   "residualized_minus_same_years_t6": {
+    "mean": 0.005853222793890396,
+    "ci": [
+     -0.00456131109528124,
+     0.013149742988908981
+    ]
+   },
+   "county_years_record": 26665,
+   "t3": {
+    "county_years_with_temperature": 26665,
+    "median_slope_per_C": -8.727917908560707,
+    "share_counties_negative_slope": 0.621505376344086
+   },
+   "t6": {
+    "county_years_with_temperature": 26665,
+    "median_slope_per_C": -5.424237682747215,
+    "share_counties_negative_slope": 0.5698924731182796
+   }
+  },
+  "sorghum": {
+   "record": {
+    "mean": -0.0030102909538639324,
+    "ci": [
+     -0.019688111786421967,
+     0.013940245893456703
+    ],
+    "n": 490,
+    "side": "spans zero"
+   },
+   "same_years_t3": {
+    "mean": -0.0030102909538639324,
+    "ci": [
+     -0.019688111786421967,
+     0.013940245893456703
+    ],
+    "n": 490,
+    "side": "spans zero"
+   },
+   "residualized_t3": {
+    "mean": 0.00031593532329472984,
+    "ci": [
+     -0.019478678057703272,
+     0.017946532145420403
+    ],
+    "n": 490,
+    "side": "spans zero"
+   },
+   "same_years_t6": {
+    "mean": -0.0030102909538639324,
+    "ci": [
+     -0.019688111786421967,
+     0.013940245893456703
+    ],
+    "n": 490,
+    "side": "spans zero"
+   },
+   "residualized_t6": {
+    "mean": -0.015527459289776618,
+    "ci": [
+     -0.025262538098166837,
+     -0.005704243811776009
+    ],
+    "n": 490,
+    "side": "loss"
+   },
+   "residualized_minus_same_years_t3": {
+    "mean": 0.0033262262771586617,
+    "ci": [
+     -0.014890476336367297,
+     0.02076672090018598
+    ]
+   },
+   "residualized_minus_same_years_t6": {
+    "mean": -0.012517168335912685,
+    "ci": [
+     -0.025508489244698854,
+     0.0010912440465642337
+    ]
+   },
+   "county_years_record": 26482,
+   "t3": {
+    "county_years_with_temperature": 26482,
+    "median_slope_per_C": -3.3893426570305705,
+    "share_counties_negative_slope": 0.9244897959183673
+   },
+   "t6": {
+    "county_years_with_temperature": 26482,
+    "median_slope_per_C": -3.332891692508924,
+    "share_counties_negative_slope": 0.8877551020408163
+   }
+  }
+ },
+ "pass_": true
+}

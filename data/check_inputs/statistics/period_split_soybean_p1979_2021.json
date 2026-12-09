@@ -1,0 +1,31 @@
+{
+ "crop": "soybean",
+ "part": "p1979_2021",
+ "ch1_work": "/private/tmp/claude-501/-Users-sebastianmarshall-Desktop-Research-Papers/b4eedd67-95ab-492b-86b5-4bfc4526c3b7/scratchpad/ch1_work",
+ "min_years": {
+  "p1979_2021": 24
+ },
+ "n_counties_crop": 1491,
+ "gain": {
+  "p1979_2021": {
+   "mean": -0.06227999758005719,
+   "ci": [
+    -0.09034744964084894,
+    -0.03628330024617289
+   ],
+   "n": 1434,
+   "n_states": 28,
+   "no_floor": {
+    "mean": -0.06531929262643452,
+    "ci": [
+     -0.09431693679301081,
+     -0.039708652222765414
+    ],
+    "n": 1491,
+    "n_states": 28
+   },
+   "joint_years_median": 42.0
+  }
+ },
+ "lag": {}
+}

@@ -1,0 +1,31 @@
+{
+ "crop": "sorghum",
+ "part": "p1979_2021",
+ "ch1_work": "/private/tmp/claude-501/-Users-sebastianmarshall-Desktop-Research-Papers/b4eedd67-95ab-492b-86b5-4bfc4526c3b7/scratchpad/ch1_work",
+ "min_years": {
+  "p1979_2021": 24
+ },
+ "n_counties_crop": 490,
+ "gain": {
+  "p1979_2021": {
+   "mean": -0.027356273482102674,
+   "ci": [
+    -0.05626500095973367,
+    0.008868852686797582
+   ],
+   "n": 419,
+   "n_states": 11,
+   "no_floor": {
+    "mean": -0.03894413334745692,
+    "ci": [
+     -0.08287542445377796,
+     0.00021329401265856478
+    ],
+    "n": 490,
+    "n_states": 11
+   },
+   "joint_years_median": 34.0
+  }
+ },
+ "lag": {}
+}

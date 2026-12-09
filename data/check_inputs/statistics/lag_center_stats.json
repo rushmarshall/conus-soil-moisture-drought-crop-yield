@@ -1,0 +1,673 @@
+{
+ "rules": "model     the pooled ridge distributed-lag regression of layer_lag.py run swvl1 (county_statistics.ridge_run on the county\n           yields and the six 1-month ESMI 0-7 cm values at lags 0 (the crop month) to 5), its joint state draws (2,000,\n           seed 20261116, over the union of the five crops' states) and its inner leave-one-block-out penalty selection.\n penalty   the RIDGE_GRID value (10^-3 to 10^3, 13 values) selected in each of the 15 outer folds of the full-sample fit\n           (row 0 of ridge_run's lam); a crop is flagged when most of its 15 folds (8 or more) select the grid maximum 1000.\n centre    the weighted mean lag of record, sum_m m |b_m| / sum_m |b_m| (lag_summary).\n smooth    ONE alternative, the squared-loading centre c2 = sum_m m b_m^2 / sum_m b_m^2 over lags 0 to 5, from the same\n           loadings of the same fits (differentiable in the loadings wherever they are not all zero).\n bias      mean over the finite bootstrap replicates minus the full-sample value; the number of finite replicates kept.\n BCa       95% bias-corrected and accelerated interval: z0 = Phi^-1(share of finite replicates below the full-sample value);\n           acceleration a = sum d^3 / (6 (sum d^2)^1.5), d = mean(theta_(i)) - theta_(i), over the leave-one-state-out\n           jackknife of the crop's own states (0/1 weight rows stacked under the 2,000 bootstrap rows in the same ridge_run\n           call); interval = bootstrap percentiles at Phi(z0 + (z0 + z)/(1 - a (z0 + z))), z = Phi^-1(0.025), Phi^-1(0.975).\n contrast  corn minus soybean in c2 (and in the centre of record), within the same joint draws; its jackknife runs over the\n           states of either crop (a state of only one crop moves only that crop's fit).\nGates (any failure exits 1 and writes nothing):\n G1  per crop, the full-sample loadings, the weighted mean lag and its percentile interval reproduce lag.<crop>.l0_7.loadings,\n     .weighted_mean_lag and .weighted_mean_lag.ci of data/printed_values.csv, |d| <= 1e-12 (layer_lag.py's TOL).\n G2  synthetic: c2 of a single loading at lag 2 is 2; the BCa interval of the mean of 400 normal draws (2,000 resamples) lies\n     within 0.02 SD of the percentile interval (z0 and a near zero).\n Plant: --plant loadings adds 1e-9 to the first corn loading before G1; G1 must refuse it.",
+ "gates": {
+  "G2": {
+   "c2_single_lag2": true,
+   "bca_normal_mean_near_percentile": true,
+   "bca": [
+    -0.061438514559646454,
+    0.1307570664665124
+   ],
+   "pct": [
+    -0.0601311104487981,
+    0.13622474130877057
+   ],
+   "boot_sd": 0.05017370901269505,
+   "pass_": true
+  },
+  "G1.corn": {
+   "loadings": 0.0,
+   "weighted_mean_lag": 0.0,
+   "ci": 0.0,
+   "pass_": true
+  },
+  "G1.soybean": {
+   "loadings": 0.0,
+   "weighted_mean_lag": 0.0,
+   "ci": 0.0,
+   "pass_": true
+  },
+  "G1.winter_wheat": {
+   "loadings": 0.0,
+   "weighted_mean_lag": 0.0,
+   "ci": 0.0,
+   "pass_": true
+  },
+  "G1.cotton": {
+   "loadings": 0.0,
+   "weighted_mean_lag": 0.0,
+   "ci": 0.0,
+   "pass_": true
+  },
+  "G1.sorghum": {
+   "loadings": 0.0,
+   "weighted_mean_lag": 0.0,
+   "ci": 0.0,
+   "pass_": true
+  }
+ },
+ "crops": {
+  "corn": {
+   "n_counties": 2099,
+   "n_states": 40,
+   "penalty": {
+    "grid": [
+     0.001,
+     0.0031622776601683794,
+     0.01,
+     0.03162277660168379,
+     0.1,
+     0.31622776601683794,
+     1.0,
+     3.1622776601683795,
+     10.0,
+     31.622776601683793,
+     100.0,
+     316.22776601683796,
+     1000.0
+    ],
+    "full_sample_index": [
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "full_sample_value": [
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.1,
+     0.1,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794
+    ],
+    "n_folds": 15,
+    "n_folds_at_grid_max": 0,
+    "median_value": 0.31622776601683794,
+    "flag_grid_max": false,
+    "bootstrap_share_folds_at_grid_max": 0.0
+   },
+   "loadings": [
+    0.07441714056392763,
+    0.1508975124202921,
+    0.12403214805805693,
+    0.021182144202821,
+    -0.016083402258109523,
+    -0.014394314132835907
+   ],
+   "centre": {
+    "est": 1.4932754942235211,
+    "ci_percentile": [
+     1.1811991505148405,
+     1.8112273240558177
+    ],
+    "bias": 0.0052204396752566495,
+    "n_finite": 2000,
+    "boot_sd": 0.1644287503386511,
+    "bca": {
+     "ci": [
+      1.1770716844419988,
+      1.8018909479363487
+     ],
+     "z0": -0.03008407662018911,
+     "a": 0.006834245682890282,
+     "share_below": 0.488,
+     "levels": [
+      0.02310720718494488,
+      0.972922190090644
+     ]
+    }
+   },
+   "c2": {
+    "est": 1.276826073412272,
+    "ci_percentile": [
+     1.023072820680366,
+     1.5901312950427182
+    ],
+    "bias": 0.018030253768646975,
+    "n_finite": 2000,
+    "boot_sd": 0.14584601946680456,
+    "bca": {
+     "ci": [
+      1.0047098455795844,
+      1.5773463818916391
+     ],
+     "z0": -0.0828132919318812,
+     "a": 0.008133124180565155,
+     "share_below": 0.467,
+     "levels": [
+      0.01821003747635504,
+      0.9658816392961593
+     ]
+    }
+   }
+  },
+  "soybean": {
+   "n_counties": 1491,
+   "n_states": 28,
+   "penalty": {
+    "grid": [
+     0.001,
+     0.0031622776601683794,
+     0.01,
+     0.03162277660168379,
+     0.1,
+     0.31622776601683794,
+     1.0,
+     3.1622776601683795,
+     10.0,
+     31.622776601683793,
+     100.0,
+     316.22776601683796,
+     1000.0
+    ],
+    "full_sample_index": [
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "full_sample_value": [
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "n_folds": 15,
+    "n_folds_at_grid_max": 0,
+    "median_value": 0.1,
+    "flag_grid_max": false,
+    "bootstrap_share_folds_at_grid_max": 0.0
+   },
+   "loadings": [
+    0.194287446940028,
+    0.17629741323841325,
+    0.04829459041715086,
+    -0.0161162754749037,
+    -0.03009171705055994,
+    -0.0015490026119214194
+   ],
+   "centre": {
+    "est": 0.9629494349792009,
+    "ci_percentile": [
+     0.7628767377507996,
+     1.2909504484777234
+    ],
+    "bias": 0.06012400348445768,
+    "n_finite": 2000,
+    "boot_sd": 0.13637646649476326,
+    "bca": {
+     "ci": [
+      0.6528130300096187,
+      1.1694458700026622
+     ],
+     "z0": -0.42203427492796325,
+     "a": -0.012377335364903423,
+     "share_below": 0.3365,
+     "levels": [
+      0.0020112369531531137,
+      0.8615185105528922
+     ]
+    }
+   },
+   "c2": {
+    "est": 0.555228059677286,
+    "ci_percentile": [
+     0.3832481802517334,
+     0.7892380926537141
+    ],
+    "bias": 0.02626845336132677,
+    "n_finite": 2000,
+    "boot_sd": 0.10842902145565424,
+    "bca": {
+     "ci": [
+      0.3489742263590817,
+      0.7503676820887972
+     ],
+     "z0": -0.22625898043983075,
+     "a": 0.006942060203397344,
+     "share_below": 0.4105,
+     "levels": [
+      0.008661067255167403,
+      0.9368139890935864
+     ]
+    }
+   }
+  },
+  "winter_wheat": {
+   "n_counties": 1772,
+   "n_states": 37,
+   "penalty": {
+    "grid": [
+     0.001,
+     0.0031622776601683794,
+     0.01,
+     0.03162277660168379,
+     0.1,
+     0.31622776601683794,
+     1.0,
+     3.1622776601683795,
+     10.0,
+     31.622776601683793,
+     100.0,
+     316.22776601683796,
+     1000.0
+    ],
+    "full_sample_index": [
+     12,
+     6,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     7,
+     12,
+     12,
+     12,
+     7,
+     12,
+     12
+    ],
+    "full_sample_value": [
+     1000.0,
+     1.0,
+     1000.0,
+     1000.0,
+     1000.0,
+     1000.0,
+     1000.0,
+     1000.0,
+     3.1622776601683795,
+     1000.0,
+     1000.0,
+     1000.0,
+     3.1622776601683795,
+     1000.0,
+     1000.0
+    ],
+    "n_folds": 15,
+    "n_folds_at_grid_max": 12,
+    "median_value": 1000.0,
+    "flag_grid_max": true,
+    "bootstrap_share_folds_at_grid_max": 0.2584666666666667
+   },
+   "loadings": [
+    -0.002453545845880848,
+    0.0023844391893168646,
+    0.0023020356499730324,
+    0.00014942026708750867,
+    0.0005650991130598006,
+    -0.0022001666647740218
+   ],
+   "centre": {
+    "est": 2.058538515567945,
+    "ci_percentile": [
+     1.602244564774246,
+     3.158328501990015
+    ],
+    "bias": 0.21453683881239893,
+    "n_finite": 2000,
+    "boot_sd": 0.3957063729858502,
+    "bca": {
+     "ci": [
+      1.3038932256096691,
+      2.634012488702072
+     ],
+     "z0": -0.5015273989777081,
+     "a": -0.024850660989550487,
+     "share_below": 0.308,
+     "levels": [
+      0.0008938797769819308,
+      0.8175055148846619
+     ]
+    }
+   },
+   "c2": {
+    "est": 1.8854238515314687,
+    "ci_percentile": [
+     1.0521621054536503,
+     3.7330874179582283
+    ],
+    "bias": 0.23055505266272913,
+    "n_finite": 2000,
+    "boot_sd": 0.6694838239971423,
+    "bca": {
+     "ci": [
+      0.8133883952205735,
+      3.2841620751755163
+     ],
+     "z0": -0.19805759736245473,
+     "a": -0.0341567763243618,
+     "share_below": 0.4215,
+     "levels": [
+      0.005738862943252806,
+      0.9283803992218342
+     ]
+    }
+   }
+  },
+  "cotton": {
+   "n_counties": 465,
+   "n_states": 16,
+   "penalty": {
+    "grid": [
+     0.001,
+     0.0031622776601683794,
+     0.01,
+     0.03162277660168379,
+     0.1,
+     0.31622776601683794,
+     1.0,
+     3.1622776601683795,
+     10.0,
+     31.622776601683793,
+     100.0,
+     316.22776601683796,
+     1000.0
+    ],
+    "full_sample_index": [
+     6,
+     5,
+     6,
+     5,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "full_sample_value": [
+     1.0,
+     0.31622776601683794,
+     1.0,
+     0.31622776601683794,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "n_folds": 15,
+    "n_folds_at_grid_max": 0,
+    "median_value": 1.0,
+    "flag_grid_max": false,
+    "bootstrap_share_folds_at_grid_max": 0.031066666666666666
+   },
+   "loadings": [
+    -0.049201536075719005,
+    -0.004029021534246816,
+    0.0688594414520157,
+    0.01738813881374907,
+    -0.014843338310847186,
+    0.00459360592432029
+   ],
+   "centre": {
+    "est": 1.7383730988587567,
+    "ci_percentile": [
+     1.5191884544668188,
+     2.4225529926719553
+    ],
+    "bias": 0.21115652970261634,
+    "n_finite": 2000,
+    "boot_sd": 0.22838827428258626,
+    "bca": {
+     "ci": [
+      1.3172259277986622,
+      1.9479669914320683
+     ],
+     "z0": -0.9620987539131417,
+     "a": -0.005279009620611408,
+     "share_below": 0.168,
+     "levels": [
+      4.248313280927992e-05,
+      0.5121808173343085
+     ]
+    }
+   },
+   "c2": {
+    "est": 1.475356837297657,
+    "ci_percentile": [
+     1.3013809643608965,
+     2.5164557293941585
+    ],
+    "bias": 0.29529070581758465,
+    "n_finite": 2000,
+    "boot_sd": 0.31273019558334186,
+    "bca": {
+     "ci": [
+      0.9174743572922305,
+      1.6636456583740769
+     ],
+     "z0": -1.091620367434168,
+     "a": -0.013485042179317048,
+     "share_below": 0.1375,
+     "levels": [
+      9.592575704952649e-06,
+      0.4077537219386277
+     ]
+    }
+   }
+  },
+  "sorghum": {
+   "n_counties": 490,
+   "n_states": 11,
+   "penalty": {
+    "grid": [
+     0.001,
+     0.0031622776601683794,
+     0.01,
+     0.03162277660168379,
+     0.1,
+     0.31622776601683794,
+     1.0,
+     3.1622776601683795,
+     10.0,
+     31.622776601683793,
+     100.0,
+     316.22776601683796,
+     1000.0
+    ],
+    "full_sample_index": [
+     5,
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "full_sample_value": [
+     0.31622776601683794,
+     1.0,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794,
+     0.31622776601683794
+    ],
+    "n_folds": 15,
+    "n_folds_at_grid_max": 0,
+    "median_value": 0.31622776601683794,
+    "flag_grid_max": false,
+    "bootstrap_share_folds_at_grid_max": 0.0006666666666666666
+   },
+   "loadings": [
+    0.04360730401736048,
+    0.13886843950504338,
+    0.16795412183008163,
+    0.010239386168033267,
+    -0.0029303504240845465,
+    0.039054957380444615
+   ],
+   "centre": {
+    "est": 1.7694845712468399,
+    "ci_percentile": [
+     1.5465561506859908,
+     2.3654004173704037
+    ],
+    "bias": 0.07617996940651417,
+    "n_finite": 2000,
+    "boot_sd": 0.20769824592996633,
+    "bca": {
+     "ci": [
+      1.4890241614491018,
+      2.1999342502099664
+     ],
+     "z0": -0.22368810792185392,
+     "a": -0.003119229667821469,
+     "share_below": 0.4115,
+     "levels": [
+      0.007710972264545005,
+      0.9336107755556062
+     ]
+    }
+   },
+   "c2": {
+    "est": 1.6396523118362725,
+    "ci_percentile": [
+     1.4614763273551552,
+     2.097208436279444
+    ],
+    "bias": 0.035791732305248125,
+    "n_finite": 2000,
+    "boot_sd": 0.16099092152095287,
+    "bca": {
+     "ci": [
+      1.4503692198074536,
+      2.0610081841635592
+     ],
+     "z0": -0.053918622045273985,
+     "a": -0.001962349478155418,
+     "share_below": 0.4785,
+     "levels": [
+      0.018956617017171884,
+      0.9674829816147319
+     ]
+    }
+   }
+  }
+ },
+ "contrasts": {
+  "corn_minus_soybean.c2": {
+   "est": 0.7215980137349861,
+   "ci_percentile": [
+    0.3717351512986905,
+    1.0421819099705962
+   ],
+   "bias": -0.008238199592679796,
+   "n_finite": 2000,
+   "boot_sd": 0.17267844296840115,
+   "bca": {
+    "ci": [
+     0.3510492247598932,
+     1.0311575238017041
+    ],
+    "z0": 0.018800819591187533,
+    "a": -0.04049450715499766,
+    "share_below": 0.5075,
+    "levels": [
+     0.01840036292636124,
+     0.9678987803778099
+    ]
+   },
+   "n_jackknife_states": 40
+  },
+  "corn_minus_soybean.centre": {
+   "est": 0.5303260592443202,
+   "ci_percentile": [
+    0.15599499219501176,
+    0.7926260519250711
+   ],
+   "bias": -0.05490356380920097,
+   "n_finite": 2000,
+   "boot_sd": 0.16316505882179239,
+   "bca": {
+    "ci": [
+     0.2714184144885228,
+     0.9523032528237738
+    ],
+    "z0": 0.34246630146539064,
+    "a": 0.013614172217325499,
+    "share_below": 0.634,
+    "levels": [
+     0.10745439429505221,
+     0.9967300092823366
+    ]
+   },
+   "n_jackknife_states": 40
+  }
+ },
+ "n_boot": 2000,
+ "seed": 20261116
+}

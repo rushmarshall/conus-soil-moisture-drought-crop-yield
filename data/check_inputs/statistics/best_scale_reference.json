@@ -1,0 +1,295 @@
+{
+ "item": "best accumulation period against a permutation reference",
+ "n_perm": 200,
+ "seed": 20262416,
+ "gate": {
+  "corn": {
+   "pass_": true,
+   "observed": [
+    308,
+    1019,
+    382,
+    390
+   ],
+   "printed": [
+    308,
+    1019,
+    382,
+    390
+   ]
+  },
+  "soybean": {
+   "pass_": true,
+   "observed": [
+    512,
+    642,
+    124,
+    213
+   ],
+   "printed": [
+    512,
+    642,
+    124,
+    213
+   ]
+  },
+  "winter_wheat": {
+   "pass_": true,
+   "observed": [
+    308,
+    250,
+    698,
+    516
+   ],
+   "printed": [
+    308,
+    250,
+    698,
+    516
+   ]
+  },
+  "cotton": {
+   "pass_": true,
+   "observed": [
+    72,
+    47,
+    125,
+    221
+   ],
+   "printed": [
+    72,
+    47,
+    125,
+    221
+   ]
+  },
+  "sorghum": {
+   "pass_": true,
+   "observed": [
+    44,
+    238,
+    121,
+    87
+   ],
+   "printed": [
+    44,
+    238,
+    121,
+    87
+   ]
+  }
+ },
+ "crops": {
+  "corn": {
+   "m01": {
+    "observed_share": 14.673654121010005,
+    "expected_share": 13.221534063839924,
+    "reference_95": [
+     11.813959028108624,
+     14.9130538351596
+    ],
+    "share_of_draws_at_or_above_observed": 0.04,
+    "n": 2099
+   },
+   "m03": {
+    "observed_share": 48.54692710814674,
+    "expected_share": 9.45712243925679,
+    "reference_95": [
+     8.28966174368747,
+     10.675321581705575
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 2099
+   },
+   "m06": {
+    "observed_share": 18.199142448785135,
+    "expected_share": 11.389947594092423,
+    "reference_95": [
+     10.147689375893282,
+     12.818008575512149
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 2099
+   },
+   "none": {
+    "observed_share": 18.580276322058122,
+    "expected_share": 65.93139590281086,
+    "reference_95": [
+     63.93401619818962,
+     68.12887089090043
+    ],
+    "share_of_draws_at_or_above_observed": 1.0,
+    "n": 2099
+   }
+  },
+  "soybean": {
+   "m01": {
+    "observed_share": 34.33936955063716,
+    "expected_share": 13.475855130784707,
+    "reference_95": [
+     11.797451374916164,
+     15.090543259557345
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 1491
+   },
+   "m03": {
+    "observed_share": 43.05835010060362,
+    "expected_share": 9.416498993963783,
+    "reference_95": [
+     7.847082494969819,
+     10.999329309188465
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 1491
+   },
+   "m06": {
+    "observed_share": 8.316566063044936,
+    "expected_share": 11.116029510395705,
+    "reference_95": [
+     9.589201877934272,
+     13.01307847082495
+    ],
+    "share_of_draws_at_or_above_observed": 1.0,
+    "n": 1491
+   },
+   "none": {
+    "observed_share": 14.285714285714286,
+    "expected_share": 65.9916163648558,
+    "reference_95": [
+     63.648558014755196,
+     68.34507042253522
+    ],
+    "share_of_draws_at_or_above_observed": 1.0,
+    "n": 1491
+   }
+  },
+  "winter_wheat": {
+   "m01": {
+    "observed_share": 17.381489841986458,
+    "expected_share": 12.561512415349888,
+    "reference_95": [
+     11.003103837471784,
+     14.281884875846503
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 1772
+   },
+   "m03": {
+    "observed_share": 14.108352144469526,
+    "expected_share": 9.343115124153499,
+    "reference_95": [
+     8.239277652370204,
+     10.498024830699775
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 1772
+   },
+   "m06": {
+    "observed_share": 39.39051918735892,
+    "expected_share": 11.498306997742663,
+    "reference_95": [
+     10.043735891647856,
+     12.92607223476298
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 1772
+   },
+   "none": {
+    "observed_share": 29.119638826185103,
+    "expected_share": 66.59706546275395,
+    "reference_95": [
+     64.61484198645599,
+     68.67945823927765
+    ],
+    "share_of_draws_at_or_above_observed": 1.0,
+    "n": 1772
+   }
+  },
+  "cotton": {
+   "m01": {
+    "observed_share": 15.483870967741936,
+    "expected_share": 13.43010752688172,
+    "reference_95": [
+     10.75268817204301,
+     16.56451612903226
+    ],
+    "share_of_draws_at_or_above_observed": 0.105,
+    "n": 465
+   },
+   "m03": {
+    "observed_share": 10.10752688172043,
+    "expected_share": 10.617204301075269,
+    "reference_95": [
+     7.951612903225807,
+     13.763440860215054
+    ],
+    "share_of_draws_at_or_above_observed": 0.65,
+    "n": 465
+   },
+   "m06": {
+    "observed_share": 26.881720430107528,
+    "expected_share": 12.30967741935484,
+    "reference_95": [
+     9.672043010752688,
+     15.069892473118284
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 465
+   },
+   "none": {
+    "observed_share": 47.526881720430104,
+    "expected_share": 63.64301075268817,
+    "reference_95": [
+     59.134408602150536,
+     67.74193548387096
+    ],
+    "share_of_draws_at_or_above_observed": 1.0,
+    "n": 465
+   }
+  },
+  "sorghum": {
+   "m01": {
+    "observed_share": 8.979591836734693,
+    "expected_share": 13.748979591836736,
+    "reference_95": [
+     10.612244897959183,
+     17.357142857142858
+    ],
+    "share_of_draws_at_or_above_observed": 0.995,
+    "n": 490
+   },
+   "m03": {
+    "observed_share": 48.57142857142857,
+    "expected_share": 10.979591836734693,
+    "reference_95": [
+     8.571428571428571,
+     13.26530612244898
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 490
+   },
+   "m06": {
+    "observed_share": 24.693877551020407,
+    "expected_share": 12.764285714285712,
+    "reference_95": [
+     9.591836734693878,
+     15.306122448979592
+    ],
+    "share_of_draws_at_or_above_observed": 0.0,
+    "n": 490
+   },
+   "none": {
+    "observed_share": 17.755102040816325,
+    "expected_share": 62.50714285714285,
+    "reference_95": [
+     57.95918367346939,
+     66.93877551020408
+    ],
+    "share_of_draws_at_or_above_observed": 1.0,
+    "n": 490
+   }
+  }
+ },
+ "pass_": true
+}

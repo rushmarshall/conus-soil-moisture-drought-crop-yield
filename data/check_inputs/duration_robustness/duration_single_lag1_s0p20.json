@@ -1,0 +1,80 @@
+{
+ "item": "single month one month before the evaluation month, 6-month test",
+ "share": 0.2,
+ "inputs_sha256": {
+  "county_panel_r2.parquet": "91cbca01bb875257e16cf1390ff981e5aa7c8929d2def990f4f0395a37d2becd",
+  "county_index_monthly_r2.parquet": "ccacb7c4d3023654b9794b3164860fd8ab63dfa0b17efda51bdda9a432e3c8b4"
+ },
+ "gates": {
+  "single_lag0_s0p05": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "single_lag0_s0p10": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "single_lag0_s0p20": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "wrong_stream_refused": {
+   "pass_": true,
+   "max_abs_diff": 0.0053287499800567
+  },
+  "build4_p25_lag0": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "build4_p50_lag0": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "direct_equals_recombined": {
+   "pass_": true,
+   "max_abs_diff": null
+  }
+ },
+ "plant6_reproduced": true,
+ "resolution_limit_months": null,
+ "plants": {
+  "6": {
+   "single_lag1": {
+    "signal_lags": [
+     1
+    ],
+    "mean": -0.12254107533397658,
+    "ci": [
+     -0.13135129871533327,
+     -0.11424849338765998
+    ],
+    "n": 2099,
+    "side": "loss",
+    "raw_gain_mean": -0.0878801362571346,
+    "perm_gain_mean": 0.03466093907684198,
+    "fixed_lag": 1,
+    "fixed_lag_r2_means": [
+     0.012782883936623414,
+     0.17472119244257514,
+     0.015476372660961841,
+     -0.011066658232873509,
+     -0.014723857247190301,
+     -0.018449575802704947
+    ],
+    "r2_avg_mean": 0.07154901179638327,
+    "selection_free_mean": -0.10317218064619185,
+    "selection_free_ci": [
+     -0.11063682268662123,
+     -0.09627109697209678
+    ],
+    "bias_mean": -0.01936889468778472,
+    "bias_ci": [
+     -0.02143198717187085,
+     -0.017211001340482496
+    ],
+    "n_bias": 2099,
+    "bias_side": "toward a loss"
+   }
+  }
+ }
+}

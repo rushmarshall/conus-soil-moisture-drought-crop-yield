@@ -1,0 +1,31 @@
+{
+ "crop": "winter_wheat",
+ "part": "p1979_2021",
+ "ch1_work": "/private/tmp/claude-501/-Users-sebastianmarshall-Desktop-Research-Papers/b4eedd67-95ab-492b-86b5-4bfc4526c3b7/scratchpad/ch1_work",
+ "min_years": {
+  "p1979_2021": 24
+ },
+ "n_counties_crop": 1772,
+ "gain": {
+  "p1979_2021": {
+   "mean": 0.006537536689494429,
+   "ci": [
+    -0.0069736979831106416,
+    0.02013951364196012
+   ],
+   "n": 1571,
+   "n_states": 37,
+   "no_floor": {
+    "mean": -0.06448774234928191,
+    "ci": [
+     -0.15646255009416904,
+     0.0067512476420646126
+    ],
+    "n": 1771,
+    "n_states": 37
+   },
+   "joint_years_median": 38.0
+  }
+ },
+ "lag": {}
+}

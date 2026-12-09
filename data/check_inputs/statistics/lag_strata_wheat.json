@@ -1,0 +1,162 @@
+{
+ "rules": "model     the pooled ridge distributed-lag regression of record (layer_lag.py run swvl1; lag_center_stats.fit): county\n           yields on the six 1-month ESMI 0-7 cm values at lags 0 (the crop month) to 5, county intercepts and trends\n           partialled out, penalty by inner leave-one-block-out cross-validation in every fit and replicate, refitted on\n           the counties of one stratum only.\n strata    arid_rainfed  winter wheat counties of the fixed set with aridity index below 0.5 (the arid and semi-arid class\n                         of gain_strata.py; data/inputs/county_aridity_class.csv, gridMET 1991-2020) and irrigated class\n                         \"rainfed\" (irrigated share below 0.25; data/results/irrigated_share_by_county.csv);\n           humid         winter wheat counties with aridity index 0.65 or above (gain_strata.py's humid class), any\n                         irrigated class.\n interval  the published joint state draws (2,000, seed 20261116, union of the five crops' states), each replicate refitted\n           on the stratum's counties with their state multiplicities; a replicate that draws none of the stratum's states\n           is not finite and is counted out; percentile 95% interval over the finite replicates.\n reported  per stratum: n counties, n states, the loadings and their signs, the lag of the largest |loading|, the weighted\n           mean lag (sum m|b_m| / sum |b_m|) and the squared-loading centre c2 (lag_center_stats.py) with intervals, the 15\n           selected penalties, the mean evaluation month and the calendar centre (mean evaluation month minus the weighted\n           mean lag, the Table S4 form); arid rainfed minus humid in both centres within the same draws.\n floor     the chapter's rule (county_statistics.MIN_STATES = 10): a stratum with sample counties in fewer than 10 states\n           is descriptive only; its interval is reported but not read as inference.",
+ "gates": {
+  "G1": {
+   "loadings": 0.0,
+   "weighted_mean_lag": 0.0,
+   "ci": 0.0,
+   "pass_": true
+  }
+ },
+ "all_counties": {
+  "n_counties": 1772,
+  "weighted_mean_lag": 2.058538515567945,
+  "c2": 1.8854238515314687,
+  "loadings": [
+   -0.002453545845880848,
+   0.0023844391893168646,
+   0.0023020356499730324,
+   0.00014942026708750867,
+   0.0005650991130598006,
+   -0.0022001666647740218
+  ]
+ },
+ "strata": {
+  "arid_rainfed": {
+   "n_counties": 275,
+   "n_states": 14,
+   "descriptive_only": false,
+   "loadings": [
+    0.1221575813803057,
+    0.18000972871669627,
+    0.17184449790527606,
+    0.044919111684552405,
+    0.08687399287009831,
+    0.15667597287776747
+   ],
+   "loading_signs": [
+    "+",
+    "+",
+    "+",
+    "+",
+    "+",
+    "+"
+   ],
+   "peak_abs_lag": 1,
+   "sum_abs_loadings": 0.7624808854346963,
+   "weighted_mean_lag": 2.346723609248282,
+   "weighted_mean_lag_ci": [
+    2.023081344998262,
+    2.61187200158338
+   ],
+   "n_finite": 2000,
+   "c2": 2.2568791110658695,
+   "c2_ci": [
+    1.709226131970301,
+    2.637315196916457
+   ],
+   "penalty_full_sample": [
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379,
+    0.03162277660168379
+   ],
+   "n_folds_at_grid_max": 0,
+   "mean_eval_month": 5.701818181818182,
+   "calendar_centre": 3.3550945725699,
+   "calendar_centre_ci": [
+    2.8831605290153206,
+    3.9844141392816477
+   ]
+  },
+  "humid": {
+   "n_counties": 1230,
+   "n_states": 33,
+   "descriptive_only": false,
+   "loadings": [
+    -0.08730301123537076,
+    -0.006016126208113797,
+    -0.03296530221055942,
+    -0.0471413363492476,
+    -0.028407137196513506,
+    -0.08259682429873996
+   ],
+   "loading_signs": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "peak_abs_lag": 0,
+   "sum_abs_loadings": 0.28442973749854505,
+   "weighted_mean_lag": 2.601638691033544,
+   "weighted_mean_lag_ci": [
+    2.2024360261677676,
+    2.897353117733813
+   ],
+   "n_finite": 2000,
+   "c2": 2.4852122562604655,
+   "c2_ci": [
+    1.708428464396926,
+    3.2101469334364565
+   ],
+   "penalty_full_sample": [
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794,
+    0.31622776601683794
+   ],
+   "n_folds_at_grid_max": 0,
+   "mean_eval_month": 5.3479674796747965,
+   "calendar_centre": 2.7463287886412524,
+   "calendar_centre_ci": [
+    2.3717542547455626,
+    3.181953291477778
+   ]
+  }
+ },
+ "arid_rainfed_minus_humid": {
+  "centre": {
+   "diff": -0.2549150817852621,
+   "ci": [
+    -0.7172975808861703,
+    0.23945904953437783
+   ],
+   "n_finite": 2000
+  },
+  "c2": {
+   "diff": -0.22833314519459602,
+   "ci": [
+    -1.2124710963465508,
+    0.6801553669684642
+   ],
+   "n_finite": 2000
+  }
+ },
+ "n_boot": 2000,
+ "seed": 20261116
+}

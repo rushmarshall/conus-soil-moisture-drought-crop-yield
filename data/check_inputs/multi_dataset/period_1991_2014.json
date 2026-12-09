@@ -1,0 +1,1200 @@
+{
+ "cache_sha256": "43730d64f34f439054a8b5819aca6a5bad1e597b13b86ae42bb3ae5232656435",
+ "window": [
+  1991,
+  2014
+ ],
+ "min_joint": 20,
+ "crops": {
+  "corn": {
+   "y1991_2014": {
+    "n": 1479,
+    "n_states": 36,
+    "n_county_years": 34091,
+    "sample_counties": 1479,
+    "county_set_counties": 2099,
+    "descriptive": false,
+    "first_year": 1991,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": 0.32537230171210196,
+      "ci": [
+       0.24427647913054912,
+       0.40180881621000303
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.2818079703924529,
+      "ci": [
+       0.21707384278139177,
+       0.3440815150165654
+      ],
+      "nan_draws": 0,
+      "diff": -0.043564331319649055,
+      "diff_ci": [
+       -0.08434467745914709,
+       -0.005528756939644702
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_sms": {
+      "mean": 0.31397664960585475,
+      "ci": [
+       0.22105846836816265,
+       0.4028746025919997
+      ],
+      "nan_draws": 0,
+      "diff": -0.01139565210624723,
+      "diff_ci": [
+       -0.03175102142079932,
+       0.010849888178976544
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.3217315858402532,
+      "ci": [
+       0.24080902906455293,
+       0.3989252083091414
+      ],
+      "nan_draws": 0,
+      "diff": -0.003640715871848778,
+      "diff_ci": [
+       -0.011086957180729327,
+       0.003398694234199154
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "gleam_smrz": {
+      "mean": 0.34503931731295995,
+      "ci": [
+       0.25350462907317645,
+       0.43181264369791034
+      ],
+      "nan_draws": 0,
+      "diff": 0.019667015600857995,
+      "diff_ci": [
+       -0.0031735545920768406,
+       0.04492145741889115
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     }
+    },
+    "reading": {
+     "cci": "holds, weaker",
+     "gleam_sms": "holds across products"
+    },
+    "rank_surface": [
+     "e5esmi_l0_7",
+     "gleam_sms",
+     "cci"
+    ],
+    "rank_all": [
+     "gleam_smrz",
+     "e5esmi_l0_7",
+     "e5esmi_l0_28",
+     "gleam_sms",
+     "cci"
+    ]
+   },
+   "y1980_2014_same_counties": {
+    "n": 1479,
+    "n_states": 36,
+    "n_county_years": 49228,
+    "sample_counties": 1479,
+    "county_set_counties": 2099,
+    "descriptive": false,
+    "first_year": 1980,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": 0.37216250754693747,
+      "ci": [
+       0.31133810225721,
+       0.42682985651979277
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.26045124283337245,
+      "ci": [
+       0.21442707540562467,
+       0.3017366706795119
+      ],
+      "nan_draws": 0,
+      "diff": -0.111711264713565,
+      "diff_ci": [
+       -0.15147417211952866,
+       -0.07773087428077126
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_sms": {
+      "mean": 0.3720471722863756,
+      "ci": [
+       0.29993594725631256,
+       0.43878368260360984
+      ],
+      "nan_draws": 0,
+      "diff": -0.00011533526056181719,
+      "diff_ci": [
+       -0.019368710316985015,
+       0.01904489661550943
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.3674945910772254,
+      "ci": [
+       0.30732150868942565,
+       0.42204295827747695
+      ],
+      "nan_draws": 0,
+      "diff": -0.004667916469712115,
+      "diff_ci": [
+       -0.012402774417133758,
+       0.0030816279160431233
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "gleam_smrz": {
+      "mean": 0.40741781427938245,
+      "ci": [
+       0.33870089047326407,
+       0.46995586351505453
+      ],
+      "nan_draws": 0,
+      "diff": 0.03525530673244502,
+      "diff_ci": [
+       0.013566263934971472,
+       0.05876482008867194
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_up"
+     }
+    },
+    "reading": {
+     "cci": "holds, weaker",
+     "gleam_sms": "holds across products"
+    },
+    "rank_surface": [
+     "e5esmi_l0_7",
+     "gleam_sms",
+     "cci"
+    ],
+    "rank_all": [
+     "gleam_smrz",
+     "e5esmi_l0_7",
+     "gleam_sms",
+     "e5esmi_l0_28",
+     "cci"
+    ]
+   },
+   "change": {
+    "cci": {
+     "mean": 0.06814693339391596,
+     "ci": [
+      0.045687650903356476,
+      0.09040022013978599
+     ],
+     "nan_draws": 0,
+     "n": 1479
+    },
+    "gleam_sms": {
+     "mean": -0.011280316845685416,
+     "ci": [
+      -0.020785988283591753,
+      -0.001646839271269442
+     ],
+     "nan_draws": 0,
+     "n": 1479
+    },
+    "e5esmi_l0_28": {
+     "mean": 0.0010272005978633361,
+     "ci": [
+      -0.002680591857636527,
+      0.004507472561071565
+     ],
+     "nan_draws": 0,
+     "n": 1479
+    },
+    "gleam_smrz": {
+     "mean": -0.015588291131587028,
+     "ci": [
+      -0.023684646699776123,
+      -0.006623741714245406
+     ],
+     "nan_draws": 0,
+     "n": 1479
+    }
+   }
+  },
+  "soybean": {
+   "y1991_2014": {
+    "n": 1192,
+    "n_states": 27,
+    "n_county_years": 27842,
+    "sample_counties": 1192,
+    "county_set_counties": 1491,
+    "descriptive": false,
+    "first_year": 1991,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": 0.34089185174472275,
+      "ci": [
+       0.2537170411007334,
+       0.43449929247757446
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.25562848014140593,
+      "ci": [
+       0.16825745187756652,
+       0.3457979213442145
+      ],
+      "nan_draws": 0,
+      "diff": -0.08526337160331682,
+      "diff_ci": [
+       -0.1197641790138211,
+       -0.05233995083164585
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_sms": {
+      "mean": 0.3498454666461035,
+      "ci": [
+       0.27034287534364987,
+       0.4391562434859398
+      ],
+      "nan_draws": 0,
+      "diff": 0.008953614901380785,
+      "diff_ci": [
+       -0.029897021695616477,
+       0.04556759094379344
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.31634170891118096,
+      "ci": [
+       0.23011283439116148,
+       0.40899100292328067
+      ],
+      "nan_draws": 0,
+      "diff": -0.024550142833541764,
+      "diff_ci": [
+       -0.029990602056194707,
+       -0.018884532390685903
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_smrz": {
+      "mean": 0.36790014376506425,
+      "ci": [
+       0.28677555885251504,
+       0.45823328131804036
+      ],
+      "nan_draws": 0,
+      "diff": 0.027008292020341506,
+      "diff_ci": [
+       -0.002482988515991793,
+       0.056867784340974586
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_up"
+     }
+    },
+    "reading": {
+     "cci": "holds, weaker",
+     "gleam_sms": "holds across products"
+    },
+    "rank_surface": [
+     "gleam_sms",
+     "e5esmi_l0_7",
+     "cci"
+    ],
+    "rank_all": [
+     "gleam_smrz",
+     "gleam_sms",
+     "e5esmi_l0_7",
+     "e5esmi_l0_28",
+     "cci"
+    ]
+   },
+   "y1980_2014_same_counties": {
+    "n": 1192,
+    "n_states": 27,
+    "n_county_years": 40281,
+    "sample_counties": 1192,
+    "county_set_counties": 1491,
+    "descriptive": false,
+    "first_year": 1980,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": 0.38227087269513504,
+      "ci": [
+       0.30990551842680275,
+       0.4574050558588888
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.23262692227392737,
+      "ci": [
+       0.1706526432790041,
+       0.29662080713926436
+      ],
+      "nan_draws": 0,
+      "diff": -0.14964395042120762,
+      "diff_ci": [
+       -0.18437554250280594,
+       -0.11471316633294623
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_sms": {
+      "mean": 0.39755107833684444,
+      "ci": [
+       0.3290944104277702,
+       0.47078969979800656
+      ],
+      "nan_draws": 0,
+      "diff": 0.01528020564170938,
+      "diff_ci": [
+       -0.013765297634530905,
+       0.043694307865875415
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.3614181223471032,
+      "ci": [
+       0.28837108034093906,
+       0.4373974879007117
+      ],
+      "nan_draws": 0,
+      "diff": -0.020852750348031843,
+      "diff_ci": [
+       -0.025325508223807504,
+       -0.01657068953880172
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_smrz": {
+      "mean": 0.41945676968255113,
+      "ci": [
+       0.3550312504773992,
+       0.4894315796207711
+      ],
+      "nan_draws": 0,
+      "diff": 0.03718589698741612,
+      "diff_ci": [
+       0.017085263762835458,
+       0.05911273396077251
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_up"
+     }
+    },
+    "reading": {
+     "cci": "holds, weaker",
+     "gleam_sms": "holds across products"
+    },
+    "rank_surface": [
+     "gleam_sms",
+     "e5esmi_l0_7",
+     "cci"
+    ],
+    "rank_all": [
+     "gleam_smrz",
+     "gleam_sms",
+     "e5esmi_l0_7",
+     "e5esmi_l0_28",
+     "cci"
+    ]
+   },
+   "change": {
+    "cci": {
+     "mean": 0.06438057881789078,
+     "ci": [
+      0.047029548638431964,
+      0.083208279674468
+     ],
+     "nan_draws": 0,
+     "n": 1192
+    },
+    "gleam_sms": {
+     "mean": -0.006326590740328596,
+     "ci": [
+      -0.022767582392939294,
+      0.00854386856890839
+     ],
+     "nan_draws": 0,
+     "n": 1192
+    },
+    "e5esmi_l0_28": {
+     "mean": -0.0036973924855099225,
+     "ci": [
+      -0.0075559213280464365,
+      -0.00022650280689604323
+     ],
+     "nan_draws": 0,
+     "n": 1192
+    },
+    "gleam_smrz": {
+     "mean": -0.010177604967074616,
+     "ci": [
+      -0.025805895813952217,
+      0.004389168025946177
+     ],
+     "nan_draws": 0,
+     "n": 1192
+    }
+   }
+  },
+  "winter_wheat": {
+   "y1991_2014": {
+    "n": 1092,
+    "n_states": 33,
+    "n_county_years": 24775,
+    "sample_counties": 1092,
+    "county_set_counties": 1772,
+    "descriptive": false,
+    "first_year": 1991,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": -0.001759803891308126,
+      "ci": [
+       -0.11352369952124775,
+       0.1008033141955545
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.021981852627180474,
+      "ci": [
+       -0.0785803199308076,
+       0.11767645703405394
+      ],
+      "nan_draws": 0,
+      "diff": 0.023741656518488592,
+      "diff_ci": [
+       -0.0054953760600223245,
+       0.056399555975688555
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_up"
+     },
+     "gleam_sms": {
+      "mean": 0.004620560740755937,
+      "ci": [
+       -0.11282528071523203,
+       0.11795435824309176
+      ],
+      "nan_draws": 0,
+      "diff": 0.006380364632064059,
+      "diff_ci": [
+       -0.02956318917604427,
+       0.041804023110332725
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.003749505532848708,
+      "ci": [
+       -0.10965230276760596,
+       0.1085637303971298
+      ],
+      "nan_draws": 0,
+      "diff": 0.0055093094241568255,
+      "diff_ci": [
+       0.00023817103058938838,
+       0.01073941908711694
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_up"
+     },
+     "gleam_smrz": {
+      "mean": -0.0065522274238979635,
+      "ci": [
+       -0.12143295905127109,
+       0.10306018762397766
+      ],
+      "nan_draws": 0,
+      "diff": -0.004792423532589833,
+      "diff_ci": [
+       -0.0318020161197102,
+       0.02894233263699242
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     }
+    },
+    "reading": {
+     "cci": "not significant between products",
+     "gleam_sms": "not significant between products"
+    },
+    "rank_surface": [
+     "cci",
+     "gleam_sms",
+     "e5esmi_l0_7"
+    ],
+    "rank_all": [
+     "cci",
+     "gleam_sms",
+     "e5esmi_l0_28",
+     "e5esmi_l0_7",
+     "gleam_smrz"
+    ]
+   },
+   "y1980_2014_same_counties": {
+    "n": 1092,
+    "n_states": 33,
+    "n_county_years": 36396,
+    "sample_counties": 1092,
+    "county_set_counties": 1772,
+    "descriptive": false,
+    "first_year": 1980,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": 0.037333779130397524,
+      "ci": [
+       -0.08428257942453801,
+       0.14862585839461562
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.030773901300385993,
+      "ci": [
+       -0.057739795655466324,
+       0.11716778706624222
+      ],
+      "nan_draws": 0,
+      "diff": -0.006559877830011525,
+      "diff_ci": [
+       -0.043652884766808925,
+       0.03241391776358372
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "gleam_sms": {
+      "mean": 0.0371437154600524,
+      "ci": [
+       -0.06881294300519786,
+       0.1363678483496076
+      ],
+      "nan_draws": 0,
+      "diff": -0.00019006367034511538,
+      "diff_ci": [
+       -0.03239157074851091,
+       0.03267879264855121
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.040153812375322034,
+      "ci": [
+       -0.08242805144210943,
+       0.15217419031566998
+      ],
+      "nan_draws": 0,
+      "diff": 0.0028200332449245125,
+      "diff_ci": [
+       -0.0021869313166733837,
+       0.007762869710513498
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "gleam_smrz": {
+      "mean": 0.009662571967865756,
+      "ci": [
+       -0.10265406695377018,
+       0.11494057095963015
+      ],
+      "nan_draws": 0,
+      "diff": -0.027671207162531766,
+      "diff_ci": [
+       -0.05699541767658614,
+       0.0041604766819920485
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_down"
+     }
+    },
+    "reading": {
+     "cci": "not significant between products",
+     "gleam_sms": "not significant between products"
+    },
+    "rank_surface": [
+     "e5esmi_l0_7",
+     "gleam_sms",
+     "cci"
+    ],
+    "rank_all": [
+     "e5esmi_l0_28",
+     "e5esmi_l0_7",
+     "gleam_sms",
+     "cci",
+     "gleam_smrz"
+    ]
+   },
+   "change": {
+    "cci": {
+     "mean": 0.030301534348500116,
+     "ci": [
+      0.002127684970530587,
+      0.055053949712321276
+     ],
+     "nan_draws": 0,
+     "n": 1092
+    },
+    "gleam_sms": {
+     "mean": 0.006570428302409175,
+     "ci": [
+      -0.016975424843909383,
+      0.027037612153738542
+     ],
+     "nan_draws": 0,
+     "n": 1092
+    },
+    "e5esmi_l0_28": {
+     "mean": 0.002689276179232314,
+     "ci": [
+      -0.000707854541608018,
+      0.006417203537081048
+     ],
+     "nan_draws": 0,
+     "n": 1092
+    },
+    "gleam_smrz": {
+     "mean": 0.022878783629941928,
+     "ci": [
+      0.004152957527611783,
+      0.039669238619257315
+     ],
+     "nan_draws": 0,
+     "n": 1092
+    }
+   }
+  },
+  "cotton": {
+   "y1991_2014": {
+    "n": 291,
+    "n_states": 16,
+    "n_county_years": 6689,
+    "sample_counties": 291,
+    "county_set_counties": 465,
+    "descriptive": false,
+    "first_year": 1991,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": 0.13739138421232872,
+      "ci": [
+       0.037737399722490426,
+       0.1877277929310179
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.05244951590871385,
+      "ci": [
+       -0.11293098648162728,
+       0.17197736129758967
+      ],
+      "nan_draws": 0,
+      "diff": -0.08494186830361485,
+      "diff_ci": [
+       -0.18567856379819056,
+       -0.0017756544345633961
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_sms": {
+      "mean": 0.073733855463705,
+      "ci": [
+       -0.06734631313242084,
+       0.16725089664819429
+      ],
+      "nan_draws": 0,
+      "diff": -0.0636575287486237,
+      "diff_ci": [
+       -0.1523898749927167,
+       0.0060490542035058995
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_down"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.11523816541714911,
+      "ci": [
+       -0.009807535335160256,
+       0.17301394701414183
+      ],
+      "nan_draws": 0,
+      "diff": -0.02215321879517958,
+      "diff_ci": [
+       -0.05738920541611375,
+       -0.004798735145831619
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_smrz": {
+      "mean": 0.1945632567800946,
+      "ci": [
+       0.05860594664023578,
+       0.29393410629992933
+      ],
+      "nan_draws": 0,
+      "diff": 0.05717187256776588,
+      "diff_ci": [
+       -0.0403382860481112,
+       0.1387340233538614
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_up"
+     }
+    },
+    "reading": {
+     "cci": "product-dependent",
+     "gleam_sms": "product-dependent"
+    },
+    "rank_surface": [
+     "e5esmi_l0_7",
+     "gleam_sms",
+     "cci"
+    ],
+    "rank_all": [
+     "gleam_smrz",
+     "e5esmi_l0_7",
+     "e5esmi_l0_28",
+     "gleam_sms",
+     "cci"
+    ]
+   },
+   "y1980_2014_same_counties": {
+    "n": 291,
+    "n_states": 16,
+    "n_county_years": 9575,
+    "sample_counties": 291,
+    "county_set_counties": 465,
+    "descriptive": false,
+    "first_year": 1980,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": 0.15242807068842013,
+      "ci": [
+       0.09239511401306914,
+       0.18388051824698104
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.06601862719964076,
+      "ci": [
+       -0.08323154923490433,
+       0.17238148586261726
+      ],
+      "nan_draws": 0,
+      "diff": -0.08640944348877934,
+      "diff_ci": [
+       -0.20505897694331068,
+       0.01166586832046128
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_down"
+     },
+     "gleam_sms": {
+      "mean": 0.1295047800316263,
+      "ci": [
+       0.035670886821075734,
+       0.1976383758682293
+      ],
+      "nan_draws": 0,
+      "diff": -0.022923290656793813,
+      "diff_ci": [
+       -0.09198117583780309,
+       0.035928113817709384
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_down"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.14016445714831685,
+      "ci": [
+       0.0629831442835636,
+       0.1815504112065796
+      ],
+      "nan_draws": 0,
+      "diff": -0.012263613540103245,
+      "diff_ci": [
+       -0.036260809454073305,
+       0.008504540700329452
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "gleam_smrz": {
+      "mean": 0.22726187310144408,
+      "ci": [
+       0.1525032373854392,
+       0.28507803205668947
+      ],
+      "nan_draws": 0,
+      "diff": 0.07483380241302398,
+      "diff_ci": [
+       0.010745675896781133,
+       0.13531049558396013
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_up"
+     }
+    },
+    "reading": {
+     "cci": "product-dependent",
+     "gleam_sms": "not significant between products"
+    },
+    "rank_surface": [
+     "e5esmi_l0_7",
+     "gleam_sms",
+     "cci"
+    ],
+    "rank_all": [
+     "gleam_smrz",
+     "e5esmi_l0_7",
+     "e5esmi_l0_28",
+     "gleam_sms",
+     "cci"
+    ]
+   },
+   "change": {
+    "cci": {
+     "mean": 0.0014675751851644882,
+     "ci": [
+      -0.028371394125633793,
+      0.05107336133938662
+     ],
+     "nan_draws": 0,
+     "n": 291
+    },
+    "gleam_sms": {
+     "mean": -0.04073423809182989,
+     "ci": [
+      -0.07855319605076094,
+      -0.011264451913719506
+     ],
+     "nan_draws": 0,
+     "n": 291
+    },
+    "e5esmi_l0_28": {
+     "mean": -0.009889605255076338,
+     "ci": [
+      -0.029091884054286858,
+      0.002319173466610815
+     ],
+     "nan_draws": 0,
+     "n": 291
+    },
+    "gleam_smrz": {
+     "mean": -0.01766192984525811,
+     "ci": [
+      -0.07664295527324236,
+      0.022444947412648755
+     ],
+     "nan_draws": 0,
+     "n": 291
+    }
+   }
+  },
+  "sorghum": {
+   "y1991_2014": {
+    "n": 247,
+    "n_states": 11,
+    "n_county_years": 5492,
+    "sample_counties": 247,
+    "county_set_counties": 490,
+    "descriptive": false,
+    "first_year": 1991,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": 0.3821340442537108,
+      "ci": [
+       0.20495908564778229,
+       0.46842704355935055
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.3513720618128975,
+      "ci": [
+       0.10785189972149556,
+       0.46224606700825926
+      ],
+      "nan_draws": 0,
+      "diff": -0.03076198244081333,
+      "diff_ci": [
+       -0.12514933381513857,
+       0.007982486548161903
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_down"
+     },
+     "gleam_sms": {
+      "mean": 0.45017173174715425,
+      "ci": [
+       0.23016924395815247,
+       0.5863596605908497
+      ],
+      "nan_draws": 0,
+      "diff": 0.06803768749344347,
+      "diff_ci": [
+       -0.015275936958832606,
+       0.12889184668961817
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_up"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.3697588390610951,
+      "ci": [
+       0.1900072849376588,
+       0.4460617463083623
+      ],
+      "nan_draws": 0,
+      "diff": -0.012375205192615726,
+      "diff_ci": [
+       -0.025971952712703354,
+       0.0009459507240892563
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "none"
+     },
+     "gleam_smrz": {
+      "mean": 0.4532968472158128,
+      "ci": [
+       0.2265068850480984,
+       0.5722942650572952
+      ],
+      "nan_draws": 0,
+      "diff": 0.07116280296210198,
+      "diff_ci": [
+       -0.0011607685149164389,
+       0.11019801978841702
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_up"
+     }
+    },
+    "reading": {
+     "cci": "not significant between products",
+     "gleam_sms": "not significant between products"
+    },
+    "rank_surface": [
+     "gleam_sms",
+     "e5esmi_l0_7",
+     "cci"
+    ],
+    "rank_all": [
+     "gleam_smrz",
+     "gleam_sms",
+     "e5esmi_l0_7",
+     "e5esmi_l0_28",
+     "cci"
+    ]
+   },
+   "y1980_2014_same_counties": {
+    "n": 247,
+    "n_states": 11,
+    "n_county_years": 8195,
+    "sample_counties": 247,
+    "county_set_counties": 490,
+    "descriptive": false,
+    "first_year": 1980,
+    "series": {
+     "e5esmi_l0_7": {
+      "mean": 0.3864435045473797,
+      "ci": [
+       0.2522495530251115,
+       0.4709650175185546
+      ],
+      "nan_draws": 0,
+      "diff": null,
+      "diff_ci": null,
+      "diff_nan_draws": null,
+      "diff_tri": null
+     },
+     "cci": {
+      "mean": 0.3135633092222929,
+      "ci": [
+       0.135911641809955,
+       0.40137247273379884
+      ],
+      "nan_draws": 0,
+      "diff": -0.07288019532508674,
+      "diff_ci": [
+       -0.1561167543616269,
+       -0.03486068864428053
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_sms": {
+      "mean": 0.4398224425327348,
+      "ci": [
+       0.2783842659761574,
+       0.5587199520334041
+      ],
+      "nan_draws": 0,
+      "diff": 0.0533789379853551,
+      "diff_ci": [
+       0.002548924348352368,
+       0.09521337468040475
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_up"
+     },
+     "e5esmi_l0_28": {
+      "mean": 0.3707581481282636,
+      "ci": [
+       0.2300467030799195,
+       0.45086643439889496
+      ],
+      "nan_draws": 0,
+      "diff": -0.01568535641911615,
+      "diff_ci": [
+       -0.0281840150548327,
+       -0.007686860797351695
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "filled_down"
+     },
+     "gleam_smrz": {
+      "mean": 0.4312911628567604,
+      "ci": [
+       0.2364692071972122,
+       0.534953795547189
+      ],
+      "nan_draws": 0,
+      "diff": 0.04484765830938076,
+      "diff_ci": [
+       -0.034884113405532886,
+       0.07053349648616225
+      ],
+      "diff_nan_draws": 0,
+      "diff_tri": "open_up"
+     }
+    },
+    "reading": {
+     "cci": "holds, weaker",
+     "gleam_sms": "holds, stronger"
+    },
+    "rank_surface": [
+     "gleam_sms",
+     "e5esmi_l0_7",
+     "cci"
+    ],
+    "rank_all": [
+     "gleam_sms",
+     "gleam_smrz",
+     "e5esmi_l0_7",
+     "e5esmi_l0_28",
+     "cci"
+    ]
+   },
+   "change": {
+    "cci": {
+     "mean": 0.042118212884273414,
+     "ci": [
+      0.00988559019080101,
+      0.06847285750909242
+     ],
+     "nan_draws": 0,
+     "n": 247
+    },
+    "gleam_sms": {
+     "mean": 0.01465874950808838,
+     "ci": [
+      -0.023029751450526093,
+      0.039316676648595776
+     ],
+     "nan_draws": 0,
+     "n": 247
+    },
+    "e5esmi_l0_28": {
+     "mean": 0.003310151226500423,
+     "ci": [
+      -0.003762938684746953,
+      0.012651113941760241
+     ],
+     "nan_draws": 0,
+     "n": 247
+    },
+    "gleam_smrz": {
+     "mean": 0.02631514465272122,
+     "ci": [
+      -0.0013536870421041575,
+      0.060254413590729
+     ],
+     "nan_draws": 0,
+     "n": 247
+    }
+   }
+  }
+ }
+}

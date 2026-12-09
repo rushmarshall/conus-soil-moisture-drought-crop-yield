@@ -1,0 +1,566 @@
+{
+ "sob": {
+  "archives": "/Volumes/Files/Research/Datasets/CONUS/CONUS_Economic_Data/rma_sob_county",
+  "sha256": {
+   "sobcov_1989.zip": "ea4ae52397632974e46da9e90e916b75ff0cf6d22129efa62ab128f0005c41bc",
+   "sobcov_1990.zip": "8538c6a5f0306f7ce48388b8656b591c12a12917dba4b221fb84aa6fe14ce96c",
+   "sobcov_1991.zip": "7f6cf742a632cca08ffbe2bbd17d8e5597f3f6daeb152ea6f7cf75b8e0c30a5e",
+   "sobcov_1992.zip": "316ce6aaacd3ebf8496603993a4ebec74885c45fffe9f9e74967348e22e35158",
+   "sobcov_1993.zip": "8e4bfe5f526226a2070c1a4501d2b5a920b3e5b300bcf0867770e94d81dcc2ee",
+   "sobcov_1994.zip": "4873672ea6b85a8098ce177855c34ccdb0a8514634aa9e71c21320250d7d6aa3",
+   "sobcov_1995.zip": "947a8e46486f1bbf9bd5b0a6db51c40707a7505a4e8f24cd9421841400d10cd8",
+   "sobcov_1996.zip": "99fecd89cfda0b00253e1d5eba08cc1bb480fe9ddb1e1fc658693c1ff308736c",
+   "sobcov_1997.zip": "3f14a49e3844ed4d73c2b079ba3325c17c8a93c04f784f354cf7980d7a2f9edb",
+   "sobcov_1998.zip": "e269c40ff06957692693beab03d75e834d38a871f7cd1db5249861505374d112",
+   "sobcov_1999.zip": "fd3b2dea69625b9e91c6b75997aaac8c2a4a3e050441fe446ffcf435639f5b8c",
+   "sobcov_2000.zip": "d95e0310f9ef5a3e2b4d35d2efac54c55d006cc0bd1469e5d0613cfb834009f6",
+   "sobcov_2001.zip": "0eb279598f31df8a2f191bc1f450dfbfec9be564190f1968e0f95601de288cb9",
+   "sobcov_2002.zip": "edd6010384dd580cdaba699da2935022d94d2e64fdba1d28903eb3e468bcedc3",
+   "sobcov_2003.zip": "bf7a290061583a5104793f31374bb53eb1d9b8b36651c7d26c85bd7141d206b7",
+   "sobcov_2004.zip": "892405b1141ba267745e0aee0a2dd49db3310c414bc06b0035697aa9c9f981a1",
+   "sobcov_2005.zip": "77cf64b8e9c044d73f88fdb1243029399f60951bdc9fa1dca7a201864a36860b",
+   "sobcov_2006.zip": "e980ea88208c2470bd034ed1f0f6fb6514fd4ed772a1005797f18b222b1099c3",
+   "sobcov_2007.zip": "33636e408712d2031d097c2ffaafe9ac3dd733bf887055573000df17988a2860",
+   "sobcov_2008.zip": "0f2750db6f7dd5fee971cb315b50c733c50143c5168e93325d56ba657b4aa86b",
+   "sobcov_2009.zip": "8f0988bf15d7108714ac194ea5c60a383a3cf2b796dee620501dface44bc223f",
+   "sobcov_2010.zip": "bd503a5248f33305e5d4d671430dada27e4d744c0f88d8f015db0e2e6f7f2185",
+   "sobcov_2011.zip": "49e7561265ad28186e3ae9ac71e851ce65602f7ff119fd4fd2ff0419be14b500",
+   "sobcov_2012.zip": "57a6f66f42221106e3f5e8e7c9be421aa4a12e3c5b1692ace9f0c88976712398",
+   "sobcov_2013.zip": "23976514ea167556981069c4598c71062abbb918213452cf89211ac1c37889c7",
+   "sobcov_2014.zip": "518813ddb001f23e6d439be1bf8d75899fd0e76403579bbfeac53ed2736269e2",
+   "sobcov_2015.zip": "e331a07433b278b31588a6274753ea57f2387bb5654ca14a9723676d108b349e",
+   "sobcov_2016.zip": "a7b37a94d979a6be52c048c2c4326baad370504953944cccf9b2720e4f9d022f",
+   "sobcov_2017.zip": "692d10bd0a00e67b2baf772c1a2ba6e3d5c10b8085f81677ae430a495847c543",
+   "sobcov_2018.zip": "383df0942103b66ec6d742c6c8e3c7118f42d136ea57ba6ceb231f9d77f9e210",
+   "sobcov_2019.zip": "5a45243145abbbdde55a7b80641a0e9edfb9242142096c4354833ecf31b42636",
+   "sobcov_2020.zip": "bb63824b45785d8e1fb0b39baaa689ca9f24ab1e71001242d3b9cc33611b341d",
+   "sobcov_2021.zip": "d11918586b45be1109ba20ae0dfb0814c66b107385c04f58414cc47c83a7e792"
+  },
+  "drops": {
+   "field_count": 0,
+   "year_mismatch": 0,
+   "bad_county": 0,
+   "nonnumeric": 0
+  },
+  "reconciliation": {
+   "corn": {
+    "n_col_county_years": 52667,
+    "share_agree": 0.9999620255568002,
+    "n_missing_in_sob": 0
+   },
+   "soybean": {
+    "n_col_county_years": 46611,
+    "share_agree": 1.0,
+    "n_missing_in_sob": 0
+   },
+   "winter_wheat": {
+    "n_col_county_years": 45388,
+    "share_agree": 1.0,
+    "n_missing_in_sob": 0
+   },
+   "cotton": {
+    "n_col_county_years": 13626,
+    "share_agree": 0.9999266108909438,
+    "n_missing_in_sob": 0
+   },
+   "sorghum": {
+    "n_col_county_years": 18339,
+    "share_agree": 0.9999454713997492,
+    "n_missing_in_sob": 0
+   }
+  },
+  "pass_": true,
+  "rule": "county-crop-years of the cause-of-loss table whose Summary of Business indemnity is within max($1, 1%) of the all-cause cause-of-loss indemnity; at least 99% for every crop"
+ },
+ "crops": {
+  "corn": {
+   "share": {
+    "n": 1803,
+    "n_states": 40,
+    "rho": -0.28363559910748787,
+    "rho_ci": [
+     -0.4212203247465962,
+     -0.1266886143538584
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "partial_rho_given_aridity": -0.3736109833641517,
+    "partial_ci": [
+     -0.4851735530579547,
+     -0.24118521328138617
+    ],
+    "partial_nan_draws": 0,
+    "within": {
+     "arid_semiarid": {
+      "n": 229,
+      "n_states": 15,
+      "rho": -0.06726023632950126,
+      "rho_ci": [
+       -0.24018304317683298,
+       0.1470332364530004
+      ],
+      "nan_draws": 0,
+      "descriptive": false
+     },
+     "dry_subhumid": {
+      "n": 158,
+      "n_states": 10,
+      "rho": -0.25186389780926405,
+      "rho_ci": [
+       -0.4851111245397349,
+       0.22427961094595075
+      ],
+      "nan_draws": 1,
+      "descriptive": false
+     },
+     "humid": {
+      "n": 1416,
+      "n_states": 31,
+      "rho": -0.4557520443350618,
+      "rho_ci": [
+       -0.6186127728865173,
+       -0.27696439625702335
+      ],
+      "nan_draws": 0,
+      "descriptive": false
+     }
+    },
+    "rho_share_aridity": 0.34884804278848
+   },
+   "reproduces_published": {
+    "pass_": true,
+    "dev": 0.0
+   },
+   "r_le_0": {
+    "n": 92,
+    "n_states": 21,
+    "rho": -0.16421159707440097,
+    "rho_ci": [
+     -0.3642542337159103,
+     0.07347954765150197
+    ],
+    "nan_draws": 0,
+    "descriptive": false
+   },
+   "em_loss_cost": {
+    "n": 1803,
+    "n_states": 40,
+    "rho": -0.08138871860484327,
+    "rho_ci": [
+     -0.22635288281644966,
+     0.06146053868935225
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "n_no_liability": 0,
+    "median": 0.01802779355831225
+   }
+  },
+  "soybean": {
+   "share": {
+    "n": 1400,
+    "n_states": 28,
+    "rho": -0.34085290130978935,
+    "rho_ci": [
+     -0.4955553911190771,
+     -0.18972566860325715
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "partial_rho_given_aridity": -0.3905548082241357,
+    "partial_ci": [
+     -0.5175992153591368,
+     -0.24007885711037089
+    ],
+    "partial_nan_draws": 0,
+    "within": {
+     "arid_semiarid": {
+      "n": 48,
+      "n_states": 4,
+      "rho": 0.15175857577073382,
+      "rho_ci": [
+       -0.3404977375565611,
+       1.0
+      ],
+      "nan_draws": 213,
+      "descriptive": true
+     },
+     "dry_subhumid": {
+      "n": 109,
+      "n_states": 6,
+      "rho": -0.3616068946344176,
+      "rho_ci": [
+       -0.7992520341689258,
+       -0.02333514050781603
+      ],
+      "nan_draws": 13,
+      "descriptive": true
+     },
+     "humid": {
+      "n": 1243,
+      "n_states": 28,
+      "rho": -0.3788215826045117,
+      "rho_ci": [
+       -0.5533736883776329,
+       -0.21267502140156694
+      ],
+      "nan_draws": 0,
+      "descriptive": false
+     }
+    },
+    "rho_share_aridity": 0.31526396405595836
+   },
+   "reproduces_published": {
+    "pass_": true,
+    "dev": 0.0
+   },
+   "r_le_0": {
+    "n": 68,
+    "n_states": 15,
+    "rho": 0.2392640378669313,
+    "rho_ci": [
+     0.025539286995438615,
+     0.3843283850496002
+    ],
+    "nan_draws": 0,
+    "descriptive": false
+   },
+   "em_loss_cost": {
+    "n": 1400,
+    "n_states": 28,
+    "rho": -0.023016007369683067,
+    "rho_ci": [
+     -0.22447885244473825,
+     0.14577184231995396
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "n_no_liability": 0,
+    "median": 0.020510122495532142
+   }
+  },
+  "winter_wheat": {
+   "share": {
+    "n": 1535,
+    "n_states": 37,
+    "rho": -0.6186148493357178,
+    "rho_ci": [
+     -0.7609581292021574,
+     -0.37001179068742107
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "partial_rho_given_aridity": -0.30305792339160537,
+    "partial_ci": [
+     -0.4556769113939442,
+     -0.1340307441809991
+    ],
+    "partial_nan_draws": 0,
+    "within": {
+     "arid_semiarid": {
+      "n": 352,
+      "n_states": 14,
+      "rho": -0.24621631608533304,
+      "rho_ci": [
+       -0.5215676259517791,
+       -0.021480473599463038
+      ],
+      "nan_draws": 0,
+      "descriptive": false
+     },
+     "dry_subhumid": {
+      "n": 154,
+      "n_states": 11,
+      "rho": -0.4871764541593764,
+      "rho_ci": [
+       -0.7962799920224216,
+       -0.29472377860589244
+      ],
+      "nan_draws": 0,
+      "descriptive": false
+     },
+     "humid": {
+      "n": 1029,
+      "n_states": 33,
+      "rho": -0.1332827728413502,
+      "rho_ci": [
+       -0.3494240474645236,
+       0.06078344049966573
+      ],
+      "nan_draws": 0,
+      "descriptive": false
+     }
+    },
+    "rho_share_aridity": 0.7006739118647412
+   },
+   "reproduces_published": {
+    "pass_": true,
+    "dev": 0.0
+   },
+   "r_le_0": {
+    "n": 827,
+    "n_states": 31,
+    "rho": -0.2577312175120663,
+    "rho_ci": [
+     -0.40610338177223554,
+     -0.10203162905581255
+    ],
+    "nan_draws": 0,
+    "descriptive": false
+   },
+   "em_loss_cost": {
+    "n": 1535,
+    "n_states": 37,
+    "rho": -0.5352399172572205,
+    "rho_ci": [
+     -0.6813588009015862,
+     -0.3112592223882889
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "n_no_liability": 0,
+    "median": 0.036181006325096285
+   }
+  },
+  "cotton": {
+   "share": {
+    "n": 415,
+    "n_states": 16,
+    "rho": -0.3374472807618433,
+    "rho_ci": [
+     -0.4516550773059806,
+     -0.06574384771914317
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "partial_rho_given_aridity": -0.12492635477846145,
+    "partial_ci": [
+     -0.3112376502044964,
+     0.07545376553942726
+    ],
+    "partial_nan_draws": 0,
+    "within": {
+     "arid_semiarid": {
+      "n": 100,
+      "n_states": 5,
+      "rho": -0.43072307230723067,
+      "rho_ci": [
+       -0.4961476575671208,
+       -0.16749186589333712
+      ],
+      "nan_draws": 6,
+      "descriptive": true
+     },
+     "dry_subhumid": {
+      "n": 21,
+      "n_states": 2,
+      "rho": 0.22207792207792207,
+      "rho_ci": [
+       -0.05934065934065934,
+       0.6428571428571429
+      ],
+      "nan_draws": 271,
+      "descriptive": true
+     },
+     "humid": {
+      "n": 294,
+      "n_states": 12,
+      "rho": -0.2747382426100538,
+      "rho_ci": [
+       -0.4219594520983003,
+       -0.07473911171264841
+      ],
+      "nan_draws": 0,
+      "descriptive": false
+     }
+    },
+    "rho_share_aridity": 0.6720505768894978
+   },
+   "reproduces_published": {
+    "pass_": true,
+    "dev": 0.0
+   },
+   "r_le_0": {
+    "n": 179,
+    "n_states": 15,
+    "rho": -0.22081894838156213,
+    "rho_ci": [
+     -0.3489036684207324,
+     -0.021635515061392736
+    ],
+    "nan_draws": 0,
+    "descriptive": false
+   },
+   "em_loss_cost": {
+    "n": 415,
+    "n_states": 16,
+    "rho": -0.06186501860283945,
+    "rho_ci": [
+     -0.19902362053411415,
+     0.2107114732612353
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "n_no_liability": 0,
+    "median": 0.0258271052798128
+   }
+  },
+  "sorghum": {
+   "share": {
+    "n": 456,
+    "n_states": 11,
+    "rho": -0.1574314138347705,
+    "rho_ci": [
+     -0.3446411387718926,
+     0.01860876354386848
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "partial_rho_given_aridity": -0.20603316627637477,
+    "partial_ci": [
+     -0.31824660874455024,
+     0.0071753070166072665
+    ],
+    "partial_nan_draws": 0,
+    "within": {
+     "arid_semiarid": {
+      "n": 186,
+      "n_states": 7,
+      "rho": 0.09189002699439132,
+      "rho_ci": [
+       -0.0982095476747373,
+       0.2667441383553216
+      ],
+      "nan_draws": 2,
+      "descriptive": true
+     },
+     "dry_subhumid": {
+      "n": 107,
+      "n_states": 5,
+      "rho": -0.4794470894805933,
+      "rho_ci": [
+       -0.6901185770750988,
+       -0.09113090771152367
+      ],
+      "nan_draws": 17,
+      "descriptive": true
+     },
+     "humid": {
+      "n": 163,
+      "n_states": 8,
+      "rho": -0.2934671166752567,
+      "rho_ci": [
+       -0.489492497829921,
+       -0.014876572122461093
+      ],
+      "nan_draws": 0,
+      "descriptive": true
+     }
+    },
+    "rho_share_aridity": 0.8302043031604106
+   },
+   "reproduces_published": {
+    "pass_": true,
+    "dev": 0.0
+   },
+   "r_le_0": {
+    "n": 20,
+    "n_states": 4,
+    "rho": -0.49624060150375937,
+    "rho_ci": [
+     -0.8189845474613686,
+     0.680672268907563
+    ],
+    "nan_draws": 118,
+    "descriptive": true
+   },
+   "em_loss_cost": {
+    "n": 456,
+    "n_states": 11,
+    "rho": -0.23635246073711244,
+    "rho_ci": [
+     -0.4032570206614387,
+     -0.02951828783890069
+    ],
+    "nan_draws": 0,
+    "descriptive": false,
+    "n_no_liability": 0,
+    "median": 0.021815163252033132
+   }
+  }
+ },
+ "diffs": {
+  "winter_wheat_minus_corn": {
+   "share": {
+    "diff": -0.3349792502282299,
+    "ci": [
+     -0.5686295314747986,
+     -0.011068820632038808
+    ],
+    "draws_used": 2000
+   },
+   "loss_cost": {
+    "diff": -0.4538511986523773,
+    "ci": [
+     -0.6699510683117048,
+     -0.15149969758379225
+    ],
+    "draws_used": 2000
+   }
+  },
+  "winter_wheat_minus_soybean": {
+   "share": {
+    "diff": -0.2777619480259284,
+    "ci": [
+     -0.49292000937981334,
+     0.0017555592223886163
+    ],
+    "draws_used": 2000
+   },
+   "loss_cost": {
+    "diff": -0.5122239098875374,
+    "ci": [
+     -0.7147856276635113,
+     -0.22601496960468948
+    ],
+    "draws_used": 2000
+   }
+  },
+  "winter_wheat_minus_cotton": {
+   "share": {
+    "diff": -0.2811675685738744,
+    "ci": [
+     -0.577891798669135,
+     -0.049174317622531785
+    ],
+    "draws_used": 2000
+   },
+   "loss_cost": {
+    "diff": -0.4733748986543811,
+    "ci": [
+     -0.7864433345031056,
+     -0.2384160791348661
+    ],
+    "draws_used": 2000
+   }
+  },
+  "winter_wheat_minus_sorghum": {
+   "share": {
+    "diff": -0.46118343550094726,
+    "ci": [
+     -0.6739702665166047,
+     -0.12318448816299366
+    ],
+    "draws_used": 2000
+   },
+   "loss_cost": {
+    "diff": -0.29888745652010806,
+    "ci": [
+     -0.5102098269031099,
+     -0.013496763717396524
+    ],
+    "draws_used": 2000
+   }
+  }
+ }
+}

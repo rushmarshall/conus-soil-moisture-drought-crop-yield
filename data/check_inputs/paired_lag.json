@@ -1,0 +1,140 @@
+{
+ "item": "corn minus soybean weighted mean lag on paired counties",
+ "gate": {
+  "contrast": {
+   "pass_": true,
+   "max_abs_diff": 0.0
+  },
+  "lag.corn": {
+   "pass_": true,
+   "max_abs_diff": 2.220446049250313e-16
+  },
+  "lag.soybean": {
+   "pass_": true,
+   "max_abs_diff": 4.440892098500626e-16
+  }
+ },
+ "pass_": true,
+ "bonferroni_percentiles": [
+  0.25,
+  99.75
+ ],
+ "state_draws": {
+  "n": 2000,
+  "seed": 20261116
+ },
+ "year_blocks": {
+  "n": 2000,
+  "seed": 20261116,
+  "blocks": 15
+ },
+ "paired_definition": "counties in both the corn and the soybean samples, each crop at its own evaluation month",
+ "arms": {
+  "all": {
+   "n_counties": {
+    "corn": 2099,
+    "soybean": 1491
+   },
+   "n_states": {
+    "corn": 40,
+    "soybean": 28
+   },
+   "lag": {
+    "corn": {
+     "point": 1.4932754942235211,
+     "ci95_state": [
+      1.1811991505148407,
+      1.8112273240558177
+     ],
+     "ci95_yearblock": [
+      1.3203575629932698,
+      1.8556746030332536
+     ]
+    },
+    "soybean": {
+     "point": 0.9629494349792009,
+     "ci95_state": [
+      0.7628767377507996,
+      1.2909504484777239
+     ],
+     "ci95_yearblock": [
+      0.7892830026408336,
+      1.6474820356745192
+     ]
+    }
+   },
+   "diff": 0.5303260592443202,
+   "ci_bonferroni_state": [
+    0.05062306495361035,
+    0.9751706242303114
+   ],
+   "ci95_state": [
+    0.15599499219501164,
+    0.7926260519250709
+   ],
+   "ci_bonferroni_yearblock": [
+    -0.21596189602555146,
+    0.9230000305737955
+   ],
+   "ci95_yearblock": [
+    -0.04559758755089816,
+    0.7886706244883671
+   ],
+   "share_draws_le0_state": 0.001,
+   "share_draws_le0_yearblock": 0.0385
+  },
+  "paired": {
+   "n_counties": {
+    "corn": 1444,
+    "soybean": 1444
+   },
+   "n_states": {
+    "corn": 28,
+    "soybean": 28
+   },
+   "lag": {
+    "corn": {
+     "point": 1.6142845794068355,
+     "ci95_state": [
+      1.2725221769042336,
+      1.9531486095965762
+     ],
+     "ci95_yearblock": [
+      1.3818606710420978,
+      2.010006606859618
+     ]
+    },
+    "soybean": {
+     "point": 0.9623943527432014,
+     "ci95_state": [
+      0.7561925710772059,
+      1.2941853421365064
+     ],
+     "ci95_yearblock": [
+      0.7892442962607805,
+      1.6485025864702847
+     ]
+    }
+   },
+   "diff": 0.651890226663634,
+   "ci_bonferroni_state": [
+    0.10851220577878894,
+    1.0565621263491027
+   ],
+   "ci95_state": [
+    0.2598499403403418,
+    0.9245794465915007
+   ],
+   "ci_bonferroni_yearblock": [
+    -0.10904835820116368,
+    0.9998610924778103
+   ],
+   "ci95_yearblock": [
+    0.08046391143697801,
+    0.8818064410552351
+   ],
+   "share_draws_le0_state": 0.0,
+   "share_draws_le0_yearblock": 0.0085
+  }
+ }
+}

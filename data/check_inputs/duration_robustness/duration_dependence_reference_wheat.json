@@ -1,0 +1,145 @@
+{
+ "item": "SV-R2-210: dependence-preserving references for the gain calibration (real crops), stage wheat",
+ "inputs_sha256": {
+  "county_panel_r2.parquet": "91cbca01bb875257e16cf1390ff981e5aa7c8929d2def990f4f0395a37d2becd",
+  "county_index_monthly_r2.parquet": "ccacb7c4d3023654b9794b3164860fd8ab63dfa0b17efda51bdda9a432e3c8b4"
+ },
+ "gates": {
+  "winter_wheat.exch": {
+   "pass_": true,
+   "max_abs_diff": 2.7755575615628914e-17
+  },
+  "plant_identity_shift_refused": {
+   "pass_": true,
+   "max_abs_diff": 3.3306690738754696e-16
+  }
+ },
+ "unit_checks": {
+  "draw_perm": "pass",
+  "ar_synth_phi0.0": {
+   "variance": 0.9998862845644118,
+   "pooled_lag1": -0.0006426556933207181
+  },
+  "ar_synth_phi0.5": {
+   "variance": 0.9994739305817714,
+   "pooled_lag1": 0.49983488756043337
+  },
+  "ar_synth_phi-0.4": {
+   "variance": 1.0004986152069315,
+   "pooled_lag1": -0.400782484611657
+  }
+ },
+ "crops": {
+  "winter_wheat": {
+   "exch": {
+    "mean": 0.020434892878525394,
+    "ci": [
+     0.007280537216395671,
+     0.0340966057641579
+    ],
+    "n": 1772,
+    "side": "gain",
+    "yearblock_ci": [
+     0.007195426629406034,
+     0.040094757404913674
+    ],
+    "yearblock_side": "gain",
+    "raw_gain_mean": 0.05808881496231256,
+    "null_cost_mean": 0.037653922083787164
+   },
+   "shift": {
+    "mean": 0.01979246684915052,
+    "ci": [
+     0.006287955223534659,
+     0.03380070057969375
+    ],
+    "n": 1772,
+    "side": "gain",
+    "yearblock_ci": [
+     0.004798374459196747,
+     0.039157572508779076
+    ],
+    "yearblock_side": "gain",
+    "raw_gain_mean": 0.05808881496231256,
+    "null_cost_mean": 0.03829634811316204,
+    "minus_exch": {
+     "mean": -0.0006424260293748719,
+     "ci": [
+      -0.0014537692747049714,
+      0.0002181144783167993
+     ],
+     "n": 1772,
+     "side": "spans",
+     "yearblock_ci": [
+      -0.0038129414023581787,
+      0.0002715882096168364
+     ]
+    },
+    "counties_d_zero": 0
+   },
+   "block": {
+    "mean": 0.02053566622628155,
+    "ci": [
+     0.007232035173613773,
+     0.03447253043955756
+    ],
+    "n": 1772,
+    "side": "gain",
+    "yearblock_ci": [
+     0.006723099631984023,
+     0.039280379502566125
+    ],
+    "yearblock_side": "gain",
+    "raw_gain_mean": 0.05808881496231256,
+    "null_cost_mean": 0.03755314873603101,
+    "minus_exch": {
+     "mean": 0.00010077334775615754,
+     "ci": [
+      -0.00031423424956046207,
+      0.000545855597837004
+     ],
+     "n": 1772,
+     "side": "spans",
+     "yearblock_ci": [
+      -0.0012856327155366372,
+      0.00019398231007350844
+     ]
+    },
+    "counties_d_zero": 0
+   }
+  }
+ },
+ "finite_years": {
+  "winter_wheat": {
+   "min": 40,
+   "median": 59.0,
+   "n_lt_10": 0,
+   "n_le_5": 0,
+   "counties": 1772
+  }
+ },
+ "frozen": {
+  "dep_seed": 20262389,
+  "min_shift": 5,
+  "n_perm": 200,
+  "stage": "wheat",
+  "crops": [
+   "winter_wheat"
+  ],
+  "refs": [
+   "exch",
+   "shift",
+   "block"
+  ]
+ },
+ "seconds": {
+  "total": 117.02444076538086,
+  "per_job": {
+   "corn/shift0/2": 4.154839992523193,
+   "winter_wheat/exch/200": 100.11488509178162,
+   "winter_wheat/shift/200": 102.12591195106506,
+   "winter_wheat/block/200": 109.05487012863159
+  },
+  "workers": 3
+ }
+}
