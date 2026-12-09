@@ -1,0 +1,25 @@
+{
+  "provider": "USDA National Agricultural Statistics Service",
+  "source_url": "https://www.nass.usda.gov/datasets",
+  "release": "2026-07-30",
+  "source_file": "qs.crops_20260730.txt.gz",
+  "source_sha256": "4a740e26b08e7cc62e35d4a0843b3e5ddb5e9b6955bd9d236ddf5f28a79cdd2d",
+  "files": {
+    "census_share_county_year.csv.gz": {
+      "rows": 219025,
+      "sha256": "b217b76c029e669bac873b85e752541fbb8f28931746db85d466b6a57dd67fc0"
+    },
+    "state_year_dates.csv": {
+      "rows": 8133,
+      "sha256": "35ef7656155178afa3b5c0869f60c9f6e06ac6922ee455886ab35ae67fa15e16"
+    },
+    "yield_panel_clean.csv.gz": {
+      "rows": 468055,
+      "sha256": "ac4fd73c176eff87c6ef01ef5a9de6e02ffd127725a4a01e8fe38bc8939d2d7e"
+    }
+  },
+  "verification_summaries": {
+    "evidence_phenology/calendar_summary.json": "8ae8e1ff2af8b89c8b6275992e65d72f15ce02cb6b8d83c81f33d0728237f201",
+    "evidence_irrigation/census_share_summary.json": "874a2ff0c8ca5f29fcfb980b0caea6cf9b3970aca71da696cfe5506db7670be5"
+  }
+}

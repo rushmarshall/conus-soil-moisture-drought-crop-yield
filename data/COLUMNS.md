@@ -23,6 +23,16 @@ Every column of every CSV file under `data/`, file by file. Codes used throughou
 | `definition` | What the value is and how it was computed |
 | `source` | Result file of the step that wrote the value, under `results/`; the files of `further_analyses.py` and `excess_moisture.py`, named here under `results/further/`, are written to `results/` itself, and `data/results/` holds those of Figures S11 and S18 |
 
+## `inputs/nass_20260730/`
+
+The three staged inputs come from the July 30, 2026 USDA Quick Stats crops release identified in `PROVENANCE.json`.
+
+| File | Columns |
+|---|---|
+| `yield_panel_clean.csv.gz` | `FIPS`, harmonized county identifier; `FIPS_NASS`, provider county identifier; `State_FIPS`, state identifier; `Year`, harvest year; `Crop`, crop name; `Yield`, output per harvested acre; `Unit`, provider yield unit; `Yield_Anomaly`, residual from the county-crop linear trend fitted over 1950–2021; `n_years`, number of reported yields in the same period for that county and crop |
+| `state_year_dates.csv` | `short_desc`, USDA Crop Progress item; `state`, state FIPS; `year`, reporting year; `day50`, interpolated day of the year at which the item reaches 50 percent on a 365-day calendar; `n_reports`, weekly observations used; `crop`, crop name; `role`, maturity proxy or descriptive stage |
+| `census_share_county_year.csv.gz` | `crop`, crop name; `FIPS`, county identifier; `year`, interpolation year; `share`, irrigated fraction of harvested acres; `n_census`, number of census years with a usable share for that county and crop |
+
 ## `RESULT_MAP.csv`
 
 | Column | Note |

@@ -8,6 +8,7 @@ Usage: python code/acquire.py <step> [options]
   esmi              lists the ESMI files the analysis reads and whether each is present
   nass [--bulk F]   USDA NASS Quick Stats bulk crops file, then the county yield panel of the five crops;
                     --bulk reads a bulk file already on disk instead of downloading it
+  stage_nass_release  stages the study inputs derived from the archived 30 July 2026 NASS release
   cropat_us         CropAT-US annual 1 km crop area and type maps (figshare)
   ggcmi             GGCMI Phase 3 crop calendars, rainfed and irrigated (ISIMIP repository)
   census            2022 county cartographic boundaries, 1:500,000 (US Census Bureau)
@@ -19,18 +20,21 @@ Each step writes under CH1_SOURCE (or CH1_WORK for the yield panel and the stage
 """
 import argparse
 import gzip
+from hashlib import sha256
 import json
 import os
+from pathlib import Path
 import shutil
 import sys
 import re
+from tempfile import TemporaryDirectory
 import urllib.request
 
 import numpy as np
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from paths import ROOT, SOURCE, WORK  # noqa: E402
+from paths import ROOT, SOURCE, WORK, RESULTS  # noqa: E402
 
 
 def fetch(url, dest):
@@ -205,6 +209,39 @@ def nass(bulk=None, states=None, out=None):
     return out
 
 
+def stage_nass_release():
+    """Use the frozen USDA inputs when the provider's historical bulk file is unavailable."""
+    source_dir = Path(ROOT) / "data/inputs/nass_20260730"
+    provenance = json.loads((source_dir / "PROVENANCE.json").read_text())
+    targets = {
+        source_dir / "yield_panel_clean.csv.gz": Path(WORK) / "yields/yield_panel_clean.csv.gz",
+        source_dir / "state_year_dates.csv": Path(RESULTS) / "evidence_phenology/state_year_dates.csv",
+        source_dir / "census_share_county_year.csv.gz": Path(RESULTS) / "evidence_irrigation/census_share_county_year.csv.gz",
+    }
+    hashes = {name: entry["sha256"] for name, entry in provenance["files"].items()}
+    for name in ("evidence_phenology/calendar_summary.json", "evidence_irrigation/census_share_summary.json"):
+        source = Path(ROOT) / "data/check_inputs" / name
+        targets[source] = Path(RESULTS) / name
+        hashes[source.name] = provenance["verification_summaries"][name]
+    payloads = {}
+    for source, destination in targets.items():
+        payload = source.read_bytes()
+        if sha256(payload).hexdigest() != hashes[source.name]:
+            raise ValueError(f"Archived NASS input differs from its recorded SHA-256: {source.name}")
+        if destination.exists():
+            if destination.read_bytes() != payload:
+                raise FileExistsError(f"The working file differs from the archived input: {destination}")
+        else:
+            payloads[destination] = payload
+    for destination, payload in payloads.items():
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        with TemporaryDirectory(dir=destination.parent) as temporary:
+            staged = Path(temporary) / destination.name
+            staged.write_bytes(payload)
+            os.link(staged, destination)
+    print(f"Verified {len(targets)} archived NASS files. Staged {len(payloads)}.")
+
+
 # ---------------------------------------------------------------- crop area, calendars, boundaries
 def cropat_us():
     """All files of figshare article 22822838, version 2 (DOI 10.6084/m9.figshare.22822838.v2)."""
@@ -283,7 +320,7 @@ def stage_inputs():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["era5_land", "gleam_cci", "esmi", "nass", "cropat_us", "ggcmi", "census", "mirca_os", "rma",
+    ap.add_argument("step", choices=["era5_land", "gleam_cci", "esmi", "nass", "stage_nass_release", "cropat_us", "ggcmi", "census", "mirca_os", "rma",
                                      "climate_indices", "stage_inputs"])
     ap.add_argument("--bulk", help="NASS bulk crops file already on disk")
     ap.add_argument("--states", help="comma-separated state FIPS codes, for a test on a subset")
