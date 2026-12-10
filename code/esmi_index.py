@@ -1,7 +1,10 @@
 """The empirical standardized soil moisture index (ESMI, Carrao et al., 2016) computed from monthly soil moisture.
 
-For every grid cell, calendar month and time scale k, the mean soil moisture of the k months ending in the month is
-taken on the logit scale, y = log(x / (1 - x)); a Gaussian kernel density is fitted to the 1991-2020 values of the
+For each grid cell and time scale k, the mean x is taken over the original soil-water values of the k months
+ending in the evaluation month. The archived files are reproduced using a float32 running sum from the first
+month of the source series. At evaluation a rolled value below zero or above one is unavailable. For fitting
+and evaluation, the retained values are bounded before applying y = log(x / (1 - x)). A Gaussian kernel
+density is fitted to the 1991-2020 values of the
 same calendar month with the bandwidth h of Sheather and Jones (1991, solve-the-equation form); every month receives
 the non-exceedance probability p = mean_i Phi((y - y_i) / h), bounded to [1e-6, 1 - 1e-6], and the index is
 z = Phi^-1(p). Rules: a negative value is missing, and values are bounded to [1e-6, 1 - 1e-6] before the logit; the
@@ -53,14 +56,31 @@ def log(msg):
 
 # ---------------------------------------------------------------- the index
 def trailing(x, k):
-    """Mean of the k months ending in each month along axis 0; missing unless all k months exist."""
-    if k == 1:
-        return x.copy()
-    c = np.nancumsum(np.vstack([np.zeros((1,) + x.shape[1:]), x]), axis=0)
-    n = np.cumsum(np.vstack([np.zeros((1,) + x.shape[1:]), np.isfinite(x)]), axis=0)
-    out = np.full(x.shape, np.nan)
-    out[k - 1:] = np.where((n[k:] - n[:-k]) == k, (c[k:] - c[:-k]) / k, np.nan)
-    return out
+    """Mean of the k months ending in each month along axis 0; missing unless all k months exist.
+
+    The mean is a running sum in single precision from the first month of the record (add the new month, subtract the
+    month leaving the window, multiply by the single-precision reciprocal of the count), the arithmetic of a rolling
+    mean of float32 data in xarray and bottleneck (move_mean), which the published files follow: where a baseline
+    varies by a few units in the last place (deep FLDAS layers), a mean taken any other way gives a different index."""
+    f32 = np.float32
+    x = np.asarray(x, f32)
+    out = np.full(x.shape, np.nan, f32)
+    s = np.zeros(x.shape[1:], f32); n = np.zeros(x.shape[1:], np.int64)
+    with np.errstate(all="ignore"):
+        for t in range(len(x)):
+            a = x[t]; ia = np.isfinite(a)
+            if t < k:
+                s = np.where(ia, s + a, s); n = n + ia
+                inv = (1.0 / n).astype(f32)
+                if t == k - 1:
+                    out[t] = np.where(n >= k, s / n.astype(f32), np.nan)
+            else:
+                o = x[t - k]; io = np.isfinite(o)
+                s = np.where(ia & io, s + (a - o), np.where(ia, s + a, np.where(io, s - o, s)))
+                n = n + ia.astype(np.int64) - io.astype(np.int64)
+                inv = np.where(ia != io, (1.0 / n).astype(f32), inv)
+                out[t] = np.where(n >= k, s * inv, np.nan)
+    return out.astype(np.float64)
 
 
 def _phi4(d, n, h):
@@ -130,7 +150,8 @@ def esmi(A, calm, base, min_base=MIN_BASE):
             with np.errstate(all="ignore"):
                 p = special.ndtr((ye[:, None] - yb[None, :]) / h).mean(1)
                 z = special.ndtri(np.clip(p, P_CLIP, 1 - P_CLIP))
-            Z[rows, j] = np.where(np.isfinite(xe), z, np.nan)
+            valid = np.isfinite(xe) & (col[rows] >= 0) & (col[rows] <= 1)
+            Z[rows, j] = np.where(valid, z, np.nan)
     return Z
 
 
@@ -280,6 +301,16 @@ def selftest():
     out["layer_rule"] = bool(np.isnan(monthly([np.array([0.2, -1e-20]), np.array([0.3, 0.3])], L0028_W)[1]))
     out["zero_kept"] = bool(np.isfinite(monthly([np.array([0.0])])[0]))
     out["planted_min_base_7_noticed"] = bool(np.isfinite(esmi(X, calm, base, min_base=7)[calm == 0, 3]).any())
+    # The archived one-month calculation uses the same running arithmetic.
+    limits = np.array([0.02, 0.10, 0], dtype=np.float32)[:, None]
+    rolled = trailing(limits, 1)
+    out["m1_uses_float32_running_mean"] = bool(rolled[-1, 0] == -7.450580596923828e-9)
+    limits_probe = X.copy()
+    limits_probe[[0, 12, 24, 36], 0] = [rolled[-1, 0], 1.0000001192092896, 0, 1]
+    endpoint = esmi(limits_probe, calm, base)[[0, 12, 24, 36], 0]
+    out["mask_outside_range_keep_exact_endpoints"] = bool(
+        np.array_equal(np.isfinite(endpoint), [False, False, True, True])
+    )
     ok = all(out.values())
     for k, v in out.items():
         print(k, v)
